@@ -164,6 +164,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Leave Room for Better Evidence](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-better-evidence): An original reflection on intellectual humility, revision, and speaking clearly under uncertainty.
 - [Leave Room for Growing](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-growing): An original reflection on patient guidance, useful boundaries, and the courage to let a child try.
 - [Leave Room for the Answer](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-the-answer): An original reflection on parenting, patient questions, and the courage to let a child grow beyond our script.
+- [Leave Room for the Child's Answer](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-the-childs-answer): An original reflection on patient guidance, close observation, and the courage to let a young mind unfold.
 - [Leave Room for the Result](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-the-result): An original reflection on experiment, uncertainty, and the discipline of seeing what is actually there.
 - [Leave Room for the Unexpected](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-the-unexpected): An original reflection on scientific humility, close observation, and the courage to revise a cherished idea.
 - [Leave Room for the Unfinished Map](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-the-unfinished-map): An original reflection on evidence, imagination, and the dignity of revising what we think we know.
@@ -243,6 +244,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Repair Before You Explain](https://wordpower-seven.vercel.app/read-aloud/repair-before-you-explain): An original reflection on calm accountability, apology, and restoring trust after harm.
 - [Say the Name Again](https://wordpower-seven.vercel.app/read-aloud/say-the-name-again): An original reflection on names, attentive pronunciation, and the everyday dignity of trying again.
 - [Self-Trust Is an Inner Compass.](https://wordpower-seven.vercel.app/read-aloud/self-trust-inner-compass): A reflective passage for practicing thoughtful pacing, self-reliance vocabulary, and a more mature speaking presence.
+- [Set an Extra Place at the Table](https://wordpower-seven.vercel.app/read-aloud/set-an-extra-place-at-the-table): An original reflection on moral imagination, unseen lives, and decisions widened by human presence.
 - [Set One More Place](https://wordpower-seven.vercel.app/read-aloud/set-one-more-place): An original reflection on hospitality, belonging, and the small civic art of making room.
 - [Speak at the Speed of Trust](https://wordpower-seven.vercel.app/read-aloud/speak-at-the-speed-of-trust): An original reflection on calm communication, useful pauses, and words that can be safely received.
 - [Speak at the Temperature of Truth](https://wordpower-seven.vercel.app/read-aloud/speak-at-the-temperature-of-truth): An original reflection on calm communication, honest disagreement, and words that leave dignity intact.

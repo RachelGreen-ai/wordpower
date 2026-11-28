@@ -1,0 +1,242 @@
+{
+  "lessonId": "leave-room-for-the-childs-answer",
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "title": {
+    "en": "Leave Room for the Child's Answer",
+    "zh": "给孩子的答案留出空间"
+  },
+  "subtitle": {
+    "en": "An original reflection on patient guidance, close observation, and the courage to let a young mind unfold.",
+    "zh": "一篇原创美文：关于耐心引导、细致观察，以及让幼小心灵自然展开的勇气。"
+  },
+  "tags": [
+    "Parenting",
+    "Listening",
+    "Patience",
+    "Learning"
+  ],
+  "sources": [
+    {
+      "title": "The Montessori Method",
+      "author": "Maria Montessori",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/39863",
+      "note": {
+        "en": "Public-domain inspiration for observation, independence, and respect in education; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于观察、独立与教育尊重的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with patient warmth. Let each question sound like an open door, not a test the listener may fail.",
+    "zh": "用耐心而温暖的声音朗读。每个问题都应像一扇敞开的门，而不是一场可能失败的考试。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Useful Space Between Question and Answer",
+      "zh": "问题与答案之间有用的空间"
+    },
+    "intro": {
+      "en": "This original passage explores how adults can guide children without occupying every inch of their thinking.",
+      "zh": "这篇原创文章探讨：成年人如何引导孩子，同时不占满他们思考的每一寸空间。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Watch Before You Correct",
+          "zh": "1. 纠正之前先观察"
+        },
+        "text": "A child is trying to fasten a small button. The fingers miss, return, and miss again. An adult can finish the task in a second, yet speed is not the only measure of help. Pause long enough to see what the child is learning: the angle of the cloth, the pressure of the thumb, the quiet recovery after frustration. Observation changes the question from “How can I make this efficient?” to “What ability is being built here?” Sometimes assistance is necessary. Sometimes the kindest act is to keep your hands nearby and still. The pause tells the child, without a speech, that effort is worth witnessing.",
+        "coaching": {
+          "en": "Keep the opening scene small and precise. Slow down for the two questions, then soften the final sentence.",
+          "zh": "开头的场景要细小而准确。两个问题处放慢，最后一句读得柔和。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Ask What Opens the Mind",
+          "zh": "2. 问能打开思路的问题"
+        },
+        "text": "Adults often ask questions while secretly carrying the approved answer. Children hear the hidden weight in our voices. A better question makes room for evidence: What did you notice? What might happen if we turn it around? Which part feels difficult? Such questions do not abandon guidance; they make guidance collaborative. The child must look again, find words, and test an idea against the world. Even an incomplete answer can reveal the next useful step. If we rush to fill every silence, we teach that uncertainty is embarrassing. If we wait with genuine interest, we teach that thought may take its time and still be welcomed.",
+        "coaching": {
+          "en": "Give the three sample questions bright curiosity. Contrast rush with wait, without sounding judgmental.",
+          "zh": "三个示例问题要读出明亮的好奇。对比 rush 与 wait，但不要带评判感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Consequences Stay Small",
+          "zh": "3. 让后果保持微小"
+        },
+        "text": "Independence grows through consequences that are real but bearable. Water poured too quickly may spill. A tower built on a narrow base may fall. A hurried promise may be forgotten. When the cost is small, resist turning the moment into a lecture. Bring a cloth. Look at the fallen blocks. Ask what the promise needs now. Shame makes attention collapse inward; practical repair sends attention back toward the world. The lesson becomes not “I am careless,” but “I can notice, adjust, and try again.” This is a sturdier form of confidence because it does not depend on getting everything right the first time.",
+        "coaching": {
+          "en": "Read the short examples with an even rhythm. Put gentle emphasis on notice, adjust, and try again.",
+          "zh": "几个短例句保持均匀节奏。轻轻强调 notice、adjust、try again。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Offer Presence, Not Performance",
+          "zh": "4. 给予陪伴，而非表演"
+        },
+        "text": "A child does not need an endlessly cheerful expert. A child needs an adult whose attention is dependable: someone able to say, “I do not know; let us find out,” or “I was impatient; I will begin again.” Honest repair gives authority a human shape. It shows that strength can include revision. Over time, the child borrows this manner of speaking and makes it inwardly their own. The voice that once came from across the table becomes self-talk during a hard page, a broken friendship, or an unfamiliar road. Our deepest guidance may be the tone we leave behind: curious, steady, and spacious enough for another person to answer.",
+        "coaching": {
+          "en": "Make the quoted admissions plain and sincere. Build gently toward the final three adjectives.",
+          "zh": "引语中的承认要朴实真诚。逐步推进到结尾三个形容词。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "unfold",
+      "meaning": {
+        "en": "Develop gradually and become clear.",
+        "zh": "逐渐展开并变得清晰。"
+      },
+      "use": {
+        "en": "Her confidence unfolded through practice.",
+        "zh": "她的自信在练习中逐渐展开。"
+      }
+    },
+    {
+      "term": "witness",
+      "meaning": {
+        "en": "Observe an event with full attention.",
+        "zh": "见证；全心注意一个过程。"
+      },
+      "use": {
+        "en": "We witnessed his first independent attempt.",
+        "zh": "我们见证了他第一次独立尝试。"
+      }
+    },
+    {
+      "term": "collaborative",
+      "meaning": {
+        "en": "Done by people thinking or working together.",
+        "zh": "协作的；共同思考或完成的。"
+      },
+      "use": {
+        "en": "They found a collaborative solution.",
+        "zh": "他们共同找到了一个解决办法。"
+      }
+    },
+    {
+      "term": "bearable",
+      "meaning": {
+        "en": "Difficult, but possible to accept or manage.",
+        "zh": "可承受的；虽困难但可以应对的。"
+      },
+      "use": {
+        "en": "A small mistake made the lesson bearable.",
+        "zh": "一个小错误让这次学习仍然可以承受。"
+      }
+    },
+    {
+      "term": "revision",
+      "meaning": {
+        "en": "A change made to improve an idea or piece of work.",
+        "zh": "修订；为改进想法或作品所做的修改。"
+      },
+      "use": {
+        "en": "Good judgment often includes revision.",
+        "zh": "良好的判断往往包含修正。"
+      }
+    },
+    {
+      "term": "dependable",
+      "meaning": {
+        "en": "Reliable and worthy of trust.",
+        "zh": "可靠的；值得信赖的。"
+      },
+      "use": {
+        "en": "Her calm attention was dependable.",
+        "zh": "她沉静的关注始终可靠。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in watched, asked, spilled, and helped.",
+      "zh": "清楚读出 watched、asked、spilled、helped 的词尾辅音。"
+    },
+    {
+      "en": "Use a rising, inviting tone for genuine questions, then let the voice settle.",
+      "zh": "真正提问时使用上扬而有邀请感的语调，随后让声音落稳。"
+    },
+    {
+      "en": "Link let us and try again smoothly without swallowing the key words.",
+      "zh": "流畅连读 let us 与 try again，但不要吞掉关键词。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are speaking to a thoughtful child who deserves both guidance and room.",
+      "zh": "跟读时，想象你在对一个有思想的孩子说话：既给予引导，也留出空间。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the small physical details clear and unhurried.",
+        "zh": "第一遍：把细小的动作细节读得清楚而从容。"
+      },
+      {
+        "en": "Pass two: make every question sound genuinely curious.",
+        "zh": "第二遍：让每个问题都听起来真正好奇。"
+      },
+      {
+        "en": "Pass three: carry calm authority through the final paragraph.",
+        "zh": "第三遍：在最后一段保持沉静的权威感。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where could you replace a quick correction with one honest question?",
+      "zh": "你可以在哪个时刻，用一个真诚的问题代替快速纠正？"
+    },
+    {
+      "en": "What tone do you hope a child will one day use as their own inner voice?",
+      "zh": "你希望孩子有一天用怎样的语气与自己内心对话？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/leave-room-for-the-childs-answer/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/leave-room-for-the-childs-answer/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/leave-room-for-the-childs-answer/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/leave-room-for-the-childs-answer/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/leave-room-for-the-childs-answer/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/leave-room-for-the-childs-answer/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/leave-room-for-the-childs-answer/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/leave-room-for-the-childs-answer/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/leave-room-for-the-childs-answer/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/leave-room-for-the-childs-answer/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/leave-room-for-the-childs-answer/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/leave-room-for-the-childs-answer/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/leave-room-for-the-childs-answer/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/leave-room-for-the-childs-answer/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/leave-room-for-the-childs-answer/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/leave-room-for-the-childs-answer/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/leave-room-for-the-childs-answer/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/leave-room-for-the-childs-answer/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/leave-room-for-the-childs-answer/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/leave-room-for-the-childs-answer/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/leave-room-for-the-childs-answer/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/leave-room-for-the-childs-answer/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/leave-room-for-the-childs-answer/clips/sources_0.mp3"
+    }
+  }
+}

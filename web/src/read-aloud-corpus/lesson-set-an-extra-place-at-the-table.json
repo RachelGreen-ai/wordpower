@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "set-an-extra-place-at-the-table",
+  "title": {
+    "en": "Set an Extra Place at the Table",
+    "zh": "在餐桌旁多留一个位置"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, unseen lives, and decisions widened by human presence.",
+    "zh": "一篇原创美文：关于道德想象、未被看见的人生，以及因人的在场而变得更周全的决定。"
+  },
+  "tags": [
+    "Empathy",
+    "Ethics",
+    "Imagination",
+    "Community"
+  ],
+  "sources": [
+    {
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/46",
+      "note": {
+        "en": "Public-domain inspiration from Dickens’s moral attention to lives hidden by comfort and habit; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自狄更斯对被安逸与习惯遮蔽的人生所给予的道德关注；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with clear-eyed compassion. Keep the images concrete and avoid a preachy tone.",
+    "zh": "带着清醒的同理心朗读。画面要具体，避免说教语气。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Chair for the Absent Person",
+      "zh": "为缺席者留一把椅子"
+    },
+    "intro": {
+      "en": "This original passage asks how ordinary choices change when we imagine the people who cannot enter the room.",
+      "zh": "这篇原创文章追问：当我们想起那些无法进入房间的人，日常选择会如何改变。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Comfortable Room",
+          "zh": "1. 舒适的房间"
+        },
+        "text": "Many decisions are made in rooms where the people most affected are absent. A schedule is approved by those who can stay late. A public bench is redesigned by those who never need to rest there. A family plan is settled while the quietest member clears the plates. No one may intend harm. The room simply begins to treat its own convenience as the shape of reality. Comfort is persuasive in this way: it makes what we can see feel complete. Moral imagination begins when we notice the empty chair and ask whose experience has not yet entered the sentence.",
+        "coaching": {
+          "en": "Build the examples with measured clarity. Land the final question with quiet seriousness.",
+          "zh": "几个例子要层层清晰推进。最后的问题要安静而郑重。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Give the Stranger a Tuesday",
+          "zh": "2. 给陌生人一个星期二"
+        },
+        "text": "It is easy to care about a symbol and harder to imagine a life. Do not picture the stranger only at the dramatic moment when help is needed. Give that person a Tuesday: an alarm that rings too early, a bus missed by thirty seconds, a joke shared at lunch, a bill folded into a pocket, a promise to call home. Particulars restore dimension. They prevent compassion from becoming a distant performance in which we remain the generous hero. The other person is not scenery for our goodness. They are already the center of a day as detailed and unfinished as ours.",
+        "coaching": {
+          "en": "Make Tuesday vivid and ordinary. Stress the shift from symbol to full human life.",
+          "zh": "把星期二读得鲜活而平常。重读从符号到完整人生的转变。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Test the Decision",
+          "zh": "3. 检验这个决定"
+        },
+        "text": "Before a choice becomes policy, habit, or family rule, set an extra place for the person with the least room to absorb its cost. How would this sound to someone new, tired, poor, grieving, or unable to speak with confidence? The question does not produce a perfect answer, and it cannot replace evidence. It does something equally necessary: it reveals where evidence is missing and whose testimony should be sought. Imagination is not proof. It is the lantern that helps us see where to look, whom to invite, and which confident assumption deserves another examination.",
+        "coaching": {
+          "en": "Keep the list humane, not theatrical. Give the distinction between imagination and proof precise emphasis.",
+          "zh": "这组人物状态要读得真切，不要戏剧化。准确强调想象与证据的区别。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Widen the We",
+          "zh": "4. 扩大“我们”的范围"
+        },
+        "text": "A community is shaped by the radius of its pronouns. Who is included when we say our safety, our time, our neighborhood, our future? The circle cannot become infinite in every single decision; attention and resources have edges. Still, the circle can become more honest. We can name the tradeoff, invite a missing voice, change a plan that asks the same people to carry every inconvenience. The extra chair is not a decoration. It is a discipline of remembering that absence does not mean emptiness. Someone may be outside the room and still belong inside the meaning of we.",
+        "coaching": {
+          "en": "Open the pronoun questions with curiosity. Finish with inclusion that feels practical and earned.",
+          "zh": "关于代词的问题要带着好奇展开。结尾的包容要务实而自然。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "moral imagination",
+      "meaning": {
+        "en": "The ability to imagine how choices affect lives beyond one’s own.",
+        "zh": "道德想象；设想选择如何影响他人生活的能力。"
+      },
+      "use": {
+        "en": "Moral imagination widened the team’s decision.",
+        "zh": "道德想象让团队的决定更加周全。"
+      }
+    },
+    {
+      "term": "persuasive",
+      "meaning": {
+        "en": "Able to make an idea seem convincing or attractive.",
+        "zh": "有说服力的；能让观点显得可信或有吸引力的。"
+      },
+      "use": {
+        "en": "Convenience can be surprisingly persuasive.",
+        "zh": "便利有时会产生惊人的说服力。"
+      }
+    },
+    {
+      "term": "particulars",
+      "meaning": {
+        "en": "Specific details rather than general ideas.",
+        "zh": "具体细节；而非笼统概念的明确事实。"
+      },
+      "use": {
+        "en": "The particulars made the story human.",
+        "zh": "具体细节让故事有了人情味。"
+      }
+    },
+    {
+      "term": "testimony",
+      "meaning": {
+        "en": "A spoken or written account based on personal experience.",
+        "zh": "证词；基于亲身经历的口头或书面陈述。"
+      },
+      "use": {
+        "en": "We sought testimony from the people affected.",
+        "zh": "我们听取了受影响者的亲身陈述。"
+      }
+    },
+    {
+      "term": "tradeoff",
+      "meaning": {
+        "en": "A balance in which gaining one thing requires giving up another.",
+        "zh": "取舍；获得一项事物时需要放弃另一项的平衡。"
+      },
+      "use": {
+        "en": "Name the tradeoff before making the choice.",
+        "zh": "作出选择前，先说清其中的取舍。"
+      }
+    },
+    {
+      "term": "radius",
+      "meaning": {
+        "en": "A distance from a center; figuratively, the reach of concern.",
+        "zh": "半径；比喻关怀所能达到的范围。"
+      },
+      "use": {
+        "en": "The project expanded the radius of our concern.",
+        "zh": "这个项目扩大了我们的关怀范围。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use parallel rhythm to make the opening examples distinct.",
+      "zh": "用平行节奏读清开头的几个例子。"
+    },
+    {
+      "en": "Keep abstract terms grounded with clear stress on nearby concrete words.",
+      "zh": "用附近具体词语的清晰重音，让抽象概念落地。"
+    },
+    {
+      "en": "Shape rhetorical questions with curiosity rather than accusation.",
+      "zh": "修辞问句要读出好奇，而不是指责。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are widening a serious conversation without shaming anyone in the room.",
+      "zh": "跟读时，想象你正拓宽一场严肃对话，同时不让房间里的任何人感到羞辱。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep every human detail visible.",
+        "zh": "第一遍：让每个人物细节都清晰可见。"
+      },
+      {
+        "en": "Pass two: distinguish compassion, evidence, and action.",
+        "zh": "第二遍：读清同理心、证据与行动的区别。"
+      },
+      {
+        "en": "Pass three: let the final we sound generous and exact.",
+        "zh": "第三遍：让最后的“我们”既宽厚又准确。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Whose Tuesday is missing from a decision you are making?",
+      "zh": "你正在作出的决定里，缺少了谁的普通一天？"
+    },
+    {
+      "en": "How could you invite evidence instead of relying on imagination alone?",
+      "zh": "你可以怎样主动寻找证据，而不只依赖想象？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/set-an-extra-place-at-the-table/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/set-an-extra-place-at-the-table/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/set-an-extra-place-at-the-table/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/set-an-extra-place-at-the-table/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/set-an-extra-place-at-the-table/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/set-an-extra-place-at-the-table/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/set-an-extra-place-at-the-table/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/set-an-extra-place-at-the-table/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/set-an-extra-place-at-the-table/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/set-an-extra-place-at-the-table/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/set-an-extra-place-at-the-table/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/set-an-extra-place-at-the-table/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/set-an-extra-place-at-the-table/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/set-an-extra-place-at-the-table/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/set-an-extra-place-at-the-table/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/set-an-extra-place-at-the-table/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/set-an-extra-place-at-the-table/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/set-an-extra-place-at-the-table/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/set-an-extra-place-at-the-table/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/set-an-extra-place-at-the-table/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/set-an-extra-place-at-the-table/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/set-an-extra-place-at-the-table/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/set-an-extra-place-at-the-table/clips/sources_0.mp3"
+    }
+  }
+}
