@@ -212,6 +212,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Listen Until the Room Has Depth](https://wordpower-seven.vercel.app/read-aloud/listen-until-the-room-has-depth): An original reflection on attention, silence, and recovering the layered world around us.
 - [Look Again Until the World Changes](https://wordpower-seven.vercel.app/read-aloud/look-again-until-the-world-changes): An original reflection on drawing, attention, and learning to see beyond familiar names.
 - [Lower the Lamp, Not the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-lamp-not-the-truth): An original reflection on calm communication, honest boundaries, and language that leaves dignity intact.
+- [Lower the Temperature, Keep the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature-keep-the-truth): An original reflection on calm communication, clean boundaries, and the courage to speak without adding heat.
 - [Lower the Temperature of the Room](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature-of-the-room): An original reflection on calm communication, leadership, and the strength of a well-timed pause.
 - [Lower the Temperature](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature): An original reflection on calm communication, accurate disagreement, and the strength of an unhurried reply.
 - [Lower Your Voice, Keep Your Ground](https://wordpower-seven.vercel.app/read-aloud/lower-your-voice-keep-your-ground): An original reflection on calm disagreement, precise language, and strength that does not need to shout.
@@ -221,6 +222,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Make Care Visible](https://wordpower-seven.vercel.app/read-aloud/make-care-visible): An original reflection on practical kindness, quiet competence, and changing the conditions around a person.
 - [Make One Honest Thing](https://wordpower-seven.vercel.app/read-aloud/make-one-honest-thing): An original reflection on craft, career, and the quiet standard that survives applause.
 - [Make Room for No](https://wordpower-seven.vercel.app/read-aloud/make-room-for-no): An original reflection on guiding children with boundaries, respect, and room for an honest voice.
+- [Make Room for the Child’s Answer](https://wordpower-seven.vercel.app/read-aloud/make-room-for-the-childs-answer): An original reflection on patient parenting, honest questions, and the dignity of a developing mind.
 - [Make Room in the Conversation](https://wordpower-seven.vercel.app/read-aloud/make-room-in-conversation): An original passage on calm speech, useful silence, and disagreement without contempt.
 - [Make the Apology Specific](https://wordpower-seven.vercel.app/read-aloud/make-the-apology-specific): An original reflection on repairing trust with honest detail, proportion, and changed behavior.
 - [Make the Join Visible](https://wordpower-seven.vercel.app/read-aloud/make-the-join-visible): An original reflection on craftsmanship, honest repair, and the beauty of work that reveals how it was made.
@@ -260,6 +262,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Teach Your Eye to Stay](https://wordpower-seven.vercel.app/read-aloud/teach-your-eye-to-stay): An original reflection on drawing, patient attention, and learning to see beyond the label.
 - [Teach Your Eyes to Stay](https://wordpower-seven.vercel.app/read-aloud/teach-your-eyes-to-stay): An original reflection on drawing, patient attention, and the difference between naming a thing and seeing it.
 - [Tell the Friend the Truth](https://wordpower-seven.vercel.app/read-aloud/tell-the-friend-the-truth): An original reflection on loyal friendship, honest counsel, and the courage to remain beside someone.
+- [Trust the Compass You Have Earned](https://wordpower-seven.vercel.app/read-aloud/trust-the-compass-you-have-earned): An original reflection on self-trust, tested judgment, and the difference between confidence and noise.
 - [Trust the Next Honest Step](https://wordpower-seven.vercel.app/read-aloud/trust-the-next-honest-step): An original reflection on self-trust, uncertainty, and choosing motion without pretending to know the whole road.
 - [Trust the Quiet Evidence](https://wordpower-seven.vercel.app/read-aloud/trust-the-quiet-evidence): An original reflection on self-trust, patient practice, and the evidence hidden in ordinary days.
 - [Trust the Room Inside You](https://wordpower-seven.vercel.app/read-aloud/trust-the-room-inside-you): An original reflection on self-trust, inward attention, and speaking from experience rather than performance.

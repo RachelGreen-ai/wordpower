@@ -1,0 +1,242 @@
+{
+  "lessonId": "trust-the-compass-you-have-earned",
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "title": {
+    "en": "Trust the Compass You Have Earned",
+    "zh": "相信你亲手校准的罗盘"
+  },
+  "subtitle": {
+    "en": "An original reflection on self-trust, tested judgment, and the difference between confidence and noise.",
+    "zh": "一篇原创美文：关于自我信任、经受检验的判断，以及自信与喧嚣的区别。"
+  },
+  "tags": [
+    "Self-trust",
+    "Judgment",
+    "Courage",
+    "Growth"
+  ],
+  "sources": [
+    {
+      "title": "Self-Reliance",
+      "author": "Ralph Waldo Emerson",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16643",
+      "note": {
+        "en": "Public-domain inspiration for independent judgment; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中独立判断的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded confidence. Let conviction come from evidence and experience, not volume.",
+    "zh": "用踏实的自信朗读。让笃定来自证据与经验，而不是音量。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Compass and the Weather",
+      "zh": "罗盘与天气"
+    },
+    "intro": {
+      "en": "This original passage explores how self-trust is built through attention, correction, and repeated honest choices.",
+      "zh": "这篇原创文章探讨：自我信任如何在观察、修正与一次次诚实选择中建立。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Borrowed Maps",
+          "zh": "1. 借来的地图"
+        },
+        "text": "At the beginning of any journey, borrowed maps are useful. A teacher marks the dangerous crossing. A friend describes the road that worked for her. A book gives a name to terrain we could not yet recognize. But advice has a hidden limit: every map was drawn from somewhere. The hill may look gentle from one direction and severe from another. Self-trust begins when we stop asking which voice sounds most certain and start asking what each voice can actually see. We remain teachable, but we no longer hand strangers the final vote on a life they do not have to live.",
+        "coaching": {
+          "en": "Keep the map imagery practical. Give the final sentence quiet firmness rather than defiance.",
+          "zh": "地图意象要读得务实。最后一句要平静坚定，而不是对抗。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Confidence Leaves Records",
+          "zh": "2. 自信会留下记录"
+        },
+        "text": "Real confidence is less like a spotlight than a notebook. It remembers that you kept a difficult promise, admitted a mistake before being cornered, learned the unfamiliar tool, and recovered after a poor decision. These records matter because mood is weather. On a bright morning, everything appears possible; after one sharp criticism, even familiar abilities can seem imaginary. Evidence steadies the needle. When doubt arrives, do not answer with a slogan. Review the record. Ask what you have practiced, what you have repaired, and where your judgment has already proved dependable.",
+        "coaching": {
+          "en": "Use an even rhythm for the examples. Contrast passing weather with steady evidence.",
+          "zh": "列举事例时保持均匀节奏。读出短暂天气与稳定证据的对比。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. A Compass Can Be Corrected",
+          "zh": "3. 罗盘也可以校准"
+        },
+        "text": "Trusting yourself does not mean treating every impulse as wisdom. A compass near a magnet may point beautifully in the wrong direction. Good judgment invites correction. It compares instinct with fact, urgency with consequence, and pride with the possibility of repair. When new evidence changes the route, revision is not betrayal; it is navigation. The strongest inner voice can say, I chose with care, and now I know more. This sentence protects both dignity and learning. It allows us to move without pretending that movement makes us infallible.",
+        "coaching": {
+          "en": "Make the three comparisons crisp. Read the quoted sentence slowly, with mature composure.",
+          "zh": "三组对比要清晰利落。引用句放慢，用成熟沉着的语气。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Take the Next Honest Bearing",
+          "zh": "4. 找到下一个诚实方位"
+        },
+        "text": "Most decisions do not arrive with a brass band. They appear as an email waiting to be sent, a boundary needing plain words, or a quiet desire that has survived several seasons. We may never receive complete certainty. Still, we can take an honest bearing: name what matters, notice what fear is exaggerating, and choose the next step we are willing to own. Self-trust grows afterward, in the keeping of that choice. The path becomes ours not because no one advised us, but because we listened widely and then accepted the responsibility of walking.",
+        "coaching": {
+          "en": "Let the ordinary decisions feel immediate. Build steady momentum through the final two sentences.",
+          "zh": "让日常决定显得就在眼前。最后两句稳步推进。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "terrain",
+      "meaning": {
+        "en": "Land considered by its physical features; figuratively, a field of difficulty.",
+        "zh": "地形；比喻某个复杂领域。"
+      },
+      "use": {
+        "en": "She learned the terrain before choosing a route.",
+        "zh": "她先了解地形，再选择路线。"
+      }
+    },
+    {
+      "term": "teachable",
+      "meaning": {
+        "en": "Willing and able to learn from others.",
+        "zh": "可教的；愿意并能够向他人学习的。"
+      },
+      "use": {
+        "en": "Confidence and a teachable spirit can coexist.",
+        "zh": "自信与虚心好学可以并存。"
+      }
+    },
+    {
+      "term": "dependable",
+      "meaning": {
+        "en": "Reliable and worthy of trust.",
+        "zh": "可靠的；值得信赖的。"
+      },
+      "use": {
+        "en": "His judgment became dependable through practice.",
+        "zh": "他的判断在练习中变得可靠。"
+      }
+    },
+    {
+      "term": "impulse",
+      "meaning": {
+        "en": "A sudden strong desire to act.",
+        "zh": "冲动；突然产生的强烈行动欲望。"
+      },
+      "use": {
+        "en": "Pause before turning an impulse into a promise.",
+        "zh": "别急着把冲动变成承诺。"
+      }
+    },
+    {
+      "term": "infallible",
+      "meaning": {
+        "en": "Never wrong or mistaken.",
+        "zh": "不会犯错的；绝对正确的。"
+      },
+      "use": {
+        "en": "No leader is infallible.",
+        "zh": "没有领导者永远不会犯错。"
+      }
+    },
+    {
+      "term": "bearing",
+      "meaning": {
+        "en": "A direction or position used for navigation.",
+        "zh": "方位；导航时使用的方向或位置。"
+      },
+      "use": {
+        "en": "We took a fresh bearing at sunrise.",
+        "zh": "日出时我们重新确定了方位。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clear in trust, crossed, practiced, and facts.",
+      "zh": "清楚读出 trust、crossed、practiced、facts 中的辅音群。"
+    },
+    {
+      "en": "Stress the contrast in mood is weather; evidence steadies the needle.",
+      "zh": "在 mood is weather 与 evidence steadies the needle 中突出对比重音。"
+    },
+    {
+      "en": "Use a calm falling tone for firm decisions, without sounding rigid.",
+      "zh": "表达坚定决定时用沉稳降调，但不要僵硬。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are helping a thoughtful friend hear their own tested judgment.",
+      "zh": "跟读时，想象你在帮助一位深思熟虑的朋友听见自己经受检验的判断。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the navigation images clear.",
+        "zh": "第一遍：把导航意象读清楚。"
+      },
+      {
+        "en": "Pass two: sharpen each contrast without raising your volume.",
+        "zh": "第二遍：读清每组对比，但不要提高音量。"
+      },
+      {
+        "en": "Pass three: carry responsibility and hope into the ending.",
+        "zh": "第三遍：把责任感与希望带进结尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What evidence from your own life deserves more weight in a current decision?",
+      "zh": "你过往经历中的哪项证据，值得在当前决定中占更大分量？"
+    },
+    {
+      "en": "Where would changing course be wise navigation rather than failure?",
+      "zh": "在哪件事上，改变方向是明智导航，而不是失败？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/trust-the-compass-you-have-earned/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/trust-the-compass-you-have-earned/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/trust-the-compass-you-have-earned/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/trust-the-compass-you-have-earned/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/trust-the-compass-you-have-earned/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/trust-the-compass-you-have-earned/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/trust-the-compass-you-have-earned/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/trust-the-compass-you-have-earned/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/trust-the-compass-you-have-earned/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/trust-the-compass-you-have-earned/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/trust-the-compass-you-have-earned/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/trust-the-compass-you-have-earned/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/trust-the-compass-you-have-earned/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/trust-the-compass-you-have-earned/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/trust-the-compass-you-have-earned/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/trust-the-compass-you-have-earned/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/trust-the-compass-you-have-earned/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/trust-the-compass-you-have-earned/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/trust-the-compass-you-have-earned/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/trust-the-compass-you-have-earned/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/trust-the-compass-you-have-earned/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/trust-the-compass-you-have-earned/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/trust-the-compass-you-have-earned/clips/sources_0.mp3"
+    }
+  }
+}

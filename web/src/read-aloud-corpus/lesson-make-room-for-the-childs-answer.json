@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "make-room-for-the-childs-answer",
+  "title": {
+    "en": "Make Room for the Child’s Answer",
+    "zh": "给孩子的答案留出空间"
+  },
+  "subtitle": {
+    "en": "An original reflection on patient parenting, honest questions, and the dignity of a developing mind.",
+    "zh": "一篇原创美文：关于耐心养育、真诚提问，以及尊重一颗正在成长的心。"
+  },
+  "tags": [
+    "Parenting",
+    "Listening",
+    "Patience",
+    "Trust"
+  ],
+  "sources": [
+    {
+      "title": "The Secret Garden",
+      "author": "Frances Hodgson Burnett",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/17396",
+      "note": {
+        "en": "Public-domain inspiration from the novel’s attention to childhood, growth, and responsive care; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公版小说对童年、成长与回应式关怀的关注；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with patient warmth. Let each question sound like an invitation rather than a test.",
+    "zh": "带着耐心与温度朗读。让每个问题都像邀请，而不是考试。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Space Before an Answer",
+      "zh": "答案之前的空间"
+    },
+    "intro": {
+      "en": "This original passage explores what children hear when adults slow down enough to receive an unfinished thought.",
+      "zh": "这篇原创文章探讨：当大人愿意放慢速度，接住一个尚未成形的想法时，孩子听见了什么。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Quick Rescue",
+          "zh": "1. 迅速的解围"
+        },
+        "text": "A child pauses halfway through a story. The missing word is obvious, and an adult supplies it with cheerful efficiency. Nothing cruel has happened. The conversation moves on. Yet a small opportunity has vanished: the child was learning how to search, choose, and risk being slightly wrong in public. Adults often rescue because we know how uncomfortable silence can feel. We mistake speed for help. But a developing voice needs more than correct vocabulary. It needs the experience of discovering that other people can wait while a thought finds its own door.",
+        "coaching": {
+          "en": "Keep the opening scene light, then let the hidden cost become clear without blame.",
+          "zh": "开头场景读得轻一些，再让隐形的代价自然显现，不要带责备。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Ask a Real Question",
+          "zh": "2. 问一个真正的问题"
+        },
+        "text": "Children quickly recognize questions whose answers have already been decided. What was the lesson? Why should you apologize? These may be necessary prompts, but they are narrow corridors. A real question contains some open sky: What surprised you? What did you wish the other person understood? What would you try if the first plan failed? Such questions do not abandon guidance. They gather information before guidance begins. They tell a child, Your inner world is not a problem I must solve from outside. It is a place we can learn to enter together.",
+        "coaching": {
+          "en": "Contrast the narrow questions with the open ones. Give the final sentence calm dignity.",
+          "zh": "读出封闭问题与开放问题的差别。最后一句要沉静而有尊严。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Hold the Boundary, Keep the Door Open",
+          "zh": "3. 守住边界，也留着门"
+        },
+        "text": "Listening does not mean that every wish becomes a rule. Bedtime can remain bedtime; an unsafe choice can still receive a firm no. The art is to separate the boundary from the humiliation of not being heard. You may say, I understand why you want to stay, and we are leaving now. Both halves matter. The first protects connection; the second protects structure. When adults can carry empathy and authority in the same voice, children learn that disagreement need not threaten belonging. A limit becomes easier to meet when it does not erase the person meeting it.",
+        "coaching": {
+          "en": "Use equal weight for empathy and authority. Keep the quoted line firm but kind.",
+          "zh": "同等重视共情与权威。引用句要坚定，但保持温和。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Let the Thought Return",
+          "zh": "4. 让想法再回来"
+        },
+        "text": "Some answers arrive after the conversation is over: in the car, beside a night-light, or while shoes are being tied the next morning. Leave a path back. Say, You do not have to explain everything now; we can return to it. Then remember to return. This teaches more than communication. It teaches that a mind may revise itself without shame, that difficult feelings can survive the night, and that love is not withdrawn when language fails. One day the child will speak to friends, colleagues, perhaps children of their own. In the patience of that future voice, your waiting may still be heard.",
+        "coaching": {
+          "en": "Slow down through the everyday images. Let the ending feel spacious, not sentimental.",
+          "zh": "日常画面处放慢速度。结尾要开阔，不要煽情。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "efficiency",
+      "meaning": {
+        "en": "The ability to do something with little wasted time or effort.",
+        "zh": "效率；用较少时间或精力完成事情的能力。"
+      },
+      "use": {
+        "en": "Efficiency is useful, but it is not always the same as care.",
+        "zh": "效率很有用，但并不总等同于关怀。"
+      }
+    },
+    {
+      "term": "developing voice",
+      "meaning": {
+        "en": "A person’s emerging ability to express thoughts and identity.",
+        "zh": "正在发展的声音；一个人逐渐形成的表达思想与身份的能力。"
+      },
+      "use": {
+        "en": "A developing voice needs time to become confident.",
+        "zh": "正在成长的表达需要时间才能变得自信。"
+      }
+    },
+    {
+      "term": "prompt",
+      "meaning": {
+        "en": "A question or cue that encourages a response.",
+        "zh": "提示；鼓励对方作出回应的问题或线索。"
+      },
+      "use": {
+        "en": "Her prompt opened a more honest conversation.",
+        "zh": "她的提问开启了更坦诚的对话。"
+      }
+    },
+    {
+      "term": "corridor",
+      "meaning": {
+        "en": "Literally a passage; figuratively, a narrow range of possible choices.",
+        "zh": "走廊；比喻有限而狭窄的选择空间。"
+      },
+      "use": {
+        "en": "The question left us in a narrow corridor.",
+        "zh": "这个问题只给我们留下了狭窄的选择空间。"
+      }
+    },
+    {
+      "term": "authority",
+      "meaning": {
+        "en": "The responsibility and power to guide or decide.",
+        "zh": "权威；引导或作出决定的责任与力量。"
+      },
+      "use": {
+        "en": "She used authority without becoming harsh.",
+        "zh": "她运用权威，却没有变得严厉。"
+      }
+    },
+    {
+      "term": "withdraw",
+      "meaning": {
+        "en": "To remove or take back something previously offered.",
+        "zh": "撤回；收回先前给予的事物。"
+      },
+      "use": {
+        "en": "Respect should not be withdrawn during disagreement.",
+        "zh": "即使有分歧，也不应收回尊重。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Let pauses show thoughtfulness without losing forward motion.",
+      "zh": "用停顿表现思考，同时保持向前的语流。"
+    },
+    {
+      "en": "Use gentle contrastive stress in sentences that hold two truths.",
+      "zh": "在同时包含两层真实的句子中，用柔和的对比重音。"
+    },
+    {
+      "en": "Keep quoted speech natural, warm, and clearly articulated.",
+      "zh": "引用话语要自然、温暖，并保持清晰咬字。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are speaking to a thoughtful parent who wants both closeness and clarity.",
+      "zh": "跟读时，想象你正对一位既重视亲密也重视清晰边界的父母说话。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the everyday scenes easy to see.",
+        "zh": "第一遍：让日常场景清晰可见。"
+      },
+      {
+        "en": "Pass two: sharpen each contrast without sounding critical.",
+        "zh": "第二遍：读清每组对比，但不要带批判口吻。"
+      },
+      {
+        "en": "Pass three: carry patience into the final image.",
+        "zh": "第三遍：把耐心带进最后的画面。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "When do you tend to answer too quickly for someone younger?",
+      "zh": "你什么时候容易替年幼的人过快作答？"
+    },
+    {
+      "en": "What real question could open more sky in your next conversation?",
+      "zh": "下一次对话中，哪个真正的问题能打开更广阔的空间？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/make-room-for-the-childs-answer/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/make-room-for-the-childs-answer/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/make-room-for-the-childs-answer/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/make-room-for-the-childs-answer/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/make-room-for-the-childs-answer/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/make-room-for-the-childs-answer/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/make-room-for-the-childs-answer/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/make-room-for-the-childs-answer/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/make-room-for-the-childs-answer/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/make-room-for-the-childs-answer/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/make-room-for-the-childs-answer/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/make-room-for-the-childs-answer/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/make-room-for-the-childs-answer/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/make-room-for-the-childs-answer/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/make-room-for-the-childs-answer/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/make-room-for-the-childs-answer/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/make-room-for-the-childs-answer/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/make-room-for-the-childs-answer/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/make-room-for-the-childs-answer/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/make-room-for-the-childs-answer/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/make-room-for-the-childs-answer/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/make-room-for-the-childs-answer/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/make-room-for-the-childs-answer/clips/sources_0.mp3"
+    }
+  }
+}

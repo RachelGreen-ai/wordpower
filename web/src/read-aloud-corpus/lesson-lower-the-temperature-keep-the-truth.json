@@ -1,0 +1,242 @@
+{
+  "lessonId": "lower-the-temperature-keep-the-truth",
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "title": {
+    "en": "Lower the Temperature, Keep the Truth",
+    "zh": "降下温度，守住真话"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm communication, clean boundaries, and the courage to speak without adding heat.",
+    "zh": "一篇原创美文：关于冷静沟通、清晰边界，以及不添火也敢说真话的勇气。"
+  },
+  "tags": [
+    "Communication",
+    "Boundaries",
+    "Composure",
+    "Courage"
+  ],
+  "sources": [
+    {
+      "title": "On Liberty",
+      "author": "John Stuart Mill",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "note": {
+        "en": "Public-domain inspiration for candid disagreement and individual dignity; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中坦诚分歧与个体尊严的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with composed clarity. Keep your pace measured and let precise words carry the strength.",
+    "zh": "用沉着清晰的声音朗读。保持从容语速，让准确的词语承载力量。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Voice That Does Not Add Fire",
+      "zh": "不再添火的声音"
+    },
+    "intro": {
+      "en": "This original passage explores how to remain truthful when a conversation becomes hot.",
+      "zh": "这篇原创文章探讨：当对话升温时，如何仍然忠于事实与内心。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Heat Is Not the Same as Light",
+          "zh": "1. 热度不等于光亮"
+        },
+        "text": "A tense conversation can make volume feel like evidence. We repeat the point, sharpen the adjective, and add an old injury for support. The room grows hotter, yet nothing becomes easier to see. Heat narrows attention. It makes each person listen for threat instead of meaning. Calm speech is not the absence of conviction; it is the decision to stop feeding the part of conflict that cannot think. Before answering, lower your shoulders. Name the present issue in one clean sentence. A small reduction in temperature may return enough light for both people to recognize the actual problem.",
+        "coaching": {
+          "en": "Begin with contained tension. Slow down at the distinction between heat and light.",
+          "zh": "开头保持克制的紧张感。在 heat 与 light 的区别处放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Remove the Extra Charge",
+          "zh": "2. 去掉多余的指控"
+        },
+        "text": "Many true complaints arrive wrapped in claims that cannot be defended: You always dismiss me. You never care what happens. The absolute words carry emotional history, but they also offer an easy escape. One exception can distract from the real concern. Precision is stronger. Say what happened, what effect it had, and what you need next: When the plan changed without a message, I waited for an hour. Please tell me before you change it again. Specific language may sound less dramatic, but it is harder to misunderstand and easier to answer with action.",
+        "coaching": {
+          "en": "Let the absolute claims sound recognizably human, not mocking. Make the precise request direct and steady.",
+          "zh": "绝对化指控要读得真实，不要嘲讽。具体请求要直接、稳定。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep the Boundary Short",
+          "zh": "3. 让边界简短"
+        },
+        "text": "A boundary weakens when it is buried beneath a courtroom speech. We explain until the other person agrees with every reason, as if permission were required. Often a boundary needs only a clear condition and a clear response: If insults continue, I will end this call and we can try tomorrow. The sentence does not diagnose character or predict the future. It describes what you will do. Then the difficult work is consistency. A calm boundary may disappoint someone; disappointment is not proof of cruelty. Respect includes refusing to turn another person into the manager of your limits.",
+        "coaching": {
+          "en": "Read the example boundary slowly and plainly. Keep disappointment and cruelty clearly distinct.",
+          "zh": "示例边界要缓慢、朴实。清楚区分 disappointment 与 cruelty。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave a Door for Repair",
+          "zh": "4. 为修复留一扇门"
+        },
+        "text": "Not every conversation ends in agreement. A useful ending may be smaller: We understand the point of disagreement, no new wound has been added, and a later conversation remains possible. Repair needs such modest doors. We can say, I am too upset to continue well, but I want to return to this. We can acknowledge one fair point without surrendering the whole argument. We can apologize for the blow without erasing the truth that needed speaking. Mature communication is not polished peace at any price. It is honest contact with enough restraint to protect tomorrow.",
+        "coaching": {
+          "en": "Give the smaller outcomes real value. End with warmth on protect tomorrow.",
+          "zh": "让较小的成果也显得有价值。结尾 protect tomorrow 要带温度。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "conviction",
+      "meaning": {
+        "en": "A firmly held belief.",
+        "zh": "坚定信念。"
+      },
+      "use": {
+        "en": "She spoke with conviction but without hostility.",
+        "zh": "她说得坚定，却没有敌意。"
+      }
+    },
+    {
+      "term": "absolute",
+      "meaning": {
+        "en": "Complete and without exception.",
+        "zh": "绝对的；没有例外的。"
+      },
+      "use": {
+        "en": "Absolute language can hide the specific issue.",
+        "zh": "绝对化语言会掩盖具体问题。"
+      }
+    },
+    {
+      "term": "precision",
+      "meaning": {
+        "en": "The quality of being exact and accurate.",
+        "zh": "精确；准确而细致的品质。"
+      },
+      "use": {
+        "en": "Precision made the request easier to follow.",
+        "zh": "准确表达让请求更容易被执行。"
+      }
+    },
+    {
+      "term": "consistency",
+      "meaning": {
+        "en": "The quality of acting in the same reliable way over time.",
+        "zh": "一致性；长期以同样可靠方式行事。"
+      },
+      "use": {
+        "en": "A boundary gains strength through consistency.",
+        "zh": "边界通过始终如一而获得力量。"
+      }
+    },
+    {
+      "term": "surrender",
+      "meaning": {
+        "en": "To give up control, a position, or a claim.",
+        "zh": "放弃；交出控制、立场或主张。"
+      },
+      "use": {
+        "en": "Acknowledging one point is not surrender.",
+        "zh": "承认一点并不等于投降。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "Calm control over one’s words or actions.",
+        "zh": "克制；对言行的冷静控制。"
+      },
+      "use": {
+        "en": "Her restraint protected the conversation.",
+        "zh": "她的克制保护了这场对话。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep final consonants clear in heat, light, fact, and respect.",
+      "zh": "清楚读出 heat、light、fact、respect 的词尾辅音。"
+    },
+    {
+      "en": "Use contrastive stress in heat is not the same as light.",
+      "zh": "在 heat is not the same as light 中使用对比重音。"
+    },
+    {
+      "en": "Pause around boundary statements so they sound deliberate, not threatening.",
+      "zh": "边界句前后适当停顿，使其显得经过思考，而非威胁。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you must protect both the truth and the possibility of tomorrow’s conversation.",
+      "zh": "跟读时，想象你既要守住真话，也要保护明天继续对话的可能。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep your pace measured when tension rises.",
+        "zh": "第一遍：紧张感上升时仍保持从容语速。"
+      },
+      {
+        "en": "Pass two: make specific requests clean and actionable.",
+        "zh": "第二遍：让具体请求清晰、可执行。"
+      },
+      {
+        "en": "Pass three: finish with firmness and an open door.",
+        "zh": "第三遍：以坚定收束，同时留一扇门。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which absolute word could you replace with one specific observation?",
+      "zh": "你可以把哪个绝对化词语换成一项具体观察？"
+    },
+    {
+      "en": "What boundary could become clearer if you made it shorter?",
+      "zh": "哪条边界如果说得更短，会变得更清晰？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/lower-the-temperature-keep-the-truth/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/lower-the-temperature-keep-the-truth/clips/sources_0.mp3"
+    }
+  }
+}
