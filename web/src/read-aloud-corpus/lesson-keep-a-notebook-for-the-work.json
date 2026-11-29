@@ -1,0 +1,244 @@
+{
+  "lessonId": "keep-a-notebook-for-the-work",
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "title": {
+    "en": "Keep a Notebook for the Work",
+    "zh": "为你的工作留一本笔记"
+  },
+  "subtitle": {
+    "en": "An original reflection on craft, honest records, and the quiet intelligence that grows beside experience.",
+    "zh": "一篇原创美文：关于手艺、诚实记录，以及在经验身旁悄然生长的智慧。"
+  },
+  "tags": [
+    "Learning",
+    "Career",
+    "Craft",
+    "Reflection",
+    "Growth"
+  ],
+  "sources": [
+    {
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20203",
+      "note": {
+        "en": "Public-domain inspiration for deliberate self-education, practical habits, and learning through reflection; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版自传中关于主动自学、务实习惯与反思学习的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded curiosity. Give the concrete details a clean rhythm, and let the reflective sentences breathe.",
+    "zh": "带着踏实的好奇心朗读。具体细节要节奏清楚，反思性的句子要留出呼吸。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Record Beside the Result",
+      "zh": "结果旁边的记录"
+    },
+    "intro": {
+      "en": "This original passage explores how a modest notebook can turn daily work into a patient education.",
+      "zh": "这篇原创文章探讨：一本朴素的笔记，如何把日常工作变成一场耐心的教育。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Save What the Day Teaches",
+          "zh": "1. 留住一天教你的事"
+        },
+        "text": "At the end of a working day, the finished result receives most of the attention: the repaired engine starts, the lesson is delivered, the proposal leaves the outbox. Yet the day has produced another kind of value, one that vanishes easily. A customer used an unexpected phrase. A tool failed in a particular order. A student understood the third example but not the first two. Write these details down while they are still warm. Do not wait for a grand insight. Experience rarely announces its curriculum. It leaves small marks, and a notebook gives those marks somewhere to remain.",
+        "coaching": {
+          "en": "Begin practically and unhurriedly. Build gentle momentum through the examples, then soften the final image.",
+          "zh": "开头要务实从容。几个例子逐渐积累节奏，最后的意象读得柔和一些。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Record the Decision, Not Only the Outcome",
+          "zh": "2. 不只记录结果，也记录决定"
+        },
+        "text": "Results can mislead when they are separated from the decisions that produced them. A careful plan may meet bad weather; a careless guess may enjoy good luck. If you write only “success” or “failure,” you may reward the wrong habit. Record what you knew, what you assumed, and why one path seemed better than another. Later, compare the reasoning with what actually happened. This practice does not turn life into a laboratory. It simply protects you from hindsight, that confident storyteller who claims the ending was obvious all along. Good judgment grows when memory is given evidence instead of applause or blame.",
+        "coaching": {
+          "en": "Give the contrast between planning and luck crisp emphasis. Keep the sentence about hindsight lightly wry, not bitter.",
+          "zh": "清晰强调计划与运气的对比。谈到“事后聪明”时带一点轻微的幽默，不要苦涩。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Look for the Returning Pattern",
+          "zh": "3. 寻找反复出现的模式"
+        },
+        "text": "One note is an incident; twenty notes may reveal a pattern. Perhaps difficult conversations go better before lunch. Perhaps your best designs begin with a rough sketch made away from the screen. Perhaps the same delay appears whenever responsibility has no clear owner. Patterns make improvement specific. Instead of promising to “communicate better,” you can send the summary before the meeting ends. Instead of demanding more inspiration, you can protect the hour when ideas reliably arrive. The notebook becomes useful not because it knows you perfectly, but because it notices recurrence. It turns vague self-criticism into a question that can be tested by Tuesday.",
+        "coaching": {
+          "en": "Let the repeated “perhaps” phrases sound exploratory. Land the final sentence with warmth and a touch of humor.",
+          "zh": "几个“perhaps”要读出探索感。最后一句要温暖，并带一点幽默。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Let the Record Change With You",
+          "zh": "4. 让记录与你一同变化"
+        },
+        "text": "A working notebook should not become a courtroom where an earlier version of you is forever on trial. Its purpose is revision. Cross out a rule that no longer fits. Mark the advice you once resisted and now understand. Leave space beside an old certainty for a better question. Skill is not a staircase climbed in perfect order; it is a conversation between attention and time. The record lets you hear both voices. Years later, you may open to a page and meet the person who was still learning what you now do without effort. Treat that person kindly. They carried the confusion long enough to hand you a craft.",
+        "coaching": {
+          "en": "Read the opening firmly but kindly. Slow through the final three sentences and give “a conversation between attention and time” room to resonate.",
+          "zh": "开头坚定而友善。最后三句放慢，让“注意力与时间的对话”充分回响。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "curriculum",
+      "meaning": {
+        "en": "The subjects or lessons included in a course of learning.",
+        "zh": "课程内容；一套学习中包含的知识与经验。"
+      },
+      "use": {
+        "en": "Daily practice has a curriculum that no handbook can fully predict.",
+        "zh": "日常实践自有一套任何手册都无法完全预见的课程。"
+      }
+    },
+    {
+      "term": "assumption",
+      "meaning": {
+        "en": "Something accepted as true without complete proof.",
+        "zh": "未经充分证明便被当作真实的假设。"
+      },
+      "use": {
+        "en": "Write down the assumption before the result makes it invisible.",
+        "zh": "在结果让假设变得隐形之前，先把它写下来。"
+      }
+    },
+    {
+      "term": "hindsight",
+      "meaning": {
+        "en": "Understanding an event more clearly after it has happened.",
+        "zh": "事后回看时获得的认识；事后之明。"
+      },
+      "use": {
+        "en": "Hindsight can make a difficult decision look deceptively simple.",
+        "zh": "事后之明会让一个艰难决定显得过分简单。"
+      }
+    },
+    {
+      "term": "recurrence",
+      "meaning": {
+        "en": "The act of happening again, often repeatedly.",
+        "zh": "再次发生；反复出现。"
+      },
+      "use": {
+        "en": "The recurrence of the same delay pointed to a broken process.",
+        "zh": "同一种延误反复出现，说明流程出了问题。"
+      }
+    },
+    {
+      "term": "revision",
+      "meaning": {
+        "en": "A change made to improve an idea, plan, or piece of work.",
+        "zh": "为改进想法、计划或作品而进行的修改。"
+      },
+      "use": {
+        "en": "Revision is evidence that attention has continued.",
+        "zh": "修改证明你的注意与思考仍在继续。"
+      }
+    },
+    {
+      "term": "craft",
+      "meaning": {
+        "en": "Skill developed through thoughtful, repeated practice.",
+        "zh": "通过有意识的反复实践形成的技艺。"
+      },
+      "use": {
+        "en": "Her craft was built from small observations kept over many years.",
+        "zh": "她的技艺来自多年积累的细小观察。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link “write these details down” smoothly, keeping the final consonants clear without striking them too hard.",
+      "zh": "顺畅连读“write these details down”，词尾辅音要清楚，但不要过重。"
+    },
+    {
+      "en": "In “what you knew, what you assumed,” stress knew and assumed to make the parallel structure audible.",
+      "zh": "在“what you knew, what you assumed”中重读 knew 和 assumed，让平行结构听得出来。"
+    },
+    {
+      "en": "For “a conversation between attention and time,” keep the unstressed words light and let attention and time carry the phrase.",
+      "zh": "读“a conversation between attention and time”时，弱读功能词，让 attention 与 time 承担句子重心。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow for calm authority: observe first, name the pattern, and end with a generous view of growth.",
+      "zh": "跟读时练习沉稳的表达：先观察，再说出模式，最后以宽厚的成长观收束。"
+    },
+    "steps": [
+      {
+        "en": "Write these details down while they are still warm.",
+        "zh": "趁这些细节还带着温度，把它们写下来。"
+      },
+      {
+        "en": "Patterns make improvement specific.",
+        "zh": "模式让改进变得具体。"
+      },
+      {
+        "en": "Skill is a conversation between attention and time.",
+        "zh": "技艺是注意力与时间之间的对话。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What detail from your recent work deserves to be recorded before it fades?",
+      "zh": "最近的工作中，有哪个细节值得在淡忘之前记下来？"
+    },
+    {
+      "en": "Which repeated pattern could become one small experiment this week?",
+      "zh": "哪个反复出现的模式，可以变成本周的一次小实验？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/keep-a-notebook-for-the-work/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/keep-a-notebook-for-the-work/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/keep-a-notebook-for-the-work/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/keep-a-notebook-for-the-work/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/keep-a-notebook-for-the-work/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/keep-a-notebook-for-the-work/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/keep-a-notebook-for-the-work/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/keep-a-notebook-for-the-work/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/keep-a-notebook-for-the-work/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/keep-a-notebook-for-the-work/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/keep-a-notebook-for-the-work/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/keep-a-notebook-for-the-work/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/keep-a-notebook-for-the-work/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/keep-a-notebook-for-the-work/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/keep-a-notebook-for-the-work/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/keep-a-notebook-for-the-work/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/keep-a-notebook-for-the-work/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/keep-a-notebook-for-the-work/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/keep-a-notebook-for-the-work/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/keep-a-notebook-for-the-work/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/keep-a-notebook-for-the-work/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/keep-a-notebook-for-the-work/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/keep-a-notebook-for-the-work/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/keep-a-notebook-for-the-work/clips/sources_0.mp3"
+    }
+  }
+}

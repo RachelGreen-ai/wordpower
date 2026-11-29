@@ -129,6 +129,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Keep a Field Notebook](https://wordpower-seven.vercel.app/read-aloud/keep-a-field-notebook): An original reflection on attention, patient observation, and learning to see before we explain.
 - [Keep a Ledger of Surprises](https://wordpower-seven.vercel.app/read-aloud/keep-a-ledger-of-surprises): An original reflection on intelligent mistakes, honest review, and turning experience into better judgment.
 - [Keep a Light in the Window](https://wordpower-seven.vercel.app/read-aloud/keep-a-light-in-the-window): An original reflection on hospitality, belonging, and the quiet courage of making room.
+- [Keep a Notebook for the Work](https://wordpower-seven.vercel.app/read-aloud/keep-a-notebook-for-the-work): An original reflection on craft, honest records, and the quiet intelligence that grows beside experience.
 - [Keep a Notebook for Wonder](https://wordpower-seven.vercel.app/read-aloud/keep-a-notebook-for-wonder): An original reflection on scientific curiosity, exact observation, and the discipline of staying surprised.
 - [Keep a Private Measure](https://wordpower-seven.vercel.app/read-aloud/keep-a-private-measure): An original reflection on self-trust, borrowed standards, and the quiet discipline of choosing what counts.
 - [Keep a Question on the Table](https://wordpower-seven.vercel.app/read-aloud/keep-a-question-on-the-table): An original reflection on scientific curiosity, patient observation, and the courage to revise a cherished idea.
