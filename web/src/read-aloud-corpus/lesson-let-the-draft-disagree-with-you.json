@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-draft-disagree-with-you",
+  "title": {
+    "en": "Let the Draft Disagree with You",
+    "zh": "让初稿与你意见不同"
+  },
+  "subtitle": {
+    "en": "An original reflection on revision, useful resistance, and the working courage to change one’s mind.",
+    "zh": "一篇原创美文：关于修改、有益的阻力，以及改变想法所需的实践勇气。"
+  },
+  "tags": [
+    "Learning",
+    "Craft",
+    "Career",
+    "Self-Trust"
+  ],
+  "sources": [
+    {
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20203",
+      "note": {
+        "en": "Public-domain inspiration for deliberate practice, self-correction, and learning through written reflection; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中关于刻意练习、自我修正与书面反思的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical confidence. Make the moments of correction sound curious rather than ashamed.",
+    "zh": "用务实而自信的声音朗读。读到修正时要有好奇感，而不是羞愧感。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Page That Pushes Back",
+      "zh": "会推回来的那一页"
+    },
+    "intro": {
+      "en": "This original passage considers why good work often begins when our first version refuses to support our first idea.",
+      "zh": "这篇原创文章思考：为什么当第一版不再支持最初想法时，真正的好作品才常常开始。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Put the Thought Where You Can See It",
+          "zh": "1. 把想法放到眼前"
+        },
+        "text": "An idea inside the mind can feel complete because it has no edges. Put it into a paragraph, a sketch, a spreadsheet, or a spoken rehearsal, and the missing parts become visible. The opening promises one direction while the conclusion walks elsewhere. The plan depends on time no one actually has. The explanation sounds clear until another person asks one plain question. This is not betrayal by the draft. It is service. Work outside the mind develops weight and resistance. It gives us something firmer than confidence: a surface against which confidence can be tested.",
+        "coaching": {
+          "en": "Begin with ease, then sharpen each revealed flaw. Give service a warm, surprising emphasis.",
+          "zh": "开头自然展开，再把每个暴露的问题读清楚。service 要带着温暖而意外的强调。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Diagnose Before You Decorate",
+          "zh": "2. 装饰之前先诊断"
+        },
+        "text": "When a draft feels weak, polishing can become a form of delay. We replace a verb, adjust a color, tidy the slide, and avoid the structural question. What is this trying to do, and where does it stop doing it? Diagnosis may require removing the sentence we like best or admitting that the elegant feature solves no real problem. Such decisions sting because effort creates attachment. Yet craft is not loyalty to every hour already spent. Craft is loyalty to the purpose that made the hours worth spending.",
+        "coaching": {
+          "en": "Keep the small polishing actions brisk. Slow down for the diagnostic question and the final definition of craft.",
+          "zh": "几个小修饰动作要利落。诊断问题和最后对 craft 的定义处放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Ask for Friction, Not Approval",
+          "zh": "3. 寻找摩擦，而非赞同"
+        },
+        "text": "Useful feedback does not merely announce a preference. It shows where another mind lost the path. Ask a reader what they expected next, a colleague which assumption seems fragile, or a listener where attention began to drift. Then resist explaining immediately. An explanation can rescue the conversation while leaving the work unchanged. Listen for patterns rather than obeying every comment. One puzzled response may be taste; three may reveal a broken bridge. Mature self-trust is neither stubbornness nor surrender. It is the ability to receive friction, examine it, and choose a response deliberately.",
+        "coaching": {
+          "en": "Make the three feedback questions inviting. Balance stubbornness and surrender with equal weight.",
+          "zh": "三个反馈问题要有邀请感。stubbornness 与 surrender 要读得同等有力。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Keep a Record of Revision",
+          "zh": "4. 记录每次修改"
+        },
+        "text": "Save more than the clean final version. Keep a brief note of what changed and why. Over time, revision leaves a map of judgment: where you tend to rush, which criticism repeatedly helps, what kind of problem becomes clear only after rest. This record turns improvement from a mood into a method. It also protects against false modesty. You can see skills that once required strain becoming ordinary. The draft disagreed with you, and you stayed in the conversation. That is one quiet shape of professional courage: not defending the first answer, but building a better one in public.",
+        "coaching": {
+          "en": "Let the revision map feel concrete. Close with steady pride, not triumph.",
+          "zh": "让修改地图显得具体可见。结尾要有稳健的自豪感，不要高昂炫耀。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "rehearsal",
+      "meaning": {
+        "en": "A practice performance before the final one.",
+        "zh": "排练；正式呈现前的练习。"
+      },
+      "use": {
+        "en": "The rehearsal revealed a weak transition.",
+        "zh": "排练暴露了一个薄弱的过渡。"
+      }
+    },
+    {
+      "term": "diagnose",
+      "meaning": {
+        "en": "Identify the cause of a problem.",
+        "zh": "诊断；找出问题的原因。"
+      },
+      "use": {
+        "en": "We diagnosed the delay before changing the plan.",
+        "zh": "我们先找出延误原因，再调整计划。"
+      }
+    },
+    {
+      "term": "structural",
+      "meaning": {
+        "en": "Related to the basic organization of something.",
+        "zh": "结构性的；与事物基本组织方式有关的。"
+      },
+      "use": {
+        "en": "The essay had a structural problem.",
+        "zh": "这篇文章存在结构问题。"
+      }
+    },
+    {
+      "term": "friction",
+      "meaning": {
+        "en": "Resistance that makes movement harder; here, useful challenge.",
+        "zh": "摩擦；此处指有益的挑战。"
+      },
+      "use": {
+        "en": "Good feedback created useful friction.",
+        "zh": "好的反馈带来了有益的摩擦。"
+      }
+    },
+    {
+      "term": "deliberately",
+      "meaning": {
+        "en": "With careful and conscious intention.",
+        "zh": "审慎地；带着清楚而自觉的意图。"
+      },
+      "use": {
+        "en": "She responded deliberately rather than defensively.",
+        "zh": "她审慎回应，而不是本能防御。"
+      }
+    },
+    {
+      "term": "modesty",
+      "meaning": {
+        "en": "A tendency not to exaggerate one’s importance or ability.",
+        "zh": "谦逊；不夸大自身重要性或能力。"
+      },
+      "use": {
+        "en": "Evidence kept his modesty honest.",
+        "zh": "证据让他的谦逊保持真实。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep consonant clusters clear in drafts, asks, strengths, and first.",
+      "zh": "清楚读出 drafts、asks、strengths、first 中的辅音群。"
+    },
+    {
+      "en": "Stress the contrast in friction, not approval.",
+      "zh": "在 friction, not approval 中读出清晰对比。"
+    },
+    {
+      "en": "Use firm downward intonation for short diagnostic questions.",
+      "zh": "简短的诊断问题使用坚定的降调。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are advising a capable colleague whose work deserves honest revision.",
+      "zh": "跟读时，想象你在建议一位有能力的同事，其作品值得诚实修改。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the workplace examples crisp.",
+        "zh": "第一遍：把工作场景中的例子读得利落。"
+      },
+      {
+        "en": "Pass two: make correction sound useful, not humiliating.",
+        "zh": "第二遍：让修正听起来有用，而非令人难堪。"
+      },
+      {
+        "en": "Pass three: build toward quiet professional courage.",
+        "zh": "第三遍：逐步走向安静的职业勇气。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What is one structural question your current draft is asking?",
+      "zh": "你当前的初稿正在提出哪个结构性问题？"
+    },
+    {
+      "en": "Which kind of feedback repeatedly improves your work?",
+      "zh": "哪一种反馈会反复改善你的作品？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-draft-disagree-with-you/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-draft-disagree-with-you/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-draft-disagree-with-you/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-draft-disagree-with-you/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-draft-disagree-with-you/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/let-the-draft-disagree-with-you/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-draft-disagree-with-you/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-draft-disagree-with-you/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-draft-disagree-with-you/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-draft-disagree-with-you/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-draft-disagree-with-you/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-draft-disagree-with-you/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-draft-disagree-with-you/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-draft-disagree-with-you/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-draft-disagree-with-you/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-draft-disagree-with-you/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-draft-disagree-with-you/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-draft-disagree-with-you/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-draft-disagree-with-you/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-draft-disagree-with-you/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-draft-disagree-with-you/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-draft-disagree-with-you/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-draft-disagree-with-you/clips/sources_0.mp3"
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "notice-what-the-season-edits",
+  "title": {
+    "en": "Notice What the Season Edits",
+    "zh": "留意季节改动了什么"
+  },
+  "subtitle": {
+    "en": "An original reflection on field notes, patient observation, and learning to see change before naming it.",
+    "zh": "一篇原创美文：关于田野笔记、耐心观察，以及在命名之前先看见变化。"
+  },
+  "tags": [
+    "Nature",
+    "Attention",
+    "Observation",
+    "Learning"
+  ],
+  "sources": [
+    {
+      "title": "The Natural History of Selborne",
+      "author": "Gilbert White",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20933",
+      "note": {
+        "en": "Public-domain inspiration for close, repeated observation of local nature; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品对身边自然的持续细察；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with quiet alertness. Give concrete details clean edges, and let the larger meaning arrive without hurry.",
+    "zh": "用安静而敏锐的状态朗读。把具体细节读清楚，让更深的意义从容到来。"
+  },
+  "passage": {
+    "title": {
+      "en": "The World Changes in Small Handwriting",
+      "zh": "世界用细小的字迹改变"
+    },
+    "intro": {
+      "en": "This original passage explores how repeated attention turns an ordinary route into a living record.",
+      "zh": "这篇原创文章探讨：持续的注意如何把普通路线变成一份有生命的记录。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Walk the Same Way Twice",
+          "zh": "1. 沿同一条路走两遍"
+        },
+        "text": "Choose a short route and return to it. At first, repetition may seem to offer less: the same corner, the same fence, the same narrow strip of grass. Then the edits appear. A web that held rain yesterday is empty. One branch has reddened before the rest. The shadow of the building reaches a different crack in the pavement. Novelty is loud, but change often writes in pencil. By walking the same way twice, we give the eye a previous sentence to compare with the present one. Memory becomes an instrument, not merely a storehouse.",
+        "coaching": {
+          "en": "Keep the route familiar, then brighten each small change. Land the pencil image lightly.",
+          "zh": "先读出路线的熟悉感，再让每个细微变化变得明亮。铅笔的意象要轻轻落下。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Record Before You Interpret",
+          "zh": "2. 解释之前先记录"
+        },
+        "text": "A useful field note begins with what could be checked. Three swallows crossed above the wires. The moss was dry at noon. A pale mushroom stood beside the drain. These sentences resist our appetite for instant meaning. They do not claim that nature is cheerful, troubled, or trying to send us a message. They offer evidence. Interpretation may follow, but description keeps it honest. This discipline also improves conversation. When we separate what happened from the story we built around it, disagreement becomes less threatening. We can revise the story without denying the event.",
+        "coaching": {
+          "en": "Read the three observations with exact, even rhythm. Make evidence and interpretation clearly distinct.",
+          "zh": "三个观察句要准确、匀速。把证据与解释的区别读清楚。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Names Deepen Attention",
+          "zh": "3. 让名字加深注意"
+        },
+        "text": "Learning a name can sharpen affection. A tree is no longer only a tree when we recognize the alder by the water and the plane tree shedding its patterned bark. Yet a name should open the door, not close it. Identification is the beginning of better questions: Why here? Why now? What visits it, shelters under it, or feeds on what it drops? Knowledge becomes beautiful when it increases relationship. The goal is not to label the world until it grows silent, but to speak precisely enough that more of the world can answer.",
+        "coaching": {
+          "en": "Warm the named trees, then lift the sequence of questions. Avoid sounding like a lecture.",
+          "zh": "把两种树名读得温暖，再带起一连串问题。避免说教感。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Keep a Record of Return",
+          "zh": "4. 留下一份归来的记录"
+        },
+        "text": "A notebook filled over months does more than preserve facts. It reveals the observer. We notice which details we once ignored, which predictions failed, and which ordinary sight became dear through recurrence. The page teaches humility: no visit is complete, and no season repeats itself exactly. It also teaches belonging. To know a place is not to possess it; it is to become answerable to its changes. We begin to see when the stream is lower, when the first bird returns, when a familiar tree is missing. Attention matures into care because we have learned what there is to lose.",
+        "coaching": {
+          "en": "Let the notebook feel personal but unsentimental. Close with quiet responsibility on what there is to lose.",
+          "zh": "让笔记本带有个人温度，但不要煽情。结尾用安静的责任感落在 what there is to lose。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "recurrence",
+      "meaning": {
+        "en": "The fact of happening or appearing again.",
+        "zh": "再现；再次发生或出现。"
+      },
+      "use": {
+        "en": "The recurrence of frost changed the garden.",
+        "zh": "霜冻再次出现，改变了花园。"
+      }
+    },
+    {
+      "term": "interpret",
+      "meaning": {
+        "en": "Explain the meaning of something.",
+        "zh": "解释；说明某事的含义。"
+      },
+      "use": {
+        "en": "We interpreted the silence too quickly.",
+        "zh": "我们太快解释了那段沉默。"
+      }
+    },
+    {
+      "term": "instrument",
+      "meaning": {
+        "en": "A tool used for a particular purpose.",
+        "zh": "工具；为特定目的使用的器具。"
+      },
+      "use": {
+        "en": "Her notebook became an instrument of attention.",
+        "zh": "她的笔记本成了注意力的工具。"
+      }
+    },
+    {
+      "term": "identification",
+      "meaning": {
+        "en": "The act of recognizing and naming something.",
+        "zh": "识别；认出并命名某物的过程。"
+      },
+      "use": {
+        "en": "Identification led to better questions.",
+        "zh": "识别带来了更好的问题。"
+      }
+    },
+    {
+      "term": "humility",
+      "meaning": {
+        "en": "A modest understanding of one’s limits.",
+        "zh": "谦逊；对自身局限的清醒认识。"
+      },
+      "use": {
+        "en": "Careful observation taught him humility.",
+        "zh": "细致观察教会了他谦逊。"
+      }
+    },
+    {
+      "term": "answerable",
+      "meaning": {
+        "en": "Responsible for explaining or responding to something.",
+        "zh": "负有责任的；需要作出解释或回应的。"
+      },
+      "use": {
+        "en": "We are answerable for the changes we cause.",
+        "zh": "我们要对自己造成的变化负责。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep final consonants clear in walked, branch, facts, and months.",
+      "zh": "清楚读出 walked、branch、facts、months 的词尾辅音。"
+    },
+    {
+      "en": "Use gentle contrastive stress for description and interpretation.",
+      "zh": "在 description 与 interpretation 上使用柔和的对比重音。"
+    },
+    {
+      "en": "Let the repeated why questions rise naturally without becoming dramatic.",
+      "zh": "连续的 why 问句自然上扬，不要过度戏剧化。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are guiding a friend along a familiar path newly seen.",
+      "zh": "跟读时，想象你正带朋友走一条熟悉却被重新看见的小路。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each physical detail visible.",
+        "zh": "第一遍：让每个具体细节清晰可见。"
+      },
+      {
+        "en": "Pass two: separate observation from interpretation.",
+        "zh": "第二遍：分清观察与解释。"
+      },
+      {
+        "en": "Pass three: carry attention toward quiet care.",
+        "zh": "第三遍：让注意逐渐走向安静的关怀。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What familiar route could you observe again this week?",
+      "zh": "本周你可以重新观察哪条熟悉的路线？"
+    },
+    {
+      "en": "Where would a factual note help you revise a quick interpretation?",
+      "zh": "在哪件事上，一条事实记录能帮助你修正过快的解释？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/notice-what-the-season-edits/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/notice-what-the-season-edits/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/notice-what-the-season-edits/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/notice-what-the-season-edits/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/notice-what-the-season-edits/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/notice-what-the-season-edits/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/notice-what-the-season-edits/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/notice-what-the-season-edits/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/notice-what-the-season-edits/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/notice-what-the-season-edits/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/notice-what-the-season-edits/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/notice-what-the-season-edits/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/notice-what-the-season-edits/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/notice-what-the-season-edits/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/notice-what-the-season-edits/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/notice-what-the-season-edits/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/notice-what-the-season-edits/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/notice-what-the-season-edits/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/notice-what-the-season-edits/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/notice-what-the-season-edits/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/notice-what-the-season-edits/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/notice-what-the-season-edits/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/notice-what-the-season-edits/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/notice-what-the-season-edits/clips/sources_0.mp3"
+    }
+  }
+}

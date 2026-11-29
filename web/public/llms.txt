@@ -186,6 +186,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Child Finish the Map](https://wordpower-seven.vercel.app/read-aloud/let-the-child-finish-the-map): An original reflection on guidance, useful mistakes, and the patience to let understanding take shape.
 - [Let the Child Finish](https://wordpower-seven.vercel.app/read-aloud/let-the-child-finish): An original reflection on patient listening, imperfect stories, and the trust built when adults resist supplying every answer.
 - [Let the Detail Change You](https://wordpower-seven.vercel.app/read-aloud/let-the-detail-change-you): An original reflection on patient observation, honest revision, and the courage to notice what does not fit.
+- [Let the Draft Disagree with You](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-disagree-with-you): An original reflection on revision, useful resistance, and the working courage to change one’s mind.
 - [Let the Draft Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-teach-you): An original reflection on learning by making, useful mistakes, and the intelligence that appears during revision.
 - [Let the Evidence Surprise You](https://wordpower-seven.vercel.app/read-aloud/let-the-evidence-surprise-you): An original reflection on scientific curiosity, careful observation, and the freedom to revise a cherished idea.
 - [Let the Eye Arrive Late](https://wordpower-seven.vercel.app/read-aloud/let-the-eye-arrive-late): An original reflection on drawing, patient observation, and learning to see beyond the name of a thing.
@@ -232,6 +233,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Notice Before You Correct](https://wordpower-seven.vercel.app/read-aloud/notice-before-you-correct): An original reflection on parenting, observation, and the patience that helps a child grow.
 - [Notice Before You Guide](https://wordpower-seven.vercel.app/read-aloud/notice-before-you-guide): An original reflection on parenting, patient observation, and the wisdom of making room.
 - [Notice the Season Turn](https://wordpower-seven.vercel.app/read-aloud/notice-the-season-turn): An original reflection on recovering attention through the small announcements of autumn.
+- [Notice What the Season Edits](https://wordpower-seven.vercel.app/read-aloud/notice-what-the-season-edits): An original reflection on field notes, patient observation, and learning to see change before naming it.
 - [The Patient Eye Sees More](https://wordpower-seven.vercel.app/read-aloud/patient-eye-sees-more): An original reflection on observation, curiosity, and the discipline of seeing before naming.
 - [Plant for a Season You May Not See](https://wordpower-seven.vercel.app/read-aloud/plant-for-a-season-you-may-not-see): An original reflection on stewardship, long horizons, and work whose reward belongs partly to the future.
 - [Practice the Art of Enough](https://wordpower-seven.vercel.app/read-aloud/practice-the-art-of-enough): An original reflection on gratitude, proportion, and the quiet wealth of an ordinary day.
