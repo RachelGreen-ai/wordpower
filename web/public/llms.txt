@@ -89,6 +89,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Carry Calm into the Storm](https://wordpower-seven.vercel.app/read-aloud/carry-calm-into-the-storm): An original reflection on leadership, shared uncertainty, and the practical courage of the next clear action.
 - [Carry the Decision Calmly](https://wordpower-seven.vercel.app/read-aloud/carry-the-decision-calmly): An original reflection on leadership after the meeting, when a difficult decision must become shared work.
 - [Carry the Lantern into the Fog](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-into-the-fog): An original reflection on leadership when the map is incomplete and certainty is unavailable.
+- [Carry the Lantern, Not the Spotlight](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-not-the-spotlight): An original reflection on quiet leadership, shared credit, and making useful work visible.
 - [Many Hands Make the Map](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-together): An original reflection on shared courage, neighborhood knowledge, and leadership that makes room for many hands.
 - [Carry the Smaller Lantern](https://wordpower-seven.vercel.app/read-aloud/carry-the-smaller-lantern): An original reflection on leadership, useful courage, and making uncertainty easier to cross together.
 - [Choose the Truer Sentence](https://wordpower-seven.vercel.app/read-aloud/choose-the-truer-sentence): An original reflection on calm communication, honest revision, and words that leave room for another person.
@@ -113,6 +114,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Give the Day a Clean Ending](https://wordpower-seven.vercel.app/read-aloud/give-the-day-a-clean-ending): An original reflection on evening attention, honest closure, and the quiet art of beginning again.
 - [Give the Idea a Smaller Room](https://wordpower-seven.vercel.app/read-aloud/give-the-idea-a-smaller-room): An original reflection on how creative limits can turn hesitation into invention.
 - [Give the Room a Center](https://wordpower-seven.vercel.app/read-aloud/give-the-room-a-center): An original reflection on leadership, steady speech, and restoring purpose when a group loses its way.
+- [Give the Stranger an Inner Life](https://wordpower-seven.vercel.app/read-aloud/give-the-stranger-an-inner-life): An original reflection on moral imagination, incomplete stories, and humane attention.
 - [Give the Work a Clean Edge](https://wordpower-seven.vercel.app/read-aloud/give-the-work-a-clean-edge): An original reflection on craftsmanship, useful limits, and the dignity of finishing ordinary work well.
 - [Give the Work Its Season](https://wordpower-seven.vercel.app/read-aloud/give-the-work-its-season): An original reflection on humane ambition, patient craft, and building a life at a sustainable pace.
 - [Give Them Something Real to Carry](https://wordpower-seven.vercel.app/read-aloud/give-them-something-real-to-carry): An original reflection on parenting, practical responsibility, and the dignity of being genuinely useful.
@@ -196,6 +198,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Night Resize the Day](https://wordpower-seven.vercel.app/read-aloud/let-the-night-resize-the-day): An original reflection on starlight, proportion, and returning to ordinary problems with a wider mind.
 - [Let the Orchard Keep Its Time](https://wordpower-seven.vercel.app/read-aloud/let-the-orchard-keep-its-time): An original reflection on patient growth, seasonal attention, and work that cannot be hurried without being harmed.
 - [Let the Path Interrupt You](https://wordpower-seven.vercel.app/read-aloud/let-the-path-interrupt-you): An original reflection on walking without conquest, noticing what resists hurry, and returning with a more spacious mind.
+- [Let the Question Breathe](https://wordpower-seven.vercel.app/read-aloud/let-the-question-breathe): An original reflection on reflective thinking, useful pauses, and answers that improve under attention.
 - [Let the Question Ripen](https://wordpower-seven.vercel.app/read-aloud/let-the-question-ripen): An original reflection on inquiry, patient learning, and the courage to remain unfinished.
 - [Let the River Set the Pace](https://wordpower-seven.vercel.app/read-aloud/let-the-river-set-the-pace): An original reflection on attention, recovery, and finding a pace that can carry a whole life.
 - [Let the Stars Correct Your Scale](https://wordpower-seven.vercel.app/read-aloud/let-the-stars-correct-your-scale): An original reflection on scientific wonder, proportion, and the freedom of a larger view.

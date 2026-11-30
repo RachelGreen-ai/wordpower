@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "carry-the-lantern-not-the-spotlight",
+  "title": {
+    "en": "Carry the Lantern, Not the Spotlight",
+    "zh": "提一盏灯，而不是追一束聚光"
+  },
+  "subtitle": {
+    "en": "An original reflection on quiet leadership, shared credit, and making useful work visible.",
+    "zh": "一篇原创美文：关于安静的领导力、共享功劳，以及让有用的工作被看见。"
+  },
+  "tags": [
+    "Leadership",
+    "Service",
+    "Teamwork",
+    "Courage"
+  ],
+  "sources": [
+    {
+      "title": "Twenty Years at Hull-House",
+      "author": "Jane Addams",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/6925",
+      "note": {
+        "en": "Public-domain inspiration for civic leadership through practical service; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中通过实际服务体现的公民领导力；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with useful, unshowy confidence. Let the images of light clarify the difference between attention and service.",
+    "zh": "用踏实、不张扬的自信朗读。借助光的意象，读清“吸引注意”与“服务他人”的区别。"
+  },
+  "passage": {
+    "title": {
+      "en": "Light for the Work",
+      "zh": "照亮工作的光"
+    },
+    "intro": {
+      "en": "This original passage considers leadership as helping people see, contribute, and move together.",
+      "zh": "这篇原创文章把领导力理解为帮助人们看清方向、贡献力量并共同前行。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Two Kinds of Light",
+          "zh": "1. 两种光"
+        },
+        "text": "A spotlight gathers every eye in the room. It creates a center, sharpens a silhouette, and asks us to remember who stood there. A lantern does different work. It travels at hand height. It shows the loose stone, the next step, and the face of the person walking beside us. Leadership can choose either light. One kind makes the leader more visible; the other makes the work more possible. Visibility is not wrong. Sometimes a team needs a clear voice willing to stand in public and accept responsibility. The test is what happens after attention arrives. Does the light remain on the speaker, or does it move toward the path everyone must travel?",
+        "coaching": {
+          "en": "Make spotlight and lantern visually distinct. Give the final question a searching tone.",
+          "zh": "把 spotlight 与 lantern 的画面读出区别。最后的问题要有探询感。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Name What Others Carry",
+          "zh": "2. 说出他人承担的重量"
+        },
+        "text": "Quiet work is easy to depend on and easy to overlook. Someone checks the numbers a second time. Someone notices that the newest person has not spoken. Someone remembers the promise made three meetings ago. A leader brings this labor into view, not as decoration, but as evidence of how the group truly functions. Be exact with credit. Say what was done, why it mattered, and whose judgment improved the result. General praise evaporates quickly; specific recognition teaches the room what excellence looks like. It also loosens the dangerous belief that every good outcome began at the top. Shared credit does not divide success. It reveals its real architecture.",
+        "coaching": {
+          "en": "Give each unseen contribution equal dignity. Make the credit formula crisp and usable.",
+          "zh": "让每项不显眼的贡献都得到同等尊重。把认可公式读得清晰实用。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Go First Where It Is Costly",
+          "zh": "3. 在有代价之处先行"
+        },
+        "text": "Service does not mean avoiding hard decisions. The lantern must sometimes enter the uncomfortable room first. When a plan fails, resist the instinct to distribute blame before understanding the failure. State your own part without theatre: I approved the schedule. I missed the warning. Here is what I will change. Such sentences do not weaken authority; they make authority credible. Then protect the team from panic while refusing false comfort. Courageous leadership can hold two truths together: the situation is difficult, and useful action remains available. People do not need a performance of certainty. They need enough honesty to trust the next step, and enough steadiness to take it together.",
+        "coaching": {
+          "en": "Read the admissions plainly. Build strength through the two truths held together.",
+          "zh": "承认责任时要平实。把两项同时成立的事实读出力量。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave More Light Behind",
+          "zh": "4. 留下更多的光"
+        },
+        "text": "The best measure of leadership may appear after the leader leaves the room. Can people still find the information? Can they question a decision without fear? Can someone new take responsibility without waiting for permission from a distant center? A lantern is useful because its light can be handed on. Share context, not only instructions. Teach the reason behind the standard. Build a table where disagreement can sit without becoming disloyalty. Then step back far enough for another person to see their own judgment working. The aim is not to become unnecessary overnight. It is to make capability grow in more than one pair of hands. Carry the lantern. Light the work. Let many people learn the road.",
+        "coaching": {
+          "en": "Let the questions create a practical audit. Finish with simple, generous momentum.",
+          "zh": "开头的问题要像实际检验。结尾用朴素、慷慨的节奏推进。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "silhouette",
+      "meaning": {
+        "en": "A dark outline against a lighter background.",
+        "zh": "剪影；明亮背景前的深色轮廓。"
+      },
+      "use": {
+        "en": "The light sharpened her silhouette.",
+        "zh": "灯光让她的剪影更清晰。"
+      }
+    },
+    {
+      "term": "visibility",
+      "meaning": {
+        "en": "The state of being seen or noticed.",
+        "zh": "可见度；被看见或注意到的程度。"
+      },
+      "use": {
+        "en": "Visibility should serve the work.",
+        "zh": "被看见应当服务于工作。"
+      }
+    },
+    {
+      "term": "recognition",
+      "meaning": {
+        "en": "Clear acknowledgment of contribution or value.",
+        "zh": "认可；对贡献或价值的明确肯定。"
+      },
+      "use": {
+        "en": "Specific recognition helped the team.",
+        "zh": "具体的认可帮助了团队。"
+      }
+    },
+    {
+      "term": "credible",
+      "meaning": {
+        "en": "Able to be believed or trusted.",
+        "zh": "可信的；值得信任的。"
+      },
+      "use": {
+        "en": "Honesty made the plan credible.",
+        "zh": "诚实让计划更可信。"
+      }
+    },
+    {
+      "term": "context",
+      "meaning": {
+        "en": "Circumstances that explain an event or decision.",
+        "zh": "背景信息；解释事件或决定的相关情况。"
+      },
+      "use": {
+        "en": "Share context so others can judge well.",
+        "zh": "分享背景，让别人也能良好判断。"
+      }
+    },
+    {
+      "term": "capability",
+      "meaning": {
+        "en": "The power or skill needed to do something.",
+        "zh": "能力；完成某事所需的技能。"
+      },
+      "use": {
+        "en": "Leadership grows capability.",
+        "zh": "领导力提升能力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Contrast consonants clearly in spotlight, lantern, and light.",
+      "zh": "清楚区分 spotlight、lantern 与 light 中的辅音。"
+    },
+    {
+      "en": "Stress exact action verbs: state, protect, share, teach, and build.",
+      "zh": "重读 state、protect、share、teach、build 等动作动词。"
+    },
+    {
+      "en": "Pause after each admission so accountability sounds calm.",
+      "zh": "每个责任陈述后停顿，使担当听起来沉着。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if helping a capable team find the next step without making yourself the center.",
+      "zh": "跟读时，想象你在帮助一支有能力的团队找到下一步，却不把自己放在中心。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make spotlight and lantern vivid.",
+        "zh": "第一遍：鲜明读出聚光灯与提灯。"
+      },
+      {
+        "en": "Pass two: give specific credit a confident rhythm.",
+        "zh": "第二遍：用自信节奏表达具体认可。"
+      },
+      {
+        "en": "Pass three: end with shared forward movement.",
+        "zh": "第三遍：以共同前进感收束。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Whose quiet contribution could you recognize specifically?",
+      "zh": "你可以具体肯定谁的默默贡献？"
+    },
+    {
+      "en": "What context could help someone else decide well?",
+      "zh": "哪些背景能帮助别人作出良好判断？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/carry-the-lantern-not-the-spotlight/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/carry-the-lantern-not-the-spotlight/clips/sources_0.mp3"
+    }
+  }
+}

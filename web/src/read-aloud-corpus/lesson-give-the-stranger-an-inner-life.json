@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-the-stranger-an-inner-life",
+  "title": {
+    "en": "Give the Stranger an Inner Life",
+    "zh": "还给陌生人一个内心世界"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, incomplete stories, and humane attention.",
+    "zh": "一篇原创美文：关于道德想象、不完整的故事，以及人性化关注。"
+  },
+  "tags": [
+    "Empathy",
+    "Imagination",
+    "Humanity",
+    "Judgment"
+  ],
+  "sources": [
+    {
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/145",
+      "note": {
+        "en": "Public-domain inspiration for moral imagination and the complexity of ordinary lives; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品对道德想象与普通人生复杂性的关注；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with humane restraint. Let each imagined life feel possible while keeping curiosity separate from certainty.",
+    "zh": "用有人情味的克制感朗读。让每个想象中的人生显得可能，同时区分好奇与断定。"
+  },
+  "passage": {
+    "title": {
+      "en": "Beyond the Visible Scene",
+      "zh": "可见场景之外"
+    },
+    "intro": {
+      "en": "This original passage asks what changes when we remember that every brief encounter belongs to a life we cannot fully see.",
+      "zh": "这篇原创文章追问：当我们记得每次短暂相遇都属于一个无法完全看见的人生时，会发生什么变化？"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Scene We Mistake for the Story",
+          "zh": "1. 我们误当成故事的场景"
+        },
+        "text": "A stranger blocks the grocery aisle while reading a label. A driver hesitates after the light turns green. A customer speaks too sharply to the tired person at the desk. We receive each scene already edited: no childhood, no sleepless night, no phone call that came ten minutes earlier. Still, the mind is quick to supply a title. Careless. Incompetent. Rude. A title feels efficient because it closes the file. Moral imagination begins by reopening it. Not by inventing an excuse, and not by pretending harm has not occurred, but by remembering that a visible action is a fragment. The person before us continues beyond the edge of the frame.",
+        "coaching": {
+          "en": "Keep the scenes ordinary. Give the judgments a clipped rhythm, then soften into the larger frame.",
+          "zh": "场景要日常。三个判断词读得短促，随后进入更宽广的视角。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Imagine Without Taking Possession",
+          "zh": "2. 想象，但不占有他人的故事"
+        },
+        "text": "There is a respectful way to wonder and an arrogant one. The arrogant version writes a complete secret history for someone and then believes it. The respectful version uses possibility to loosen certainty. Perhaps the cashier is learning a new system. Perhaps the silent neighbor is protecting a private grief. Perhaps neither guess is true. The point is not to solve the stranger. It is to prevent our first interpretation from becoming the only permitted one. Good imagination leaves the other person ownership of their own life. It says, There is more here than I know, and lets that sentence improve the next response. Humility is not an empty mind; it is a mind with more than one door.",
+        "coaching": {
+          "en": "Contrast the two kinds of wondering without scolding. Pause after each perhaps.",
+          "zh": "对比两种想象，但不要训斥。每个 perhaps 后停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep Accountability Human",
+          "zh": "3. 让问责仍有人情"
+        },
+        "text": "Complexity does not cancel consequence. If someone cuts the queue, breaks a promise, or speaks with contempt, we may still need to object. But we can address the action without reducing a person to it. Please join the end of the line. We agreed that you would call. I will continue when we can speak respectfully. These sentences protect a standard while refusing the pleasure of humiliation. They leave less wreckage behind. To hold someone accountable is to assume that choice remains possible—that the person is more than the worst minute we have witnessed, and capable of answering for it. Firmness becomes more durable when dignity does not have to be destroyed to support it.",
+        "coaching": {
+          "en": "Read each boundary plainly. Stress the difference between a standard and humiliation.",
+          "zh": "每个边界句都要朴实。重读“标准”与“羞辱”的区别。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Practice on the Passing Face",
+          "zh": "4. 在擦肩而过的面孔上练习"
+        },
+        "text": "The discipline can begin where no grand kindness is required. On the train, look up long enough to notice that the crowd is made of separate mornings. The nurse returning home carries one kind of fatigue; the teenager rehearsing a message carries another. You do not know their stories, and you need not stare. Simply refuse the idea that your own urgency is the only fully furnished room. This modest act changes the atmosphere inside the mind. Annoyance becomes less absolute. Curiosity enters. Courtesy finds a reason deeper than rules. Give the stranger an inner life—not one you design, but one you remember must exist. Then move through the shared world as if every passing face opens onto rooms you will never see.",
+        "coaching": {
+          "en": "Let separate mornings feel spacious. End with wonder, privacy, and shared life.",
+          "zh": "让 separate mornings 读得开阔。结尾要兼具惊奇、隐私与共同生活感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "fragment",
+      "meaning": {
+        "en": "A small, incomplete part of something larger.",
+        "zh": "片段；更大事物中不完整的一部分。"
+      },
+      "use": {
+        "en": "One reply was only a fragment of the day.",
+        "zh": "一次回答只是那一天的一个片段。"
+      }
+    },
+    {
+      "term": "interpretation",
+      "meaning": {
+        "en": "An explanation of what something means.",
+        "zh": "解读；对某事含义的解释。"
+      },
+      "use": {
+        "en": "Her first interpretation was not the only one.",
+        "zh": "她最初的解读不是唯一的。"
+      }
+    },
+    {
+      "term": "ownership",
+      "meaning": {
+        "en": "The right to control or claim something as one’s own.",
+        "zh": "所有权；控制或主张某物属于自己的权利。"
+      },
+      "use": {
+        "en": "Leave people ownership of their stories.",
+        "zh": "让人们保有自己故事的所有权。"
+      }
+    },
+    {
+      "term": "contempt",
+      "meaning": {
+        "en": "The feeling that someone is beneath respect.",
+        "zh": "轻蔑；认为某人不值得尊重。"
+      },
+      "use": {
+        "en": "Disagreement does not require contempt.",
+        "zh": "分歧并不需要轻蔑。"
+      }
+    },
+    {
+      "term": "humiliation",
+      "meaning": {
+        "en": "The pain of being made to feel ashamed or small.",
+        "zh": "羞辱；被迫感到羞耻或渺小的痛苦。"
+      },
+      "use": {
+        "en": "Correction can be firm without humiliation.",
+        "zh": "纠正可以坚定，却不必羞辱。"
+      }
+    },
+    {
+      "term": "courtesy",
+      "meaning": {
+        "en": "Polite behavior that shows respect.",
+        "zh": "礼貌；体现尊重的行为。"
+      },
+      "use": {
+        "en": "Courtesy grew from recognizing a shared world.",
+        "zh": "礼貌源于对共同世界的体认。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep consonant clusters clear in stranger, fragment, respect, and first.",
+      "zh": "清楚读出 stranger、fragment、respect、first 中的辅音组合。"
+    },
+    {
+      "en": "Use contrastive stress in a fragment, not the whole story.",
+      "zh": "在 a fragment, not the whole story 中使用对比重音。"
+    },
+    {
+      "en": "Let perhaps rise gently, then fall into an honest pause.",
+      "zh": "perhaps 轻轻升调，随后落入诚实的停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if protecting both clear standards and the unseen complexity of another life.",
+      "zh": "跟读时，想象你的声音既要守住清晰标准，也要保护另一个人生中不可见的复杂性。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the everyday scenes natural.",
+        "zh": "第一遍：把日常场景读得自然。"
+      },
+      {
+        "en": "Pass two: leave audible space around uncertainty.",
+        "zh": "第二遍：在不确定之处留出空间。"
+      },
+      {
+        "en": "Pass three: make boundaries firm and the ending humane.",
+        "zh": "第三遍：边界坚定，结尾有人情味。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which recent scene might be only a fragment?",
+      "zh": "最近哪个场景可能只是一个片段？"
+    },
+    {
+      "en": "How can you protect a standard without reducing a person to one action?",
+      "zh": "如何维护标准，却不把一个人简化为一次行为？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-the-stranger-an-inner-life/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-the-stranger-an-inner-life/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-the-stranger-an-inner-life/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-the-stranger-an-inner-life/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-the-stranger-an-inner-life/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/give-the-stranger-an-inner-life/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/give-the-stranger-an-inner-life/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-the-stranger-an-inner-life/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-the-stranger-an-inner-life/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-the-stranger-an-inner-life/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-the-stranger-an-inner-life/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-the-stranger-an-inner-life/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-the-stranger-an-inner-life/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-the-stranger-an-inner-life/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-the-stranger-an-inner-life/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-the-stranger-an-inner-life/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-the-stranger-an-inner-life/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-the-stranger-an-inner-life/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-the-stranger-an-inner-life/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-the-stranger-an-inner-life/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-the-stranger-an-inner-life/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-the-stranger-an-inner-life/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-the-stranger-an-inner-life/clips/sources_0.mp3"
+    }
+  }
+}

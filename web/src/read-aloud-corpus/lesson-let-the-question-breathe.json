@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-question-breathe",
+  "title": {
+    "en": "Let the Question Breathe",
+    "zh": "让问题呼吸一会儿"
+  },
+  "subtitle": {
+    "en": "An original reflection on reflective thinking, useful pauses, and answers that improve under attention.",
+    "zh": "一篇原创美文：关于反思性思考、有用的停顿，以及在专注中变得更好的答案。"
+  },
+  "tags": [
+    "Learning",
+    "Thinking",
+    "Curiosity",
+    "Judgment"
+  ],
+  "sources": [
+    {
+      "title": "How We Think",
+      "author": "John Dewey",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/37423",
+      "note": {
+        "en": "Public-domain inspiration for reflective inquiry and disciplined thought; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中对反思性探究与严谨思考的讨论；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert patience. Let each question open space, and make the practical examples sound natural and usable.",
+    "zh": "用清醒的耐心朗读。让每个问题打开空间，把实际例子读得自然可用。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Interval Where Thought Begins",
+      "zh": "思考开始的间隙"
+    },
+    "intro": {
+      "en": "This original passage explores what becomes possible when we do not force the first available answer to be the final one.",
+      "zh": "这篇原创文章探索：当我们不把第一个现成答案强行当作最终答案时，会出现哪些可能。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Speed of the First Answer",
+          "zh": "1. 第一个答案的速度"
+        },
+        "text": "A question lands in the room, and the first answer often arrives wearing the clothes of certainty. It is quick because it has traveled this road before. The client is difficult. The student is careless. The plan failed because no one listened. Familiar explanations save time, and sometimes they are right. Yet speed can hide the difference between recognition and habit. Before repeating the ready sentence, ask what it explains and what it leaves untouched. A useful pause is not an empty delay. It is a small workshop where the first answer can be placed on the table, turned over, and examined for loose parts. Thought begins when certainty becomes an object we can inspect.",
+        "coaching": {
+          "en": "Make the first judgments brisk and familiar. Slow down as the answer enters the workshop.",
+          "zh": "最初的判断读得利落熟悉。答案进入“工作台”时放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Ask the Question Underneath",
+          "zh": "2. 追问问题之下的问题"
+        },
+        "text": "Some questions are disguises. How do I make them agree with me? may conceal, What am I afraid their refusal will mean? Why can I never stay motivated? may hide, What kind of work gives my effort a visible result? The question underneath is not always more dramatic; it is often more precise. To find it, remove the accusation, shorten the time scale, and name the situation you can actually observe. Replace Why does this always happen? with What happened in the last two attempts? Precision gives curiosity somewhere to stand. It turns a cloud of frustration into a doorway narrow enough to enter.",
+        "coaching": {
+          "en": "Give each hidden question a curious, nonjudgmental tone. Make the final image feel practical.",
+          "zh": "每个隐藏问题都读得好奇而不评判。最后的意象要实用。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Invite a Rival Explanation",
+          "zh": "3. 邀请一个不同的解释"
+        },
+        "text": "An idea becomes stronger when it survives honest company. If you think the meeting was quiet because people agreed, try the rival explanation: perhaps they were confused, tired, or unconvinced that speaking was safe. If you think a good result proves the method, ask what luck may have contributed. A rival explanation is not a permanent enemy. It is a guest invited to test the chairs. Let it ask inconvenient questions. Let evidence answer. This habit protects us from the private comfort of being right too early. It also makes disagreement less personal, because ideas can meet on the table without turning the people who hold them into opponents.",
+        "coaching": {
+          "en": "Keep the rival explanations genuinely plausible. Stress ideas can meet on the table.",
+          "zh": "让不同解释听起来真正可信。重读 ideas can meet on the table。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Answer, Then Keep a Window Open",
+          "zh": "4. 作答，也留一扇窗"
+        },
+        "text": "Reflection does not require endless hesitation. A door must eventually be chosen, a message sent, a tool lifted. The aim is not perfect certainty but responsible movement. Say, Based on what we know, this is the best next step. Then name what would make you reconsider. A good answer can carry both commitment and a window. It acts without pretending the future has signed a contract. When new evidence arrives, revision is not embarrassment; it is the mind keeping its promise to reality. Let the question breathe, but do not abandon it. Listen past the first answer. Choose with care. Move—and remain teachable.",
+        "coaching": {
+          "en": "Build toward action. Make commitment and openness sound like partners, not opposites.",
+          "zh": "逐步走向行动。把坚定与开放读成伙伴，而非对立面。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "interval",
+      "meaning": {
+        "en": "A period of time between two events.",
+        "zh": "间隔；两件事之间的一段时间。"
+      },
+      "use": {
+        "en": "Use the interval to examine the first answer.",
+        "zh": "利用间隙检视第一个答案。"
+      }
+    },
+    {
+      "term": "recognition",
+      "meaning": {
+        "en": "The act of identifying something known before.",
+        "zh": "识别；认出曾经知道的事物。"
+      },
+      "use": {
+        "en": "Recognition can be useful without being complete.",
+        "zh": "识别可以有用，却未必完整。"
+      }
+    },
+    {
+      "term": "conceal",
+      "meaning": {
+        "en": "To hide or prevent something from being known.",
+        "zh": "隐藏；使某事不被知道。"
+      },
+      "use": {
+        "en": "The complaint may conceal a more precise question.",
+        "zh": "抱怨可能隐藏着一个更准确的问题。"
+      }
+    },
+    {
+      "term": "rival",
+      "meaning": {
+        "en": "Competing with another idea or explanation.",
+        "zh": "竞争的；与另一观点或解释相抗衡的。"
+      },
+      "use": {
+        "en": "Test the plan against a rival explanation.",
+        "zh": "用另一个解释来检验计划。"
+      }
+    },
+    {
+      "term": "plausible",
+      "meaning": {
+        "en": "Seeming reasonable or likely to be true.",
+        "zh": "看似合理的；有可能为真的。"
+      },
+      "use": {
+        "en": "Both accounts sounded plausible.",
+        "zh": "两种说法听起来都合理。"
+      }
+    },
+    {
+      "term": "reconsider",
+      "meaning": {
+        "en": "To think again about a choice or opinion.",
+        "zh": "重新考虑；再次思考选择或观点。"
+      },
+      "use": {
+        "en": "New evidence made us reconsider the schedule.",
+        "zh": "新证据让我们重新考虑时间表。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep consonant clusters clear in first, question, precise, and contract.",
+      "zh": "清楚读出 first、question、precise、contract 中的辅音组合。"
+    },
+    {
+      "en": "Use contrastive stress in recognition and habit, and commitment and a window.",
+      "zh": "在 recognition and habit、commitment and a window 中使用对比重音。"
+    },
+    {
+      "en": "Pause after the short commands near the ending so each one lands.",
+      "zh": "结尾的简短祈使句后停顿，让每一句都落稳。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are thinking aloud with a trusted colleague: curious, exact, and ready to act.",
+      "zh": "跟读时，想象你正与信任的同事一起出声思考：好奇、准确，并准备行动。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each first answer quick and recognizable.",
+        "zh": "第一遍：把每个第一反应读得迅速而熟悉。"
+      },
+      {
+        "en": "Pass two: open space around the deeper questions.",
+        "zh": "第二遍：在更深的问题周围留出空间。"
+      },
+      {
+        "en": "Pass three: finish with commitment and teachability.",
+        "zh": "第三遍：以坚定与可学习的姿态收束。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which first answer in your life deserves a second look?",
+      "zh": "你生活中的哪个第一答案值得再看一遍？"
+    },
+    {
+      "en": "What evidence would make you reconsider a current plan?",
+      "zh": "什么证据会让你重新考虑当前计划？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-question-breathe/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-question-breathe/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-question-breathe/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-question-breathe/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-question-breathe/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/let-the-question-breathe/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-question-breathe/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-question-breathe/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-question-breathe/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-question-breathe/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-question-breathe/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-question-breathe/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-question-breathe/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-question-breathe/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-question-breathe/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-question-breathe/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-question-breathe/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-question-breathe/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-question-breathe/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-question-breathe/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-question-breathe/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-question-breathe/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-question-breathe/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-question-breathe/clips/sources_0.mp3"
+    }
+  }
+}
