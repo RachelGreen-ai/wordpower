@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "trust-the-signal-beneath-the-noise",
+  "title": {
+    "en": "Trust the Signal Beneath the Noise",
+    "zh": "相信喧嚣之下的信号"
+  },
+  "subtitle": {
+    "en": "An original reflection on self-trust, honest revision, and choosing a life that fits from the inside.",
+    "zh": "一篇原创美文：关于自我信任、诚实修正，以及选择一种内在契合的生活。"
+  },
+  "tags": [
+    "Self-Trust",
+    "Choice",
+    "Integrity",
+    "Growth"
+  ],
+  "sources": [
+    {
+      "title": "Essays, First Series",
+      "author": "Ralph Waldo Emerson",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2944",
+      "note": {
+        "en": "Public-domain inspiration for independent judgment and inner integrity; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品对独立判断与内在诚实的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded confidence. Let self-trust sound observant and revisable, never stubborn.",
+    "zh": "用沉稳的自信朗读。让自我信任听起来善于观察、能够修正，而非固执。"
+  },
+  "passage": {
+    "title": {
+      "en": "An Inner Instrument",
+      "zh": "内在的仪器"
+    },
+    "intro": {
+      "en": "This original passage distinguishes quiet self-trust from impulse, pride, and the pressure to perform a borrowed life.",
+      "zh": "这篇原创文章区分安静的自我信任与冲动、骄傲，以及表演一种借来的生活所带来的压力。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Hear the Small Refusal",
+          "zh": "1. 听见那个微小的拒绝"
+        },
+        "text": "Self-trust rarely enters with a trumpet. More often, it begins as a small refusal inside an otherwise successful day. The plan looks impressive, the room approves, and yet some part of you grows quiet. Do not worship that feeling, but do not silence it too quickly. Ask what it knows. Perhaps the pace is costing more than the goal deserves. Perhaps the role rewards a version of you that you cannot inhabit for long. Perhaps fear is speaking, and the right response is to continue. Inner signals are not commands; they are information. Self-trust means giving them a fair hearing, then testing them against evidence, responsibility, and the person you hope to become.",
+        "coaching": {
+          "en": "Make the small refusal audible but restrained. Stress information rather than commands.",
+          "zh": "把微小的拒绝读得可听见却克制。重读 information，而不是 commands。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Borrow Advice, Not a Life",
+          "zh": "2. 借鉴建议，不借用人生"
+        },
+        "text": "Other people can lend us maps. They can point out weather, steep ground, and roads that failed them. Their knowledge is valuable, but their destination cannot automatically become ours. Advice turns dangerous when admiration makes us surrender authorship. We copy a mentor's schedule, a friend's ambition, a stranger's definition of enough, then wonder why achievement feels strangely airless. Listen widely. Notice patterns. Ask better questions. But keep one decision close: what kind of ordinary Tuesday do you want your choices to create? A life is not made only of milestones. It is made of repeated rooms, repeated conversations, and the quality of attention you bring to them. Choose from the inside as well as from the résumé.",
+        "coaching": {
+          "en": "Keep the map imagery practical. Give ordinary Tuesday warm, memorable emphasis.",
+          "zh": "把地图意象读得实际。温暖而清晰地强调 ordinary Tuesday。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Revise Without Betraying Yourself",
+          "zh": "3. 修正并不等于背叛自己"
+        },
+        "text": "We sometimes defend an old choice because changing it feels like admitting that our former self was foolish. But self-trust is not loyalty to every past conclusion. It is loyalty to honest perception. New facts deserve a new response. You may discover that the work you wanted no longer teaches you. You may learn that a boundary was too rigid, or not firm enough. Revision can be an act of integrity when it brings your outer life closer to what you now understand. Explain the change plainly. Accept the inconvenience it may cause. Keep the promises that still belong to you. Then move without theatrical apology. The inner instrument grows reliable through use: listen, test, decide, observe, and adjust. Beneath the noise, a clear signal is often patient enough to wait for your attention.",
+        "coaching": {
+          "en": "Read the sequence listen, test, decide, observe, and adjust with measured momentum. End in patient confidence.",
+          "zh": "以稳健的推进感读出 listen、test、decide、observe、adjust。结尾要有耐心的自信。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "inhabit",
+      "meaning": {
+        "en": "To live in or fully occupy a place or role.",
+        "zh": "居住于；真正进入并承担某种角色。"
+      },
+      "use": {
+        "en": "I could not inhabit that role honestly.",
+        "zh": "我无法诚实地活在那个角色里。"
+      }
+    },
+    {
+      "term": "impulse",
+      "meaning": {
+        "en": "A sudden urge to act without much thought.",
+        "zh": "冲动；未经充分思考就行动的强烈念头。"
+      },
+      "use": {
+        "en": "Pause before turning an impulse into a decision.",
+        "zh": "不要立刻把冲动变成决定，先停一下。"
+      }
+    },
+    {
+      "term": "authorship",
+      "meaning": {
+        "en": "Control or responsibility for shaping something.",
+        "zh": "主导权；塑造某事的责任与权利。"
+      },
+      "use": {
+        "en": "She kept authorship of her own career.",
+        "zh": "她保留了自己职业道路的主导权。"
+      }
+    },
+    {
+      "term": "milestone",
+      "meaning": {
+        "en": "An important stage in progress or development.",
+        "zh": "里程碑；进展中的重要阶段。"
+      },
+      "use": {
+        "en": "The promotion was a milestone, not a destination.",
+        "zh": "晋升是一个里程碑，而非终点。"
+      }
+    },
+    {
+      "term": "rigid",
+      "meaning": {
+        "en": "Unwilling or unable to bend or change.",
+        "zh": "僵硬的；不愿或不能改变的。"
+      },
+      "use": {
+        "en": "The rule became too rigid for the situation.",
+        "zh": "这条规则对当前情况来说过于僵化。"
+      }
+    },
+    {
+      "term": "integrity",
+      "meaning": {
+        "en": "The quality of being honest and consistent with strong principles.",
+        "zh": "正直；诚实并忠于原则的品质。"
+      },
+      "use": {
+        "en": "Changing course required integrity.",
+        "zh": "改变方向需要正直与坦诚。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in trust, test, and adjust.",
+      "zh": "清晰读出 trust、test、adjust 的词尾辅音。"
+    },
+    {
+      "en": "Stress content words in Borrow advice, not a life.",
+      "zh": "重读 Borrow advice, not a life 中的实义词。"
+    },
+    {
+      "en": "Use steady pauses around the five-part action sequence.",
+      "zh": "在五步行动序列中使用稳定停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if helping someone make a difficult choice without taking the choice away from them.",
+      "zh": "跟读时，想象你在帮助某人作出艰难选择，却不替对方作决定。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: distinguish quiet signal from loud pressure.",
+        "zh": "第一遍：区分安静的信号与喧闹的压力。"
+      },
+      {
+        "en": "Pass two: make the practical questions inviting.",
+        "zh": "第二遍：把实际问题读得让人愿意思考。"
+      },
+      {
+        "en": "Pass three: give revision a confident rhythm.",
+        "zh": "第三遍：用自信节奏表达修正。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which inner signal deserves a fair hearing this week?",
+      "zh": "本周，哪个内在信号值得你认真倾听？"
+    },
+    {
+      "en": "What kind of ordinary Tuesday are your current choices creating?",
+      "zh": "你现在的选择正在创造怎样的普通星期二？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/trust-the-signal-beneath-the-noise/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/trust-the-signal-beneath-the-noise/clips/sources_0.mp3"
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "notice-what-the-morning-is-doing",
+  "title": {
+    "en": "Notice What the Morning Is Doing",
+    "zh": "留意清晨正在做什么"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, ordinary nature, and returning to the world through precise observation.",
+    "zh": "一篇原创美文：关于专注、日常自然，以及如何通过细致观察重新回到世界。"
+  },
+  "tags": [
+    "Attention",
+    "Nature",
+    "Observation",
+    "Presence"
+  ],
+  "sources": [
+    {
+      "title": "Wake-Robin",
+      "author": "John Burroughs",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4203",
+      "note": {
+        "en": "Public-domain inspiration for patient observation of familiar nature; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品对日常自然的耐心观察；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as if opening a window slowly. Give each concrete image enough space to become visible.",
+    "zh": "像缓缓推开一扇窗那样朗读。给每个具体意象留出足够空间，让它变得清晰。"
+  },
+  "passage": {
+    "title": {
+      "en": "The World Before the Rush",
+      "zh": "匆忙之前的世界"
+    },
+    "intro": {
+      "en": "This original passage explores how careful noticing can restore proportion, curiosity, and calm.",
+      "zh": "这篇原创文章探讨细心观察如何恢复分寸感、好奇心与平静。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin with Evidence",
+          "zh": "1. 从眼前的证据开始"
+        },
+        "text": "Before the day becomes a list of demands, the morning is already doing quiet work. Light collects along the rim of a cup. A sparrow tests the wet pavement with two quick steps, then pauses as if listening below the stones. Somewhere behind the buildings, air moves through leaves we cannot see. None of this is spectacular, and that is precisely its gift. Attention does not require a grand landscape. It asks for evidence: one color changing, one sound arriving, one small life adjusting to the weather. When the mind is crowded, begin there. Name what is actually present before naming what you fear may happen. The world is wider than the argument inside your head.",
+        "coaching": {
+          "en": "Keep the opening unhurried. Let evidence sound practical, not abstract.",
+          "zh": "开头保持从容。把 evidence 读得实际、具体，而非抽象。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Stay for the Second Detail",
+          "zh": "2. 为第二个细节多停一会儿"
+        },
+        "text": "The first glance gives us a label: tree, cloud, bird. The second gives us a relationship. The branch bends because last night's rain still rests on it. The cloud brightens on one edge while the street remains blue with shadow. The bird is not merely singing; it is answering another call from the roof across the road. Stay long enough for the second detail. It gently corrects the lazy certainty of the first. This habit matters beyond nature. A colleague's silence may contain thought rather than resistance. A child's slow answer may be careful rather than confused. Observation becomes a form of fairness when we allow reality to be more specific than our first conclusion.",
+        "coaching": {
+          "en": "Contrast the first glance with the second. Warm the voice as observation becomes fairness.",
+          "zh": "读出第一眼与第二眼的对比。当观察转向公平时，让声音更温暖。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Carry One Image Forward",
+          "zh": "3. 带着一个画面继续前行"
+        },
+        "text": "You do not need to preserve the whole morning. Carry one image forward: rain held in a branch, a pale square of light on the floor, the sparrow waiting between movements. Let it accompany you into the louder hours. Such an image is not an escape from responsibility. It is a small reserve of proportion. It reminds you that urgency is only one rhythm among many. When conversation tightens, you may find an extra breath. When a task resists you, curiosity may return before frustration takes command. Attention changes us quietly. We look outward with greater accuracy, then inward with less drama. The morning continues without asking to be admired. Notice what it is doing, and let your own next action become equally clear.",
+        "coaching": {
+          "en": "Treat the three images like keepsakes. Finish with quiet clarity rather than a grand conclusion.",
+          "zh": "把三个画面读成可随身携带的珍藏。结尾要安静清晰，不要刻意宏大。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "rim",
+      "meaning": {
+        "en": "The outer edge of a round object.",
+        "zh": "边缘；圆形物体的外沿。"
+      },
+      "use": {
+        "en": "Light rested on the rim of the cup.",
+        "zh": "光停在杯沿上。"
+      }
+    },
+    {
+      "term": "spectacular",
+      "meaning": {
+        "en": "Very impressive or dramatic to see.",
+        "zh": "壮观的；引人注目的。"
+      },
+      "use": {
+        "en": "The view was quiet rather than spectacular.",
+        "zh": "这景色安静，而非壮观。"
+      }
+    },
+    {
+      "term": "evidence",
+      "meaning": {
+        "en": "Facts or signs that show what is true.",
+        "zh": "证据；说明真实情况的事实或迹象。"
+      },
+      "use": {
+        "en": "Begin with the evidence in front of you.",
+        "zh": "先从眼前的证据开始。"
+      }
+    },
+    {
+      "term": "specific",
+      "meaning": {
+        "en": "Clear and exact rather than general.",
+        "zh": "具体的；明确而非笼统的。"
+      },
+      "use": {
+        "en": "Her feedback was kind and specific.",
+        "zh": "她的反馈友善而具体。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "A balanced sense of the relative importance of things.",
+        "zh": "分寸感；对事物相对重要性的平衡判断。"
+      },
+      "use": {
+        "en": "A short walk restored my sense of proportion.",
+        "zh": "短暂散步让我恢复了分寸感。"
+      }
+    },
+    {
+      "term": "reserve",
+      "meaning": {
+        "en": "A supply kept available for later use.",
+        "zh": "储备；为日后使用而保留的东西。"
+      },
+      "use": {
+        "en": "She kept a reserve of patience.",
+        "zh": "她保留了一份耐心。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link consonants into vowels in light collects and sound arriving.",
+      "zh": "练习 light collects 与 sound arriving 中辅音到元音的连读。"
+    },
+    {
+      "en": "Stress the contrast in first glance and second detail.",
+      "zh": "重读 first glance 与 second detail 的对比。"
+    },
+    {
+      "en": "Use a gentle falling tone for the final sentence.",
+      "zh": "最后一句使用柔和的降调。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if guiding a friend from mental noise toward one precise, calming detail.",
+      "zh": "跟读时，想象你正带朋友从思绪的嘈杂走向一个准确而宁静的细节。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each morning image visible.",
+        "zh": "第一遍：让每个清晨意象都变得可见。"
+      },
+      {
+        "en": "Pass two: sharpen the contrasts without rushing.",
+        "zh": "第二遍：清晰读出对比，但不要赶。"
+      },
+      {
+        "en": "Pass three: carry calm into the final line.",
+        "zh": "第三遍：把平静带进最后一句。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What second detail might change your first conclusion today?",
+      "zh": "今天，哪个“第二个细节”可能改变你的第一判断？"
+    },
+    {
+      "en": "Which ordinary image could you carry into a busy hour?",
+      "zh": "你可以把哪个日常画面带进忙碌的一小时？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/notice-what-the-morning-is-doing/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/notice-what-the-morning-is-doing/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/notice-what-the-morning-is-doing/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/notice-what-the-morning-is-doing/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/notice-what-the-morning-is-doing/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/notice-what-the-morning-is-doing/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/notice-what-the-morning-is-doing/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/notice-what-the-morning-is-doing/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/notice-what-the-morning-is-doing/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/notice-what-the-morning-is-doing/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/notice-what-the-morning-is-doing/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/notice-what-the-morning-is-doing/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/notice-what-the-morning-is-doing/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/notice-what-the-morning-is-doing/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/notice-what-the-morning-is-doing/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/notice-what-the-morning-is-doing/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/notice-what-the-morning-is-doing/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/notice-what-the-morning-is-doing/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/notice-what-the-morning-is-doing/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/notice-what-the-morning-is-doing/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/notice-what-the-morning-is-doing/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/notice-what-the-morning-is-doing/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/notice-what-the-morning-is-doing/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/notice-what-the-morning-is-doing/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/notice-what-the-morning-is-doing/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/notice-what-the-morning-is-doing/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/notice-what-the-morning-is-doing/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/notice-what-the-morning-is-doing/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/notice-what-the-morning-is-doing/clips/sources_0.mp3"
+    }
+  }
+}

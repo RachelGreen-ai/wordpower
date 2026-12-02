@@ -1495,6 +1495,12 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://wordpower-seven.vercel.app/read-aloud/notice-what-the-morning-is-doing</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://wordpower-seven.vercel.app/read-aloud/notice-what-the-season-edits</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
@@ -1526,6 +1532,12 @@
   </url>
   <url>
     <loc>https://wordpower-seven.vercel.app/read-aloud/practice-until-choice-becomes-grace</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://wordpower-seven.vercel.app/read-aloud/practice-until-the-gesture-is-yours</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -1682,6 +1694,12 @@
   </url>
   <url>
     <loc>https://wordpower-seven.vercel.app/read-aloud/trust-the-room-inside-you</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://wordpower-seven.vercel.app/read-aloud/trust-the-signal-beneath-the-noise</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
