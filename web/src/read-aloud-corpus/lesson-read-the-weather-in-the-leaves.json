@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "read-the-weather-in-the-leaves",
+  "title": {
+    "en": "Read the Weather in the Leaves",
+    "zh": "从叶片读懂天气"
+  },
+  "subtitle": {
+    "en": "An original reflection on nature, attention, observation, calm.",
+    "zh": "一篇原创美文：关于从叶片读懂天气所展开的观察与练习。"
+  },
+  "tags": [
+    "Nature",
+    "Attention",
+    "Observation",
+    "Calm"
+  ],
+  "sources": [
+    {
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "note": {
+        "en": "Public-domain inspiration for sustained attention to nearby nature; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中关于对身边自然的持久观察的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert calm. Let each physical detail arrive before you explain what it means.",
+    "zh": "用敏锐而平静的声音朗读。先让每个具体细节出现，再解释它的含义。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Forecast Beside the Path",
+      "zh": "小路边的天气预报"
+    },
+    "intro": {
+      "en": "This original passage explores how patient observation turns a familiar place into a living source of knowledge.",
+      "zh": "这篇原创文章探讨耐心观察如何让熟悉之地成为鲜活的知识来源。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Air Writes in Small Letters",
+          "zh": "1. 空气用小字书写"
+        },
+        "text": "Before rain reaches the roof, it often announces itself in quieter places. Clover leaves tilt upward. Swallows travel lower, following insects drawn toward the dampening air. The scent of soil rises from a path that still looks dry. None of these signs is a perfect clock, and that is part of their value. They ask us to compare, remember, and remain modest. A forecast on a screen gives an answer assembled far away. The leaves offer a local sentence, written for this hillside, this hour, this particular wind. To read it, we must stop treating the landscape as background and let it become information.",
+        "coaching": {
+          "en": "Make the three signs distinct. Slow through this hillside, this hour, this particular wind.",
+          "zh": "把三个征兆读得清楚。在 this hillside、this hour、this particular wind 处放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Learn a Place by Returning",
+          "zh": "2. 用一次次回访认识一个地方"
+        },
+        "text": "Attention grows reliable through return. Walk the same short route in different light. Notice where frost remains after the open field has softened, which wall holds warmth at dusk, and where the first puddle gathers after a hard shower. Repetition does not make a place dull; it gives change a clear surface on which to appear. The unfamiliar traveler may see more scenery, but the returning walker begins to see relationships. A bent stem recalls yesterday’s wind. A newly silent hedge suggests that the birds have moved on. Knowledge deepens when memory stands beside perception and quietly says, “This was not so before.”",
+        "coaching": {
+          "en": "Keep the walk unhurried. Give the quoted sentence the intimacy of discovery.",
+          "zh": "步行节奏要从容。最后的引语要读出发现的亲近感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Precision Makes Wonder Stronger",
+          "zh": "3. 准确让惊奇更有力量"
+        },
+        "text": "Vague admiration can float above the world without touching it. Precision brings wonder down to hand height. Instead of saying autumn is beautiful, name the copper edge advancing across a maple leaf. Instead of calling the morning peaceful, hear the single truck beyond the river and the pause after its engine fades. Exactness does not drain mystery from experience. It protects us from replacing the world with a pleasant idea of the world. When we find the right noun, color, distance, or sound, we are not showing off our vocabulary. We are giving attention a shape another person can enter.",
+        "coaching": {
+          "en": "Contrast vague phrases with exact details. Keep the tone generous.",
+          "zh": "把模糊表达与准确细节读出对比。语气要宽厚。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Carry the Skill Indoors",
+          "zh": "4. 把这种能力带回室内"
+        },
+        "text": "The habit learned beside a path does not end at the door. A colleague’s shorter reply, a child’s careful silence, or the unusual stillness before a meeting may also be weather signs. They do not give us permission to invent a storm. They invite a gentle question and a willingness to revise our first explanation. Close observation is not suspicion; it is respect made practical. The world is always speaking more softly than our assumptions. We become steadier when we notice before judging, compare before declaring, and leave room for what we have not yet understood. Read the leaves, then read the room with the same patient care.",
+        "coaching": {
+          "en": "Let the human examples remain tentative. Build rhythm through notice, compare, and leave room.",
+          "zh": "对人的观察要保持试探性。用 notice、compare、leave room 建立节奏。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "dampen",
+      "meaning": {
+        "en": "Become slightly wet or less intense.",
+        "zh": "变潮"
+      },
+      "use": {
+        "en": "Use dampen in one clear sentence about your own experience.",
+        "zh": "请用 dampen 写一句与你自身经验有关的清晰句子。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "Careful not to claim more certainty than justified.",
+        "zh": "审慎谦逊的"
+      },
+      "use": {
+        "en": "Use modest in one clear sentence about your own experience.",
+        "zh": "请用 modest 写一句与你自身经验有关的清晰句子。"
+      }
+    },
+    {
+      "term": "perception",
+      "meaning": {
+        "en": "The process of noticing through the senses.",
+        "zh": "感知"
+      },
+      "use": {
+        "en": "Use perception in one clear sentence about your own experience.",
+        "zh": "请用 perception 写一句与你自身经验有关的清晰句子。"
+      }
+    },
+    {
+      "term": "precision",
+      "meaning": {
+        "en": "The quality of being exact.",
+        "zh": "精确"
+      },
+      "use": {
+        "en": "Use precision in one clear sentence about your own experience.",
+        "zh": "请用 precision 写一句与你自身经验有关的清晰句子。"
+      }
+    },
+    {
+      "term": "advance",
+      "meaning": {
+        "en": "Move forward or spread.",
+        "zh": "逐渐扩展"
+      },
+      "use": {
+        "en": "Use advance in one clear sentence about your own experience.",
+        "zh": "请用 advance 写一句与你自身经验有关的清晰句子。"
+      }
+    },
+    {
+      "term": "tentative",
+      "meaning": {
+        "en": "Careful and not fully certain.",
+        "zh": "试探性的"
+      },
+      "use": {
+        "en": "Use tentative in one clear sentence about your own experience.",
+        "zh": "请用 tentative 写一句与你自身经验有关的清晰句子。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep consonants clear in frost, softened, first, and puddle.",
+      "zh": "清楚读出 frost、softened、first、puddle 的辅音。"
+    },
+    {
+      "en": "Use measured stress for this hillside, this hour, this particular wind.",
+      "zh": "平衡重读 this hillside、this hour、this particular wind。"
+    },
+    {
+      "en": "Balance notice before judging with compare before declaring.",
+      "zh": "平衡读出 notice before judging 与 compare before declaring。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if guiding a friend along a familiar path at the edge of rain.",
+      "zh": "跟读时，想象你正带朋友走在熟悉的小路上，雨意将至。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the concrete details clear.",
+        "zh": "第一遍：读清具体细节。"
+      },
+      {
+        "en": "Pass two: sharpen the important contrasts.",
+        "zh": "第二遍：突出重要对比。"
+      },
+      {
+        "en": "Pass three: carry the final idea with calm conviction.",
+        "zh": "第三遍：用平静坚定的语气读出结尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What repeated detail near your home could teach you to see change?",
+      "zh": "你家附近哪个反复出现的细节能教你看见变化？"
+    },
+    {
+      "en": "What small practice from this passage could you try today?",
+      "zh": "今天你可以尝试文中的哪项小练习？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/read-the-weather-in-the-leaves/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/read-the-weather-in-the-leaves/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/read-the-weather-in-the-leaves/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/read-the-weather-in-the-leaves/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/read-the-weather-in-the-leaves/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/read-the-weather-in-the-leaves/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/read-the-weather-in-the-leaves/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/read-the-weather-in-the-leaves/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/read-the-weather-in-the-leaves/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/read-the-weather-in-the-leaves/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/read-the-weather-in-the-leaves/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/read-the-weather-in-the-leaves/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/read-the-weather-in-the-leaves/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/read-the-weather-in-the-leaves/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/read-the-weather-in-the-leaves/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/read-the-weather-in-the-leaves/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/read-the-weather-in-the-leaves/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/read-the-weather-in-the-leaves/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/read-the-weather-in-the-leaves/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/read-the-weather-in-the-leaves/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/read-the-weather-in-the-leaves/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/read-the-weather-in-the-leaves/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/read-the-weather-in-the-leaves/clips/sources_0.mp3"
+    }
+  }
+}

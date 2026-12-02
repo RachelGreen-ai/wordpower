@@ -131,6 +131,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Keep a Field Notebook](https://wordpower-seven.vercel.app/read-aloud/keep-a-field-notebook): An original reflection on attention, patient observation, and learning to see before we explain.
 - [Keep a Ledger of Surprises](https://wordpower-seven.vercel.app/read-aloud/keep-a-ledger-of-surprises): An original reflection on intelligent mistakes, honest review, and turning experience into better judgment.
 - [Keep a Light in the Window](https://wordpower-seven.vercel.app/read-aloud/keep-a-light-in-the-window): An original reflection on hospitality, belonging, and the quiet courage of making room.
+- [Keep a Margin for Your Own Judgment](https://wordpower-seven.vercel.app/read-aloud/keep-a-margin-for-your-own-judgment): An original reflection on self-trust, career, judgment, voice.
 - [Keep a Notebook for the Work](https://wordpower-seven.vercel.app/read-aloud/keep-a-notebook-for-the-work): An original reflection on craft, honest records, and the quiet intelligence that grows beside experience.
 - [Keep a Notebook for Wonder](https://wordpower-seven.vercel.app/read-aloud/keep-a-notebook-for-wonder): An original reflection on scientific curiosity, exact observation, and the discipline of staying surprised.
 - [Keep a Private Measure](https://wordpower-seven.vercel.app/read-aloud/keep-a-private-measure): An original reflection on self-trust, borrowed standards, and the quiet discipline of choosing what counts.
@@ -195,6 +196,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Eye Arrive Late](https://wordpower-seven.vercel.app/read-aloud/let-the-eye-arrive-late): An original reflection on drawing, patient observation, and learning to see beyond the name of a thing.
 - [Let the First Attempt Be Honest](https://wordpower-seven.vercel.app/read-aloud/let-the-first-attempt-be-honest): An original reflection on beginning before confidence arrives and letting useful mistakes speak.
 - [Let the Hand Teach the Eye](https://wordpower-seven.vercel.app/read-aloud/let-the-hand-teach-the-eye): An original reflection on drawing, patient attention, and learning to see beyond the name of a thing.
+- [Let the Material Answer Back](https://wordpower-seven.vercel.app/read-aloud/let-the-material-answer-back): An original reflection on art, craft, creativity, learning.
 - [Let the Night Resize the Day](https://wordpower-seven.vercel.app/read-aloud/let-the-night-resize-the-day): An original reflection on starlight, proportion, and returning to ordinary problems with a wider mind.
 - [Let the Orchard Keep Its Time](https://wordpower-seven.vercel.app/read-aloud/let-the-orchard-keep-its-time): An original reflection on patient growth, seasonal attention, and work that cannot be hurried without being harmed.
 - [Let the Path Interrupt You](https://wordpower-seven.vercel.app/read-aloud/let-the-path-interrupt-you): An original reflection on walking without conquest, noticing what resists hurry, and returning with a more spacious mind.
@@ -250,6 +252,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Read the River at Walking Speed](https://wordpower-seven.vercel.app/read-aloud/read-the-river-at-walking-speed): An original reflection on rivers, patient attention, and learning to notice change without rushing it.
 - [Read the Weather at Ground Level](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-at-ground-level): An original reflection on close observation, seasonal intelligence, and returning to the living world.
 - [Read the Weather in a Leaf](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-in-a-leaf): An original reflection on close attention, seasonal change, and the intelligence of ordinary things.
+- [Read the Weather in the Leaves](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-in-the-leaves): An original reflection on nature, attention, observation, calm.
 - [Read the Weather in the Trees](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-in-the-trees): An original reflection on patient observation, local knowledge, and the intelligence of paying attention.
 - [Rehearse Courage in Small Rooms](https://wordpower-seven.vercel.app/read-aloud/rehearse-courage-in-small-rooms): An original reflection on moral courage as a practice built before the decisive moment arrives.
 - [Repair Before You Explain](https://wordpower-seven.vercel.app/read-aloud/repair-before-you-explain): An original reflection on calm accountability, apology, and restoring trust after harm.
