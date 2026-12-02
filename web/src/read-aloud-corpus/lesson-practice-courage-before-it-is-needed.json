@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "practice-courage-before-it-is-needed",
+  "title": {
+    "en": "Practice Courage Before It Is Needed",
+    "zh": "在需要勇气之前先练习"
+  },
+  "subtitle": {
+    "en": "An original reflection on small brave acts, moral readiness, and a voice that can stand up kindly.",
+    "zh": "一篇原创美文：关于微小的勇敢行动、道德准备，以及温和而坚定的声音。"
+  },
+  "tags": [
+    "Courage",
+    "Character",
+    "Communication",
+    "Integrity"
+  ],
+  "sources": [
+    {
+      "title": "Courage",
+      "author": "Charles Wagner",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/42258",
+      "note": {
+        "en": "Public-domain inspiration for courage as a daily moral practice; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中把勇气视为日常道德实践的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded warmth. Let courage sound available to ordinary people in ordinary rooms.",
+    "zh": "用踏实而温暖的语气朗读。让勇气听起来属于普通房间里的普通人。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Muscles of a Steady Voice",
+      "zh": "沉稳声音的肌肉"
+    },
+    "intro": {
+      "en": "This original passage considers courage not as a sudden performance, but as a capacity strengthened by repeated use.",
+      "zh": "这篇原创文章把勇气看作一种通过反复使用而增强的能力，而不是突然的表演。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Quiet Rehearsal",
+          "zh": "1. 安静的预演"
+        },
+        "text": "We often imagine courage arriving with a dramatic hour: an alarm, a public challenge, a choice that divides life into before and after. But the voice we use in that hour is built much earlier. It is shaped when we admit a small mistake before anyone discovers it, when we ask a question that may reveal our ignorance, when we decline an invitation without inventing an excuse. These moments rarely earn applause. They are rehearsals in truth. Each one teaches the body that discomfort can be entered and survived. Courage becomes less like a costume kept for emergencies and more like a familiar coat by the door, ready because we have worn it in ordinary weather.",
+        "coaching": {
+          "en": "Begin reflectively, then give the three everyday examples clean, equal weight.",
+          "zh": "开头要有沉思感，随后把三个日常例子读得清楚且分量相等。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Name the Smaller Fear",
+          "zh": "2. 说出那个更小的恐惧"
+        },
+        "text": "Before a difficult conversation, fear often speaks in fog. Something will go wrong, it says. Everyone will judge me. Bring the fear closer and ask for its exact name. Are you afraid of a raised eyebrow, a long silence, a clever reply you cannot answer? Precision does not remove fear, but it returns proportion. A silence is not exile. An unanswered argument is not defeat. Once the smaller fear has a boundary, you can prepare for it. Write the first honest sentence. Slow your breathing. Decide which value you refuse to trade for temporary ease. Bravery is not the absence of an alarm within us; it is the ability to hear that alarm without handing it the map.",
+        "coaching": {
+          "en": "Let the vague fears sound misty, then sharpen each concrete question. Finish with controlled force.",
+          "zh": "把模糊的恐惧读得如雾一般，再读清每个具体问题。结尾要克制而有力。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Stand Up Without Standing Over",
+          "zh": "3. 挺身而出，而非高高在上"
+        },
+        "text": "Moral courage needs more than volume. A person can dominate a room and still be hiding from the harder work of listening. When a joke diminishes someone, or a decision quietly transfers risk to those with less power, speak so the door remains open to correction. Try: I may be missing context, but that landed badly. Or: Before we decide, can we name who carries the cost? Such sentences do not surrender the point. They remove unnecessary humiliation from it. Courage joined with respect is easier for others to join. The goal is not to win a scene and leave everyone frozen in their roles. It is to interrupt harm while making a better next action possible.",
+        "coaching": {
+          "en": "Deliver the sample sentences calmly and directly. Contrast domination with invitation.",
+          "zh": "示例句要平静直接。读出“压制”与“邀请参与”的对比。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Keep One Promise to Yourself",
+          "zh": "4. 对自己守住一个承诺"
+        },
+        "text": "Choose one small practice for the coming week. Tell the truth when a convenient exaggeration appears. Offer a dissenting view before the meeting has already decided itself. Ask for help before exhaustion turns into resentment. Do not choose all three. Courage grows through promises we can remember and keep. Afterward, record what happened, including the part that was less terrible than you predicted. This is how the nervous system gathers new evidence. The next brave act will not become effortless, nor should it. What matters is that your values can find your voice under pressure. Practice courage before it is needed. Then, when the larger hour arrives, you will not be meeting your own brave voice for the first time.",
+        "coaching": {
+          "en": "Make the choices practical, not heroic. Slow down for the final two sentences and let them settle.",
+          "zh": "把这些选择读得实际，而非英雄化。最后两句放慢，让它们沉淀下来。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "rehearsal",
+      "meaning": {
+        "en": "Practice done in preparation for a later event.",
+        "zh": "预演；为之后的事情所做的练习。"
+      },
+      "use": {
+        "en": "The honest admission became a rehearsal for courage.",
+        "zh": "那次诚实承认成为勇气的预演。"
+      }
+    },
+    {
+      "term": "discomfort",
+      "meaning": {
+        "en": "A feeling of unease or mild distress.",
+        "zh": "不适；不安或轻微痛苦的感觉。"
+      },
+      "use": {
+        "en": "She stayed present through the discomfort.",
+        "zh": "她在不适中仍保持专注。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "A balanced sense of the relative size or importance of things.",
+        "zh": "分寸；对事物相对大小或重要性的平衡认识。"
+      },
+      "use": {
+        "en": "Naming the fear restored proportion.",
+        "zh": "说出恐惧让事情恢复了应有的分寸。"
+      }
+    },
+    {
+      "term": "dominate",
+      "meaning": {
+        "en": "To control a person, group, or situation forcefully.",
+        "zh": "支配；强势控制他人、群体或局面。"
+      },
+      "use": {
+        "en": "A strong voice need not dominate the room.",
+        "zh": "有力量的声音不必支配整个房间。"
+      }
+    },
+    {
+      "term": "dissenting",
+      "meaning": {
+        "en": "Expressing disagreement with a common or official view.",
+        "zh": "持异议的；表达与主流或正式观点不同意见的。"
+      },
+      "use": {
+        "en": "He offered a dissenting view with respect.",
+        "zh": "他以尊重的方式提出了不同意见。"
+      }
+    },
+    {
+      "term": "resentment",
+      "meaning": {
+        "en": "Lasting anger caused by unfairness or hurt.",
+        "zh": "怨恨；由不公或伤害引起的持久愤怒。"
+      },
+      "use": {
+        "en": "Early honesty prevented resentment.",
+        "zh": "及早坦诚避免了怨恨。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the initial consonant clusters clear in practice, truth, and pressure.",
+      "zh": "清楚读出 practice、truth、pressure 的词首辅音组合。"
+    },
+    {
+      "en": "Use contrastive stress in stand up without standing over.",
+      "zh": "在 stand up without standing over 中使用对比重音。"
+    },
+    {
+      "en": "Lower your pitch slightly for the sample boundary-setting sentences.",
+      "zh": "读设定边界的示例句时，音高略微降低。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if lending calm courage to someone preparing for an honest conversation.",
+      "zh": "跟读时，想象你在把沉静的勇气借给一个正准备坦诚交谈的人。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the ordinary acts concrete and believable.",
+        "zh": "第一遍：把日常行动读得具体可信。"
+      },
+      {
+        "en": "Pass two: keep firmness and respect in the same voice.",
+        "zh": "第二遍：让坚定与尊重共存于同一种声音。"
+      },
+      {
+        "en": "Pass three: let the final promise sound personal.",
+        "zh": "第三遍：让最后的承诺听起来属于你自己。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which small brave act would prepare you for a larger one?",
+      "zh": "哪一个微小的勇敢行动能为更大的行动做好准备？"
+    },
+    {
+      "en": "What honest first sentence could open a difficult conversation?",
+      "zh": "哪一句诚实的开场白可以开启一场困难的对话？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/practice-courage-before-it-is-needed/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/practice-courage-before-it-is-needed/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/practice-courage-before-it-is-needed/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/practice-courage-before-it-is-needed/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/practice-courage-before-it-is-needed/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/practice-courage-before-it-is-needed/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/practice-courage-before-it-is-needed/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/practice-courage-before-it-is-needed/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/practice-courage-before-it-is-needed/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/practice-courage-before-it-is-needed/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/practice-courage-before-it-is-needed/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/practice-courage-before-it-is-needed/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/practice-courage-before-it-is-needed/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/practice-courage-before-it-is-needed/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/practice-courage-before-it-is-needed/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/practice-courage-before-it-is-needed/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/practice-courage-before-it-is-needed/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/practice-courage-before-it-is-needed/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/practice-courage-before-it-is-needed/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/practice-courage-before-it-is-needed/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/practice-courage-before-it-is-needed/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/practice-courage-before-it-is-needed/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/practice-courage-before-it-is-needed/clips/sources_0.mp3"
+    }
+  }
+}

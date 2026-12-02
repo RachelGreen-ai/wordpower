@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "look-again-before-you-explain",
+  "title": {
+    "en": "Look Again Before You Explain",
+    "zh": "解释之前，再看一眼"
+  },
+  "subtitle": {
+    "en": "An original reflection on close observation, patient questions, and the living world.",
+    "zh": "一篇原创美文：关于细致观察、耐心提问与生机盎然的世界。"
+  },
+  "tags": [
+    "Attention",
+    "Nature",
+    "Curiosity",
+    "Observation"
+  ],
+  "sources": [
+    {
+      "title": "The Voyage of the Beagle",
+      "author": "Charles Darwin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/944",
+      "note": {
+        "en": "Public-domain inspiration for disciplined wonder and field observation; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中严谨的好奇心与野外观察；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert calm. Let each concrete detail arrive before you explain what it means.",
+    "zh": "用警觉而平静的语气朗读。先让每个具体细节出现，再解释它的意义。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Practice of Looking Twice",
+      "zh": "再看一眼的练习"
+    },
+    "intro": {
+      "en": "This original passage explores how a small notebook can train attention and keep certainty from arriving too soon.",
+      "zh": "这篇原创文章探讨一本小笔记如何训练注意力，并让结论不至于来得太早。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Before the Name",
+          "zh": "1. 在名称之前"
+        },
+        "text": "At the edge of a city pond, a dark bird steps through the reeds. The quick mind supplies a label and prepares to move on. Yet the bird has more to offer than its name. Its toes spread over the floating leaves. Its neck folds, then releases like a measured spring. When a truck passes, the ripples reach the bank before the sound seems to fade. Write these things down. A notebook asks for no grand discovery. It asks only that we stay long enough to notice what our first glance edited out. The world becomes more particular, and therefore more surprising. Attention begins when recognition stops pretending that it is complete.",
+        "coaching": {
+          "en": "Slow down for the bird's movements. Land firmly on the distinction between naming and noticing.",
+          "zh": "描写鸟的动作时放慢速度。把“命名”与“留意”的区别读得坚定清楚。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Give the Question Roots",
+          "zh": "2. 让问题扎根"
+        },
+        "text": "A useful question grows from evidence. Why does the bird choose the shaded side? Why are the smallest insects gathered above one patch of water? Instead of reaching immediately for an answer, add a time, a temperature, a direction of wind. Return tomorrow. A pattern may strengthen, disappear, or divide into two better questions. This patience is not hesitation. It is respect for a world that does not arrange itself for our convenience. The notebook holds the unfinished thought without embarrassment. On its page, I do not know becomes a place to stand, not a door slammed shut. Curiosity gains roots when it can remain beside uncertainty without pulling it up too soon.",
+        "coaching": {
+          "en": "Let the questions rise naturally, then make I do not know sound steady rather than apologetic.",
+          "zh": "让问题自然上扬；读 I do not know 时要沉稳，而不是带着歉意。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Correct the Beautiful Mistake",
+          "zh": "3. 修正那个美丽的误判"
+        },
+        "text": "Observation also requires the courage to cross out a lovely sentence. Perhaps you wrote that the bird waits in shade to rest, but three mornings show it striking at fish there. Your first explanation had grace; the evidence has greater value. Draw one clean line through the claim and write a better one underneath. This small act trains an honest voice. It teaches us to love accuracy more than the pleasure of being right at once. The revised page is not a record of failure. It is a visible path from impression to understanding. Anyone can sound certain for a moment. A trustworthy observer allows the world to edit the story.",
+        "coaching": {
+          "en": "Give the mistaken sentence warmth, then turn toward evidence with quiet conviction.",
+          "zh": "读误判时保留温度，再以安静而坚定的语气转向证据。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Bring the Habit Home",
+          "zh": "4. 把这种习惯带回生活"
+        },
+        "text": "The notebook may close when we leave the pond, but its discipline can travel with us. In a meeting, notice who begins to speak and then retreats. At dinner, hear the difference between a tired silence and an angry one. When a familiar street changes, ask what vanished before deciding whether the change is good. Close observation does not make every judgment slow. It makes judgment answerable to detail. We become less eager to flatten a person, a place, or a problem into the first convenient story. Look again before you explain, even if the page is only in your mind. Look once for the outline. Look again for the life inside it.",
+        "coaching": {
+          "en": "Broaden the voice from the pond to daily life. Finish the two final sentences with spacious clarity.",
+          "zh": "把声音从池塘拓展到日常生活。最后两句要读得开阔清晰。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "particular",
+      "meaning": {
+        "en": "Specific and distinct rather than general.",
+        "zh": "具体而独特的；不是笼统的。"
+      },
+      "use": {
+        "en": "Her account was rich in particular details.",
+        "zh": "她的叙述充满具体细节。"
+      }
+    },
+    {
+      "term": "recognition",
+      "meaning": {
+        "en": "The act of identifying something already known.",
+        "zh": "识别；认出已知事物的过程。"
+      },
+      "use": {
+        "en": "Recognition is only the start of attention.",
+        "zh": "认出来只是注意的开始。"
+      }
+    },
+    {
+      "term": "evidence",
+      "meaning": {
+        "en": "Facts or observations that support an idea.",
+        "zh": "证据；支持某个观点的事实或观察。"
+      },
+      "use": {
+        "en": "The evidence changed our explanation.",
+        "zh": "证据改变了我们的解释。"
+      }
+    },
+    {
+      "term": "hesitation",
+      "meaning": {
+        "en": "A pause caused by uncertainty.",
+        "zh": "犹豫；因不确定而停顿。"
+      },
+      "use": {
+        "en": "Her pause showed care, not hesitation.",
+        "zh": "她的停顿体现的是谨慎，而非犹豫。"
+      }
+    },
+    {
+      "term": "conviction",
+      "meaning": {
+        "en": "A firm and sincere belief.",
+        "zh": "坚定的信念；确信。"
+      },
+      "use": {
+        "en": "He spoke with quiet conviction.",
+        "zh": "他以沉静而坚定的语气说话。"
+      }
+    },
+    {
+      "term": "answerable",
+      "meaning": {
+        "en": "Required to be explained or justified by something.",
+        "zh": "须有交代的；需要依据某事作出解释的。"
+      },
+      "use": {
+        "en": "Good judgment is answerable to detail.",
+        "zh": "良好判断必须经得起细节检验。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep final consonants clear in pond, sound, wind, and mind.",
+      "zh": "清楚读出 pond、sound、wind、mind 的词尾辅音。"
+    },
+    {
+      "en": "Use light contrastive stress in look once and look again.",
+      "zh": "在 look once 与 look again 中使用轻微的对比重音。"
+    },
+    {
+      "en": "Pause around I do not know so uncertainty sounds composed.",
+      "zh": "在 I do not know 前后停顿，让不确定听起来从容。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if guiding a friend to see an ordinary place with fresh attention.",
+      "zh": "跟读时，想象你正引导朋友以全新的注意力观察一个平常之地。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every physical detail visible.",
+        "zh": "第一遍：让每个具体细节都清晰可见。"
+      },
+      {
+        "en": "Pass two: let questions remain open and calm.",
+        "zh": "第二遍：让问题保持开放与平静。"
+      },
+      {
+        "en": "Pass three: give the ending a generous, observant rhythm.",
+        "zh": "第三遍：用宽阔而善于观察的节奏收尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What familiar place could you observe for ten unhurried minutes?",
+      "zh": "哪个熟悉的地方值得你从容观察十分钟？"
+    },
+    {
+      "en": "What recent opinion might improve if you gathered one more detail?",
+      "zh": "你最近的哪个看法，可能因多收集一个细节而变得更好？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/look-again-before-you-explain/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/look-again-before-you-explain/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/look-again-before-you-explain/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/look-again-before-you-explain/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/look-again-before-you-explain/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/look-again-before-you-explain/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/look-again-before-you-explain/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/look-again-before-you-explain/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/look-again-before-you-explain/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/look-again-before-you-explain/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/look-again-before-you-explain/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/look-again-before-you-explain/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/look-again-before-you-explain/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/look-again-before-you-explain/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/look-again-before-you-explain/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/look-again-before-you-explain/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/look-again-before-you-explain/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/look-again-before-you-explain/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/look-again-before-you-explain/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/look-again-before-you-explain/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/look-again-before-you-explain/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/look-again-before-you-explain/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/look-again-before-you-explain/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/look-again-before-you-explain/clips/sources_0.mp3"
+    }
+  }
+}

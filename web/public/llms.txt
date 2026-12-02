@@ -201,6 +201,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Question Breathe](https://wordpower-seven.vercel.app/read-aloud/let-the-question-breathe): An original reflection on reflective thinking, useful pauses, and answers that improve under attention.
 - [Let the Question Ripen](https://wordpower-seven.vercel.app/read-aloud/let-the-question-ripen): An original reflection on inquiry, patient learning, and the courage to remain unfinished.
 - [Let the River Set the Pace](https://wordpower-seven.vercel.app/read-aloud/let-the-river-set-the-pace): An original reflection on attention, recovery, and finding a pace that can carry a whole life.
+- [Let the Small Proof Change the Plan](https://wordpower-seven.vercel.app/read-aloud/let-the-small-proof-change-the-plan): An original reflection on experiments, useful doubt, and learning before scaling.
 - [Let the Stars Correct Your Scale](https://wordpower-seven.vercel.app/read-aloud/let-the-stars-correct-your-scale): An original reflection on scientific wonder, proportion, and the freedom of a larger view.
 - [Let the Trail Correct the Map](https://wordpower-seven.vercel.app/read-aloud/let-the-trail-correct-the-map): An original reflection on observation, changing plans, and the confidence to be corrected by reality.
 - [Let the Weather Teach Your Eyes](https://wordpower-seven.vercel.app/read-aloud/let-the-weather-teach-your-eyes): An original reflection on attention, weather, and learning to notice a living world before naming it.
@@ -213,6 +214,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Listen Past the First Answer](https://wordpower-seven.vercel.app/read-aloud/listen-past-the-first-answer): An original reflection on moral imagination, patient questions, and the stories people reveal slowly.
 - [Listen Past the First Note](https://wordpower-seven.vercel.app/read-aloud/listen-past-the-first-note): An original reflection on sound, attention, and the hidden richness of ordinary listening.
 - [Listen Until the Room Has Depth](https://wordpower-seven.vercel.app/read-aloud/listen-until-the-room-has-depth): An original reflection on attention, silence, and recovering the layered world around us.
+- [Look Again Before You Explain](https://wordpower-seven.vercel.app/read-aloud/look-again-before-you-explain): An original reflection on close observation, patient questions, and the living world.
 - [Look Again Until the World Changes](https://wordpower-seven.vercel.app/read-aloud/look-again-until-the-world-changes): An original reflection on drawing, attention, and learning to see beyond familiar names.
 - [Lower the Lamp, Not the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-lamp-not-the-truth): An original reflection on calm communication, honest boundaries, and language that leaves dignity intact.
 - [Lower the Temperature, Keep the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature-keep-the-truth): An original reflection on calm communication, clean boundaries, and the courage to speak without adding heat.
@@ -242,6 +244,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Notice What the Season Edits](https://wordpower-seven.vercel.app/read-aloud/notice-what-the-season-edits): An original reflection on field notes, patient observation, and learning to see change before naming it.
 - [The Patient Eye Sees More](https://wordpower-seven.vercel.app/read-aloud/patient-eye-sees-more): An original reflection on observation, curiosity, and the discipline of seeing before naming.
 - [Plant for a Season You May Not See](https://wordpower-seven.vercel.app/read-aloud/plant-for-a-season-you-may-not-see): An original reflection on stewardship, long horizons, and work whose reward belongs partly to the future.
+- [Practice Courage Before It Is Needed](https://wordpower-seven.vercel.app/read-aloud/practice-courage-before-it-is-needed): An original reflection on small brave acts, moral readiness, and a voice that can stand up kindly.
 - [Practice the Art of Enough](https://wordpower-seven.vercel.app/read-aloud/practice-the-art-of-enough): An original reflection on gratitude, proportion, and the quiet wealth of an ordinary day.
 - [Practice Until Choice Becomes Grace](https://wordpower-seven.vercel.app/read-aloud/practice-until-choice-becomes-grace): An original reflection on habit, deliberate practice, and the freedom built by small repetitions.
 - [Read the River at Walking Speed](https://wordpower-seven.vercel.app/read-aloud/read-the-river-at-walking-speed): An original reflection on rivers, patient attention, and learning to notice change without rushing it.

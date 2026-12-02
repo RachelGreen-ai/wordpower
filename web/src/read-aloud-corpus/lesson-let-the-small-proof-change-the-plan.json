@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-small-proof-change-the-plan",
+  "title": {
+    "en": "Let the Small Proof Change the Plan",
+    "zh": "让微小的证据改变计划"
+  },
+  "subtitle": {
+    "en": "An original reflection on experiments, useful doubt, and learning before scaling.",
+    "zh": "一篇原创美文：关于实验、有益的怀疑，以及在扩大行动前先学习。"
+  },
+  "tags": [
+    "Learning",
+    "Science",
+    "Work",
+    "Judgment"
+  ],
+  "sources": [
+    {
+      "title": "An Introduction to the Study of Experimental Medicine",
+      "author": "Claude Bernard",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16234",
+      "note": {
+        "en": "Public-domain inspiration for experimental reasoning and disciplined doubt; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中的实验推理与严谨怀疑；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical curiosity. Make the language of testing sound energetic, not cold.",
+    "zh": "用务实的好奇心朗读。让关于检验的语言听起来有活力，而不是冰冷。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Table Small Enough to Learn From",
+      "zh": "一张小到足以学习的桌子"
+    },
+    "intro": {
+      "en": "This original passage treats a modest experiment as a conversation between an idea and reality.",
+      "zh": "这篇原创文章把小规模实验视为想法与现实之间的一场对话。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Build the Small Version",
+          "zh": "1. 先做一个小版本"
+        },
+        "text": "A team can spend weeks polishing a plan that has never met the world. The slides grow elegant. The forecast gains a second decimal place. Every question receives an answer, yet none of the answers has touched a customer, a classroom, or a workshop floor. There is another way to begin. Build a version small enough to fail without ruin and clear enough to teach. Invite five people, not five thousand. Test one afternoon, not an entire season. A modest trial does not insult an ambitious idea. It gives the idea somewhere solid to stand. The aim is not to prove that we were clever. It is to discover what the plan could not tell us about itself.",
+        "coaching": {
+          "en": "Make the polished plan slightly brittle, then warm the voice when the small trial appears.",
+          "zh": "把精美计划读出一丝脆弱感；小规模试验出现时，让语气变得温暖。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Decide What Would Count",
+          "zh": "2. 先决定什么才算数"
+        },
+        "text": "Before the trial begins, name the evidence that could change your mind. If people hesitate at the first step, will you simplify the instructions? If the new schedule saves time but produces more mistakes, which result matters most? A test without a question becomes theatre: everyone watches, and afterward each person sees the conclusion they expected. Useful measures need not be complicated. They must be connected to the promise the work is making. Write them down while hope and fear are still quiet. Then, when the results arrive, the team has a common table on which to place them. Agreement about evidence makes disagreement about interpretation more honest.",
+        "coaching": {
+          "en": "Give the conditional questions a crisp rhythm. Emphasize the link between evidence and promise.",
+          "zh": "把条件句问题读得利落。强调证据与承诺之间的联系。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Welcome the Inconvenient Result",
+          "zh": "3. 欢迎那个不方便的结果"
+        },
+        "text": "The most valuable finding may be the one that interrupts a confident presentation. Three participants understand the feature, but two invent the same unexpected use. The expected route is faster, but only after someone explains a hidden symbol. These are not irritating exceptions to sweep from the table. They are messages from the work itself. Ask what conditions produced them. Repeat the trial. Look for the edge between accident and pattern. An inconvenient result can save months of expensive certainty. To welcome it, the group needs language that separates a person from a prediction: the hypothesis failed; the colleague did not. We can revise an idea without reducing the dignity of the one who offered it.",
+        "coaching": {
+          "en": "Let the unexpected findings feel genuinely interesting. State the distinction about failure with care.",
+          "zh": "让意外发现听起来真正有趣。关于“失败”的区分要读得谨慎。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Scale the Learning",
+          "zh": "4. 放大学到的东西"
+        },
+        "text": "After a good experiment, the original plan rarely survives untouched. That is success. Keep what worked, alter what confused people, and mark what remains unknown. Then enlarge the next test by a deliberate step. Growth deserves evidence too. A solution that works around one friendly table may strain in a crowded room, a different language, or a difficult week. Carry forward not only the answer but the habit of asking. The finest plans are not monuments to their first designers. They are structures with doors through which reality can enter. Let the small proof change the plan. An idea becomes stronger when it no longer needs protection from the truth.",
+        "coaching": {
+          "en": "Build measured forward motion. End with strength, giving truth the final stress.",
+          "zh": "用稳健的节奏向前推进。结尾要有力量，并重读 truth。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "forecast",
+      "meaning": {
+        "en": "A prediction of a future result or condition.",
+        "zh": "预测；对未来结果或状况的估计。"
+      },
+      "use": {
+        "en": "The trial challenged our forecast.",
+        "zh": "试验对我们的预测提出了挑战。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "Limited in size or scope, without being unimportant.",
+        "zh": "适度的；规模有限但并非不重要。"
+      },
+      "use": {
+        "en": "We began with a modest trial.",
+        "zh": "我们从一次小规模试验开始。"
+      }
+    },
+    {
+      "term": "interpretation",
+      "meaning": {
+        "en": "An explanation of what something means.",
+        "zh": "解读；对某事含义的解释。"
+      },
+      "use": {
+        "en": "The data allowed more than one interpretation.",
+        "zh": "这些数据容许不止一种解读。"
+      }
+    },
+    {
+      "term": "hypothesis",
+      "meaning": {
+        "en": "An idea proposed for testing.",
+        "zh": "假设；为接受检验而提出的观点。"
+      },
+      "use": {
+        "en": "The experiment weakened our hypothesis.",
+        "zh": "实验削弱了我们的假设。"
+      }
+    },
+    {
+      "term": "deliberate",
+      "meaning": {
+        "en": "Intentional and carefully considered.",
+        "zh": "审慎的；有意且经过仔细考虑的。"
+      },
+      "use": {
+        "en": "We enlarged the test by a deliberate step.",
+        "zh": "我们审慎地扩大了试验。"
+      }
+    },
+    {
+      "term": "strain",
+      "meaning": {
+        "en": "To struggle under pressure or demand.",
+        "zh": "承受压力；在需求下变得吃力。"
+      },
+      "use": {
+        "en": "The process may strain at a larger scale.",
+        "zh": "这个流程在更大规模下可能会吃力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Stress the contrast in five people, not five thousand.",
+      "zh": "重读 five people, not five thousand 中的对比。"
+    },
+    {
+      "en": "Link consonants smoothly in test one afternoon and results arrive.",
+      "zh": "流畅连读 test one afternoon 与 results arrive 中的辅音。"
+    },
+    {
+      "en": "Keep hypothesis and interpretation clear by preserving every syllable.",
+      "zh": "保留每个音节，清楚读出 hypothesis 与 interpretation。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if proposing a careful experiment to intelligent colleagues who value practical results.",
+      "zh": "跟读时，想象你正在向重视实际结果的聪明同事提出一项严谨实验。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: contrast polished certainty with practical testing.",
+        "zh": "第一遍：对比精美的确信与务实的检验。"
+      },
+      {
+        "en": "Pass two: make each conditional question precise.",
+        "zh": "第二遍：把每个条件句问题读得准确。"
+      },
+      {
+        "en": "Pass three: let revision sound like progress.",
+        "zh": "第三遍：让修订听起来就是进步。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What plan could you test at one-tenth of its intended scale?",
+      "zh": "哪个计划可以先按预期规模的十分之一进行测试？"
+    },
+    {
+      "en": "What evidence would genuinely change your mind about it?",
+      "zh": "什么证据会真正改变你对它的看法？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-small-proof-change-the-plan/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-small-proof-change-the-plan/clips/sources_0.mp3"
+    }
+  }
+}
