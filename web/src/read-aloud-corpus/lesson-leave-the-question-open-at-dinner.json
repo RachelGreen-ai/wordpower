@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "leave-the-question-open-at-dinner",
+  "title": {
+    "en": "Leave the Question Open at Dinner",
+    "zh": "在餐桌上，让问题保持开放"
+  },
+  "subtitle": {
+    "en": "An original reflection on parenting, patient listening, and giving a young mind room to form its own words.",
+    "zh": "一篇原创美文：关于养育、耐心倾听，以及给年轻心灵留出形成自己语言的空间。"
+  },
+  "tags": [
+    "Parenting",
+    "Listening",
+    "Curiosity",
+    "Trust"
+  ],
+  "sources": [
+    {
+      "title": "Democracy and Education",
+      "author": "John Dewey",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/852",
+      "note": {
+        "en": "Public-domain inspiration for education as active inquiry rather than passive reception; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中教育应是主动探究，而非被动接受的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with warm curiosity. Let each question sound like an invitation, never an examination.",
+    "zh": "带着温暖的好奇心朗读。让每个问题听起来像邀请，而不是考试。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Chair for the Unfinished Thought",
+      "zh": "给未完成的想法留一把椅子"
+    },
+    "intro": {
+      "en": "This original passage explores how adults can listen without rushing a child toward the neatest answer.",
+      "zh": "这篇原创文章探讨成年人如何倾听，而不急着把孩子推向最整齐的答案。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Resist the Quick Rescue",
+          "zh": "1. 忍住立刻解围的冲动"
+        },
+        "text": "At dinner, a child begins a story and loses the path halfway through. The adults can see several easy exits. We can supply the missing word, improve the sequence, or turn the confusion into a lesson. Often we do this kindly. We want to rescue the child from silence. Yet a pause is not always a problem. Sometimes it is the workshop where a thought is still being built. Wait for one more breath. Keep your face interested. If help is needed, offer a small question rather than a finished sentence: What happened just before that? Who was standing nearby? The aim is not perfect storytelling. It is the discovery that a young voice can find its own way back.",
+        "coaching": {
+          "en": "Keep the family scene gentle and unhurried. Give the two questions genuine curiosity.",
+          "zh": "家庭场景要读得温柔从容。两个问题要带着真正的好奇。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Ask for the Child’s Map",
+          "zh": "2. 请孩子画出自己的地图"
+        },
+        "text": "Adults often know more facts, but children may know more about the landscape of a particular feeling. A lost pencil can hold the shame of being unprepared. A playground argument can contain loyalty, embarrassment, and the fear of tomorrow. Before naming the moral, ask for the map. What part felt hardest? What did you hope your friend would understand? Listen for the logic beneath the emotion, even when the logic is incomplete. This does not mean approving every action. It means understanding the road before suggesting a turn. Advice offered too early can feel like a gate dropped across the path. Understanding first makes guidance more exact, and it lets correction arrive without erasing the person who needs it.",
+        "coaching": {
+          "en": "Let the emotional examples stay concrete. Contrast understanding with approval clearly.",
+          "zh": "情绪例子要具体可感。清楚读出“理解”与“赞同”的区别。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Tomorrow Continue the Conversation",
+          "zh": "3. 让明天继续这场对话"
+        },
+        "text": "Not every family question needs to close before the dishes are cleared. You may say, I want to think about that, or, Let us notice what happens tomorrow. An unfinished conversation can teach patience to both generations. The child learns that serious questions deserve time; the adult remembers that authority does not require instant certainty. Return to the subject later, not as a judge reopening a case, but as a companion carrying one new thought. Perhaps the child has revised the story. Perhaps you have revised your advice. That mutual movement builds trust. Leave the question open at dinner when openness is honest. A family voice grows stronger not because every answer is immediate, but because everyone expects to be heard again.",
+        "coaching": {
+          "en": "Give the sample phrases calm authority. Finish on heard again with warmth and assurance.",
+          "zh": "示例句要读出平静的分量。结尾的 heard again 要温暖而笃定。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "sequence",
+      "meaning": {
+        "en": "the order in which events happen",
+        "zh": "顺序；事件发生的先后次序"
+      },
+      "use": {
+        "en": "Tell the events in a clear sequence.",
+        "zh": "按清楚的顺序讲述这些事情。"
+      }
+    },
+    {
+      "term": "supply",
+      "meaning": {
+        "en": "to provide something that is missing",
+        "zh": "补上；提供缺少的东西"
+      },
+      "use": {
+        "en": "I resisted the urge to supply the answer.",
+        "zh": "我忍住了替对方补上答案的冲动。"
+      }
+    },
+    {
+      "term": "landscape",
+      "meaning": {
+        "en": "the overall shape of a situation or experience",
+        "zh": "全貌；某种处境或体验的整体样貌"
+      },
+      "use": {
+        "en": "She described the emotional landscape.",
+        "zh": "她描述了那段经历的情感全貌。"
+      }
+    },
+    {
+      "term": "erase",
+      "meaning": {
+        "en": "to remove something completely",
+        "zh": "抹去；彻底消除"
+      },
+      "use": {
+        "en": "Correction should not erase dignity.",
+        "zh": "纠正不应抹去尊严。"
+      }
+    },
+    {
+      "term": "authority",
+      "meaning": {
+        "en": "the power or recognized right to guide and decide",
+        "zh": "权威；引导和决定的公认权力"
+      },
+      "use": {
+        "en": "Authority does not require instant certainty.",
+        "zh": "权威并不要求立刻确定。"
+      }
+    },
+    {
+      "term": "mutual",
+      "meaning": {
+        "en": "shared or felt by two or more sides",
+        "zh": "相互的；双方共同的"
+      },
+      "use": {
+        "en": "Mutual trust grew through honest conversation.",
+        "zh": "相互信任在坦诚交谈中增长。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link consonants into vowels in find its own and think about that.",
+      "zh": "练习 find its own 与 think about that 中辅音到元音的连读。"
+    },
+    {
+      "en": "Use a gentle rising tone for the open questions.",
+      "zh": "开放式问题使用柔和的升调。"
+    },
+    {
+      "en": "Stress the contrast in understanding first and guidance later.",
+      "zh": "重读 understanding first 与 guidance later 的对比。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if making room for a thoughtful child who needs time more than correction.",
+      "zh": "跟读时，想象你在为一个需要时间而非立刻纠正的孩子留出空间。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the dinner scene natural and visible.",
+        "zh": "第一遍：把餐桌场景读得自然可见。"
+      },
+      {
+        "en": "Pass two: let every question invite rather than test.",
+        "zh": "第二遍：让每个问题成为邀请，而非测试。"
+      },
+      {
+        "en": "Pass three: carry trust into the final sentence.",
+        "zh": "第三遍：把信任带进最后一句。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where could one extra breath improve a family conversation?",
+      "zh": "在哪一次家庭对话中，多等一口气会带来改善？"
+    },
+    {
+      "en": "What unfinished question deserves to be heard again?",
+      "zh": "哪个尚未完成的问题值得再次被倾听？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/leave-the-question-open-at-dinner/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/leave-the-question-open-at-dinner/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/leave-the-question-open-at-dinner/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/leave-the-question-open-at-dinner/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/leave-the-question-open-at-dinner/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/leave-the-question-open-at-dinner/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/leave-the-question-open-at-dinner/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/leave-the-question-open-at-dinner/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/leave-the-question-open-at-dinner/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/leave-the-question-open-at-dinner/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/leave-the-question-open-at-dinner/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/leave-the-question-open-at-dinner/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/leave-the-question-open-at-dinner/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/leave-the-question-open-at-dinner/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/leave-the-question-open-at-dinner/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/leave-the-question-open-at-dinner/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/leave-the-question-open-at-dinner/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/leave-the-question-open-at-dinner/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/leave-the-question-open-at-dinner/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/leave-the-question-open-at-dinner/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/leave-the-question-open-at-dinner/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/leave-the-question-open-at-dinner/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/leave-the-question-open-at-dinner/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/leave-the-question-open-at-dinner/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/leave-the-question-open-at-dinner/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/leave-the-question-open-at-dinner/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/leave-the-question-open-at-dinner/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/leave-the-question-open-at-dinner/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/leave-the-question-open-at-dinner/clips/sources_0.mp3"
+    }
+  }
+}

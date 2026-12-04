@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "keep-the-point-lower-the-heat",
+  "title": {
+    "en": "Keep the Point, Lower the Heat",
+    "zh": "保留观点，降低火气"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm communication, useful boundaries, and language that stays clear under pressure.",
+    "zh": "一篇原创美文：关于平静沟通、有效边界，以及在压力下依然清晰的语言。"
+  },
+  "tags": [
+    "Communication",
+    "Boundaries",
+    "Calm",
+    "Clarity"
+  ],
+  "sources": [
+    {
+      "title": "The Essays of Arthur Schopenhauer: The Art of Controversy",
+      "author": "Arthur Schopenhauer",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/10731",
+      "note": {
+        "en": "Public-domain inspiration for examining argument detached from truth; this lesson offers an entirely original constructive response and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品对争论脱离真相这一危险的审视；本课以原创方式提出建设性回应，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with a low, steady center. Firmness should come from precise words, not extra volume.",
+    "zh": "用低沉而稳定的声音朗读。坚定来自准确措辞，而不是提高音量。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Clear Sentence in a Heated Room",
+      "zh": "激烈房间里的一句清楚话"
+    },
+    "intro": {
+      "en": "This original passage shows how to reduce needless heat without surrendering an important point.",
+      "zh": "这篇原创文章说明如何减少无谓的火气，同时不放弃重要立场。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Separate Heat from Strength",
+          "zh": "1. 区分火气与力量"
+        },
+        "text": "In a tense room, intensity can disguise itself as clarity. We speak faster, repeat the sharpest phrase, and mistake the other person's flinch for understanding. But heat and strength are not the same. Heat fills space; strength gives shape. Before answering, lower your pace enough to hear the sentence you are about to release. Remove the word that guesses a motive. Replace always with the exact occasion. Trade You do not care for I needed a reply by Tuesday, and I did not receive one. The second sentence is not weaker. It carries more weight because another person can examine it. Calm speech does not blur reality. It gives reality edges that accusation often burns away.",
+        "coaching": {
+          "en": "Begin with contained tension. Make the revised sentence slower, firmer, and easier to examine.",
+          "zh": "开头读出克制的紧张。修改后的句子要更慢、更坚定，也更便于核实。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Put the Boundary in One Breath",
+          "zh": "2. 用一口气说清边界"
+        },
+        "text": "A useful boundary should survive one breath. I can discuss the decision, but I will not stay while we insult each other. I want to help, and I cannot take this on tonight. Long explanations often invite negotiation about every supporting detail. State the limit, offer the available path, and stop before anxiety adds five apologies. Silence after a boundary may feel severe, especially if you are accustomed to earning peace by yielding. Let the silence do its honest work. The other person may be disappointed. Disappointment is not automatically damage, and preventing every discomfort is not the same as caring. A clear limit can protect the relationship from promises that later turn into resentment.",
+        "coaching": {
+          "en": "Deliver the two boundaries in one easy breath each. Let the following silence feel composed.",
+          "zh": "两句边界表达都用轻松的一口气读完。之后的沉默要显得从容。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Return to the Shared Problem",
+          "zh": "3. 回到共同面对的问题"
+        },
+        "text": "Conflict becomes combustible when each person turns the other into the problem. Return attention to the thing between you: the late work, the changed plan, the joke that landed badly. Ask, What would repair look like from here? A shared problem does not mean equal responsibility, and calm does not require false agreement. It means that the conversation still has a direction beyond victory. If the room heats again, summarize before you argue: Here is what I think we agree on; here is where I see it differently. Lower the temperature, keep the truth, and leave one workable door open. The strongest voice may be the one that refuses both surrender and spectacle.",
+        "coaching": {
+          "en": "Keep the repair question open and practical. Finish the final contrast with quiet command.",
+          "zh": "修复问题要读得开放而务实。最后的对比要用安静而有掌控力的语气收束。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "intensity",
+      "meaning": {
+        "en": "a high degree of force, feeling, or activity",
+        "zh": "强度；高度的力量、情绪或活动"
+      },
+      "use": {
+        "en": "Intensity is not the same as clarity.",
+        "zh": "强烈并不等于清晰。"
+      }
+    },
+    {
+      "term": "flinch",
+      "meaning": {
+        "en": "to make a quick movement from fear or discomfort",
+        "zh": "退缩；因恐惧或不适而突然一动"
+      },
+      "use": {
+        "en": "He flinched at the accusation.",
+        "zh": "他听到指责时退缩了一下。"
+      }
+    },
+    {
+      "term": "motive",
+      "meaning": {
+        "en": "the reason behind an action",
+        "zh": "动机；行动背后的原因"
+      },
+      "use": {
+        "en": "Do not guess a motive without evidence.",
+        "zh": "没有证据时不要猜测动机。"
+      }
+    },
+    {
+      "term": "yield",
+      "meaning": {
+        "en": "to give way under pressure or request",
+        "zh": "让步；在压力或请求下退让"
+      },
+      "use": {
+        "en": "She stopped yielding merely to avoid tension.",
+        "zh": "她不再仅仅为了避免紧张而让步。"
+      }
+    },
+    {
+      "term": "resentment",
+      "meaning": {
+        "en": "lasting anger caused by unfairness or hurt",
+        "zh": "怨恨；由不公或伤害造成的持久愤怒"
+      },
+      "use": {
+        "en": "Unkept promises created resentment.",
+        "zh": "未能兑现的承诺造成了怨恨。"
+      }
+    },
+    {
+      "term": "combustible",
+      "meaning": {
+        "en": "likely to catch fire; easily made angry or dangerous",
+        "zh": "易燃的；容易激化的"
+      },
+      "use": {
+        "en": "The discussion became emotionally combustible.",
+        "zh": "这场讨论在情绪上变得容易激化。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in heat, strength, and truth.",
+      "zh": "清晰读出 heat、strength、truth 的词尾辅音。"
+    },
+    {
+      "en": "Use contrastive stress in heat fills space; strength gives shape.",
+      "zh": "在 heat fills space; strength gives shape 中使用对比重音。"
+    },
+    {
+      "en": "Practice the boundary sentences in one calm breath.",
+      "zh": "练习用平静的一口气读完边界表达。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if helping two tense people recover clarity without pretending that nothing matters.",
+      "zh": "跟读时，想象你在帮助两个紧张的人恢复清晰，同时不假装事情无关紧要。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: replace speed with deliberate weight.",
+        "zh": "第一遍：用审慎的分量取代语速。"
+      },
+      {
+        "en": "Pass two: make each boundary concise and calm.",
+        "zh": "第二遍：把每条边界读得简洁平静。"
+      },
+      {
+        "en": "Pass three: open a practical door in the ending.",
+        "zh": "第三遍：在结尾打开一扇务实的门。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which heated sentence could you rewrite as an observable fact?",
+      "zh": "哪句带火气的话可以改写成可观察的事实？"
+    },
+    {
+      "en": "What boundary can you state clearly in one breath?",
+      "zh": "哪条边界可以用一口气清楚说出？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/keep-the-point-lower-the-heat/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/keep-the-point-lower-the-heat/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/keep-the-point-lower-the-heat/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/keep-the-point-lower-the-heat/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/keep-the-point-lower-the-heat/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/keep-the-point-lower-the-heat/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/keep-the-point-lower-the-heat/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/keep-the-point-lower-the-heat/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/keep-the-point-lower-the-heat/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/keep-the-point-lower-the-heat/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/keep-the-point-lower-the-heat/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/keep-the-point-lower-the-heat/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/keep-the-point-lower-the-heat/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/keep-the-point-lower-the-heat/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/keep-the-point-lower-the-heat/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/keep-the-point-lower-the-heat/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/keep-the-point-lower-the-heat/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/keep-the-point-lower-the-heat/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/keep-the-point-lower-the-heat/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/keep-the-point-lower-the-heat/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/keep-the-point-lower-the-heat/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/keep-the-point-lower-the-heat/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/keep-the-point-lower-the-heat/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/keep-the-point-lower-the-heat/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/keep-the-point-lower-the-heat/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/keep-the-point-lower-the-heat/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/keep-the-point-lower-the-heat/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/keep-the-point-lower-the-heat/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/keep-the-point-lower-the-heat/clips/sources_0.mp3"
+    }
+  }
+}

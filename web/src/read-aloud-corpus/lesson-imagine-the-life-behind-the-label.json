@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "imagine-the-life-behind-the-label",
+  "title": {
+    "en": "Imagine the Life Behind the Label",
+    "zh": "想象标签背后的生活"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, fair judgment, and seeing a whole person where a category first appears.",
+    "zh": "一篇原创美文：关于道德想象、公正判断，以及在标签出现之处看见完整的人。"
+  },
+  "tags": [
+    "Empathy",
+    "Moral Imagination",
+    "Fairness",
+    "Community"
+  ],
+  "sources": [
+    {
+      "title": "Silas Marner",
+      "author": "George Eliot",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/550",
+      "note": {
+        "en": "Public-domain inspiration for the moral power of seeing hidden histories and changed lives; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中看见隐秘经历与生命变化所蕴含的道德力量的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with humane precision. Avoid sentimentality; let concrete details carry the compassion.",
+    "zh": "用有人情味且准确的方式朗读。不要煽情，让具体细节承载同理心。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Doorway Behind a Single Word",
+      "zh": "一个词背后的门廊"
+    },
+    "intro": {
+      "en": "This original passage asks what changes when judgment makes room for a life we cannot immediately see.",
+      "zh": "这篇原创文章追问：当判断为我们暂时看不见的人生留出空间时，会发生什么变化。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Notice the Label Arrive",
+          "zh": "1. 留意标签何时出现"
+        },
+        "text": "A label is useful because it travels light. Difficult. Careless. Privileged. Unreliable. One word can cross a room faster than a life story, and soon it begins choosing what we notice. The late colleague becomes another example of unreliability; the quiet neighbor becomes proof of coldness. We need categories to think, but we should hear the click when a category becomes a lock. Pause there. Ask what the label explains and what it hides. This is not a request to abandon standards. It is a request to keep judgment proportionate to our knowledge. A person may deserve correction while still exceeding the worst word attached to them. Moral imagination begins by admitting that the visible moment has a history.",
+        "coaching": {
+          "en": "Give the four labels clean weight, then soften into inquiry. Keep the tone fair, not accusing.",
+          "zh": "四个标签要读得清楚有分量，随后转入柔和的探问。语气要公正，不要指责。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Build One Ordinary Morning",
+          "zh": "2. 想象一个普通的清晨"
+        },
+        "text": "If you want to loosen a label, imagine one ordinary morning in detail. The bus does not come. A parent counts coins beside an unpaid bill. A new employee rehearses a simple sentence because the office language is not the language spoken at home. These possibilities may be wrong; imagination is not evidence. Its value is different. It interrupts the fantasy that our first explanation is the only possible one. Then curiosity can begin its proper work. We can ask, listen, and revise. Empathy is sometimes described as feeling another person's pain, but it can also be the disciplined refusal to make their life smaller than the facts allow. The imagined morning opens a door; reality must still be invited through it.",
+        "coaching": {
+          "en": "Make each morning detail vivid but restrained. Stress imagination is not evidence.",
+          "zh": "每个清晨细节要生动而克制。重读 imagination is not evidence。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep Accountability Human-Sized",
+          "zh": "3. 让责任保持人的尺度"
+        },
+        "text": "Understanding context does not cancel consequence. The missed deadline still affects the team. The cruel remark still requires repair. But accountability changes when it addresses an action instead of declaring a permanent identity. Say what happened, name the cost, and ask for the next responsible step. Leave room for information you do not yet possess and for change you have not yet witnessed. This is harder than either condemnation or excuse because it asks us to hold two truths at once: harm is real, and a human being is larger than the harm. Communities become trustworthy when their standards are clear and their doors are not needlessly sealed. Imagine the life behind the label, then speak to the person who is actually standing there.",
+        "coaching": {
+          "en": "Give accountability a steady, practical rhythm. Hold the two truths with equal force.",
+          "zh": "“承担责任”部分要读得稳健务实。两项真相要读出同等分量。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "category",
+      "meaning": {
+        "en": "a group used to organize similar people or things",
+        "zh": "类别；用于归纳相似人或事物的分组"
+      },
+      "use": {
+        "en": "The category was useful but incomplete.",
+        "zh": "这个类别有用，却不完整。"
+      }
+    },
+    {
+      "term": "proportionate",
+      "meaning": {
+        "en": "appropriate in size or degree for the situation",
+        "zh": "相称的；在程度上与情境匹配的"
+      },
+      "use": {
+        "en": "The response should be proportionate to the harm.",
+        "zh": "回应应与伤害程度相称。"
+      }
+    },
+    {
+      "term": "rehearse",
+      "meaning": {
+        "en": "to practice something before doing it publicly",
+        "zh": "预演；在公开进行前练习"
+      },
+      "use": {
+        "en": "She rehearsed the difficult sentence.",
+        "zh": "她预先练习了那句难说的话。"
+      }
+    },
+    {
+      "term": "disciplined",
+      "meaning": {
+        "en": "controlled by careful thought and practice",
+        "zh": "有原则的；经过认真思考与训练的"
+      },
+      "use": {
+        "en": "Empathy can be a disciplined habit.",
+        "zh": "同理心可以是一种有原则的习惯。"
+      }
+    },
+    {
+      "term": "accountability",
+      "meaning": {
+        "en": "responsibility for actions and their effects",
+        "zh": "问责；对行动及其影响承担责任"
+      },
+      "use": {
+        "en": "Clear accountability can preserve dignity.",
+        "zh": "清晰的问责可以保留尊严。"
+      }
+    },
+    {
+      "term": "condemnation",
+      "meaning": {
+        "en": "strong public or moral disapproval",
+        "zh": "谴责；强烈的公开或道德否定"
+      },
+      "use": {
+        "en": "The conversation moved beyond condemnation.",
+        "zh": "这场对话超越了单纯谴责。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep final consonants crisp in light, difficult, and cost.",
+      "zh": "清晰读出 light、difficult、cost 的词尾辅音。"
+    },
+    {
+      "en": "Stress the contrast in action and identity.",
+      "zh": "重读 action 与 identity 的对比。"
+    },
+    {
+      "en": "Use balanced phrasing for harm is real, and a human being is larger.",
+      "zh": "用平衡的语组读 harm is real, and a human being is larger。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if helping a fair-minded listener move from a quick label toward a fuller judgment.",
+      "zh": "跟读时，想象你在帮助一位重视公正的听者，从快速贴标签走向更完整的判断。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the labels audible without making them final.",
+        "zh": "第一遍：让标签清晰可闻，却不要把它们读成定论。"
+      },
+      {
+        "en": "Pass two: give the imagined morning concrete dignity.",
+        "zh": "第二遍：让想象中的清晨具有具体的尊严。"
+      },
+      {
+        "en": "Pass three: balance accountability with possibility.",
+        "zh": "第三遍：平衡责任与改变的可能。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which label has recently narrowed your attention?",
+      "zh": "最近，哪个标签缩窄了你的注意力？"
+    },
+    {
+      "en": "How could you address an action without defining a whole person?",
+      "zh": "你如何指出一个行为，同时不定义整个人？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/imagine-the-life-behind-the-label/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/imagine-the-life-behind-the-label/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/imagine-the-life-behind-the-label/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/imagine-the-life-behind-the-label/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/imagine-the-life-behind-the-label/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/imagine-the-life-behind-the-label/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/imagine-the-life-behind-the-label/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/imagine-the-life-behind-the-label/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/imagine-the-life-behind-the-label/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/imagine-the-life-behind-the-label/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/imagine-the-life-behind-the-label/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/imagine-the-life-behind-the-label/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/imagine-the-life-behind-the-label/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/imagine-the-life-behind-the-label/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/imagine-the-life-behind-the-label/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/imagine-the-life-behind-the-label/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/imagine-the-life-behind-the-label/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/imagine-the-life-behind-the-label/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/imagine-the-life-behind-the-label/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/imagine-the-life-behind-the-label/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/imagine-the-life-behind-the-label/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/imagine-the-life-behind-the-label/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/imagine-the-life-behind-the-label/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/imagine-the-life-behind-the-label/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/imagine-the-life-behind-the-label/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/imagine-the-life-behind-the-label/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/imagine-the-life-behind-the-label/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/imagine-the-life-behind-the-label/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/imagine-the-life-behind-the-label/clips/sources_0.mp3"
+    }
+  }
+}
