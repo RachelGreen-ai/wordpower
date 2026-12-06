@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "carry-one-brave-sentence",
+  "title": {
+    "en": "Carry One Brave Sentence",
+    "zh": "随身带着一句勇敢的话"
+  },
+  "subtitle": {
+    "en": "An original reflection on everyday civic courage, proportion, and speaking before silence becomes consent.",
+    "zh": "一篇原创美文：关于日常公民勇气、分寸感，以及在沉默变成默许之前开口。"
+  },
+  "tags": [
+    "Courage",
+    "Leadership",
+    "Integrity",
+    "Communication",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "On Liberty",
+      "author": "John Stuart Mill",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "note": {
+        "en": "Public-domain inspiration on conscience and open disagreement; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对良知与公开分歧的思考；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with contained courage. Avoid a heroic tone; this passage is about ordinary sentences spoken at the necessary moment.",
+    "zh": "用克制的勇气朗读，不要英雄腔；这篇文章写的是在必要时刻说出的普通句子。"
+  },
+  "passage": {
+    "title": {
+      "en": "Before Silence Hardens",
+      "zh": "在沉默变硬之前"
+    },
+    "intro": {
+      "en": "This original passage treats courage as a speakable practice of clear, proportionate intervention.",
+      "zh": "这篇原创文章把勇气视为一种可以练习的表达：清楚、有分寸地介入。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Notice the Small Turning Point",
+          "zh": "1. 看见微小的转折点"
+        },
+        "text": "Most tests of courage do not arrive with music. They arrive halfway through a meeting, when a joke lowers the dignity of someone absent. They arrive in a shop, when impatience chooses the newest employee as its target. The moment is small enough to excuse and large enough to shape the room. We feel the hinge turning: speak now, or let silence be counted as agreement. Courage begins before the speech. It begins in refusing to pretend that we did not notice.",
+        "coaching": {
+          "en": "Keep the scenes ordinary and immediate. Pause slightly around speak now and silence.",
+          "zh": "把场景读得日常而即时。在 speak now 和 silence 附近稍作停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Choose a Sentence You Can Carry",
+          "zh": "2. 选择一句你带得动的话"
+        },
+        "text": "In imagination, bravery is eloquent. In life, the useful sentence may be plain: I do not think that is fair. Let us hear her finish. I may be missing something, but this worries me. A short sentence can interrupt momentum without claiming perfect wisdom. It leaves breath for the next person. Prepare such language before you need it, the way a traveler keeps a small light near the door. Under pressure, we rarely invent our clearest voice; we reach for the one we have practiced.",
+        "coaching": {
+          "en": "Give each sample sentence its own calm boundary. Keep small light near the door warm, not dramatic.",
+          "zh": "每个示例句都要读出平静清楚的边界。small light near the door 要温暖，不要戏剧化。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Match the Volume to the Harm",
+          "zh": "3. 让音量与伤害相称"
+        },
+        "text": "Courage without proportion can become another form of vanity. Not every mistake needs a public trial. Sometimes the brave act is a quiet question after the meeting. Sometimes it is a clear objection in the room because delay would leave someone exposed. Ask what protects dignity, what corrects the record, and what makes repair possible. The aim is not to display fearlessness. The aim is to reduce harm while preserving enough relationship for truth to keep traveling.",
+        "coaching": {
+          "en": "Distinguish the private and public responses. Stress protects, corrects, and repair.",
+          "zh": "区分私下与公开的回应。重读 protects、corrects 和 repair。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Accept the Unfinished Ending",
+          "zh": "4. 接受未完成的结尾"
+        },
+        "text": "A brave sentence does not guarantee applause, gratitude, or immediate change. The room may tighten. Your wording may be imperfect. Later, you may need to apologize for the manner while keeping the substance. This does not cancel the attempt. Moral courage is rarely a clean performance; it is a willingness to become visible inside an uncertain outcome. Carry one sentence you trust. Speak it before silence hardens around the wrong thing. Then stay present for the slower work that follows.",
+        "coaching": {
+          "en": "Let the uncertainty remain honest. End with steady commitment to the slower work.",
+          "zh": "让不确定性保持诚实。结尾要稳稳落在之后更缓慢的工作上。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "civic",
+      "meaning": {
+        "en": "related to the responsibilities people share in a community",
+        "zh": "公民的；与群体共同责任相关的"
+      },
+      "use": {
+        "en": "Civic courage often appears in ordinary rooms.",
+        "zh": "公民勇气常出现在普通房间里。"
+      }
+    },
+    {
+      "term": "dignity",
+      "meaning": {
+        "en": "the worth and respect due to every person",
+        "zh": "尊严；每个人应得的价值与尊重"
+      },
+      "use": {
+        "en": "The rule protects the dignity of everyone present.",
+        "zh": "这条规则保护在场每个人的尊严。"
+      }
+    },
+    {
+      "term": "hinge",
+      "meaning": {
+        "en": "a turning joint; figuratively, a decisive point of change",
+        "zh": "铰链；也指决定性的转折点"
+      },
+      "use": {
+        "en": "One question became the hinge of the discussion.",
+        "zh": "一个问题成了讨论的转折点。"
+      }
+    },
+    {
+      "term": "momentum",
+      "meaning": {
+        "en": "the force that keeps an action or situation moving",
+        "zh": "势头；推动行动或局势继续发展的力量"
+      },
+      "use": {
+        "en": "A calm objection interrupted the harmful momentum.",
+        "zh": "一个冷静的反对打断了有害的势头。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "a suitable relationship between the size of a response and its cause",
+        "zh": "分寸；回应强度与事情本身之间恰当的关系"
+      },
+      "use": {
+        "en": "Good judgment requires proportion.",
+        "zh": "好的判断需要分寸感。"
+      }
+    },
+    {
+      "term": "substance",
+      "meaning": {
+        "en": "the essential meaning or important part of something",
+        "zh": "实质；某事最核心的意义或部分"
+      },
+      "use": {
+        "en": "She revised the tone but kept the substance.",
+        "zh": "她调整了语气，但保留了实质。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use clear downward stress in I do not think that is fair.",
+      "zh": "在 I do not think that is fair 中使用清楚的降调重音。"
+    },
+    {
+      "en": "Link naturally through I may be missing something, but this worries me.",
+      "zh": "自然连读 I may be missing something, but this worries me。"
+    },
+    {
+      "en": "Keep the rhythm measured in protects dignity, corrects the record, and makes repair possible.",
+      "zh": "在 protects dignity, corrects the record, and makes repair possible 中保持有分寸的节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as someone speaking firmly enough to change the room and calmly enough to remain in it.",
+      "zh": "跟读时，想象自己说得足够坚定，能改变现场；也足够平静，能继续留在现场。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each turning point immediate and visible.",
+        "zh": "第一遍：把每个转折点读得即时而可见。"
+      },
+      {
+        "en": "Pass two: practice the three brave sentences as usable speech.",
+        "zh": "第二遍：把三个勇敢句练成真正能说出口的话。"
+      },
+      {
+        "en": "Pass three: keep courage and proportion in the same voice.",
+        "zh": "第三遍：让勇气与分寸同时存在于声音中。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which brave sentence would be natural enough for you to use this week?",
+      "zh": "哪一句勇敢的话对你来说足够自然，本周就能使用？"
+    },
+    {
+      "en": "How can you tell whether a correction belongs in public or in private?",
+      "zh": "你如何判断一次纠正应该公开提出，还是私下沟通？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/carry-one-brave-sentence/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/carry-one-brave-sentence/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/carry-one-brave-sentence/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/carry-one-brave-sentence/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/carry-one-brave-sentence/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/carry-one-brave-sentence/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/carry-one-brave-sentence/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/carry-one-brave-sentence/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/carry-one-brave-sentence/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/carry-one-brave-sentence/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/carry-one-brave-sentence/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/carry-one-brave-sentence/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/carry-one-brave-sentence/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/carry-one-brave-sentence/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/carry-one-brave-sentence/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/carry-one-brave-sentence/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/carry-one-brave-sentence/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/carry-one-brave-sentence/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/carry-one-brave-sentence/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/carry-one-brave-sentence/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/carry-one-brave-sentence/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/carry-one-brave-sentence/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/carry-one-brave-sentence/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/carry-one-brave-sentence/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/carry-one-brave-sentence/clips/sources_0.mp3"
+    }
+  }
+}

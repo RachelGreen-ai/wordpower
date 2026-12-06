@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-question-touch-the-world",
+  "title": {
+    "en": "Let the Question Touch the World",
+    "zh": "让问题触碰真实世界"
+  },
+  "subtitle": {
+    "en": "An original reflection on observation, experiment, and the disciplined wonder behind good science.",
+    "zh": "一篇原创美文：关于观察、实验，以及优秀科学背后有纪律的好奇心。"
+  },
+  "tags": [
+    "Science",
+    "Attention",
+    "Curiosity",
+    "Experiment",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "Public-domain inspiration on learning from ordinary phenomena; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中从日常现象学习的方法；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert curiosity. Keep the concrete images bright, and let each question sound like an invitation rather than a test.",
+    "zh": "带着敏锐的好奇心朗读。把具体画面读得明亮，让每个问题都像邀请，而不是考试。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Workbench of Wonder",
+      "zh": "好奇心的工作台"
+    },
+    "intro": {
+      "en": "This original passage explores how wonder becomes reliable when we let ideas meet evidence.",
+      "zh": "这篇原创文章探讨：当想法与证据相遇时，好奇如何变得可靠。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin with the Ordinary",
+          "zh": "1. 从寻常之物开始"
+        },
+        "text": "A glass of water stands on the table. Afternoon light crosses it, bends at the rim, and lays a pale ribbon on the wood. Nothing announces itself as important. Yet the patient observer notices that the spoon appears broken, that tiny bubbles gather before the water boils, that a fingerprint changes the path of the light. Science often begins here—not with expensive machinery, but with the refusal to call the familiar simple. The ordinary world is not empty of mystery. It is mystery wearing work clothes.",
+        "coaching": {
+          "en": "Give the physical details room to appear. Land gently on mystery wearing work clothes.",
+          "zh": "给具体细节留出显现的空间。结尾 mystery wearing work clothes 要轻稳落下。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Give the Idea a Difficult Meeting",
+          "zh": "2. 让想法经受一次艰难会面"
+        },
+        "text": "A beautiful explanation can be dangerously comfortable. It arranges the facts we already know and makes us feel finished. An experiment interrupts that comfort. It asks the idea to meet a world that has not agreed to cooperate. Change one condition. Measure what moves. Repeat the result when nobody is impressed. If the evidence refuses your favorite answer, do not punish the evidence. Thank it. A failed prediction is not a humiliation; it is a door that opens away from error.",
+        "coaching": {
+          "en": "Make the short instructions crisp. Contrast favorite answer with thank it.",
+          "zh": "短句指令要读得清晰利落。读出 favorite answer 与 thank it 的对比。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep Wonder and Precision Together",
+          "zh": "3. 让惊奇与精确同行"
+        },
+        "text": "Wonder without precision drifts into fantasy. Precision without wonder becomes a room with no windows. The finest inquiry needs both: the child who asks why the flame leans, and the craftsperson who records the air moving past it. Name what you saw, not what you hoped to see. Say probably when certainty has not been earned. Describe the limit of the measurement. These habits do not make language weaker. They give it load-bearing strength, the kind that can support another person’s trust.",
+        "coaching": {
+          "en": "Balance the two opening sentences. Stress probably, earned, and load-bearing strength.",
+          "zh": "平衡开头两个句子的节奏。重读 probably、earned 和 load-bearing strength。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Return with Better Eyes",
+          "zh": "4. 带着更好的眼睛归来"
+        },
+        "text": "After careful inquiry, the glass of water is still a glass of water. We have not made it less lovely by understanding refraction, heat, or the quiet architecture of a bubble. We have learned to look twice. Knowledge does not close the world; good knowledge gives the world sharper edges and deeper distances. Carry one honest question into tomorrow. Let it touch an object, a number, a contradiction. Then return to the ordinary scene. If you have worked well, it will be ordinary no longer.",
+        "coaching": {
+          "en": "Let the final paragraph widen gradually. End with calm discovery, not triumph.",
+          "zh": "让最后一段逐渐展开。结尾要有平静的发现感，而不是胜利感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "patient observer",
+      "meaning": {
+        "en": "someone who notices carefully over time",
+        "zh": "耐心的观察者；长时间细致留意的人"
+      },
+      "use": {
+        "en": "A patient observer sees changes that hurry conceals.",
+        "zh": "耐心的观察者能看见匆忙掩盖的变化。"
+      }
+    },
+    {
+      "term": "phenomenon",
+      "meaning": {
+        "en": "an event or fact that can be observed",
+        "zh": "现象；可以被观察到的事件或事实"
+      },
+      "use": {
+        "en": "We began with a familiar phenomenon.",
+        "zh": "我们从一个熟悉的现象开始。"
+      }
+    },
+    {
+      "term": "interrupt",
+      "meaning": {
+        "en": "to break the continuity of something",
+        "zh": "打断；中止某事的连续进程"
+      },
+      "use": {
+        "en": "New evidence can interrupt a comfortable theory.",
+        "zh": "新证据能打断一个令人安逸的理论。"
+      }
+    },
+    {
+      "term": "prediction",
+      "meaning": {
+        "en": "a statement about what is expected to happen",
+        "zh": "预测；对预期结果的陈述"
+      },
+      "use": {
+        "en": "Write the prediction before the experiment.",
+        "zh": "实验前先写下预测。"
+      }
+    },
+    {
+      "term": "precision",
+      "meaning": {
+        "en": "careful exactness in thought or measurement",
+        "zh": "精确；思考或测量中的严谨准确"
+      },
+      "use": {
+        "en": "Precision makes the comparison useful.",
+        "zh": "精确让比较更有用。"
+      }
+    },
+    {
+      "term": "load-bearing",
+      "meaning": {
+        "en": "strong enough to support real weight or responsibility",
+        "zh": "承重的；足以承担实际重量或责任的"
+      },
+      "use": {
+        "en": "Trust needs load-bearing language.",
+        "zh": "信任需要经得起重量的语言。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use light stress to reveal the sequence of glass, light, spoon, bubbles, and fingerprint.",
+      "zh": "用轻重音呈现 glass、light、spoon、bubbles 和 fingerprint 的画面顺序。"
+    },
+    {
+      "en": "Keep the consonants clear in change one condition, measure what moves, repeat the result.",
+      "zh": "清楚读出 change one condition, measure what moves, repeat the result 中的辅音。"
+    },
+    {
+      "en": "Make wonder without precision and precision without wonder a balanced contrast.",
+      "zh": "把 wonder without precision 与 precision without wonder 读成平衡的对比。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a careful guide leading someone from a kitchen table into a laboratory of attention.",
+      "zh": "跟读时，想象自己是一位细心的引导者，从厨房桌边带人走进注意力的实验室。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every observable object vivid.",
+        "zh": "第一遍：把每个可观察的物件读得鲜明。"
+      },
+      {
+        "en": "Pass two: sharpen the practical verbs in the experiment section.",
+        "zh": "第二遍：读清实验段落中的行动动词。"
+      },
+      {
+        "en": "Pass three: let precision sound generous rather than severe.",
+        "zh": "第三遍：让 precision 听起来严谨而宽厚，而非苛刻。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What ordinary object could reward ten minutes of patient observation?",
+      "zh": "哪件普通物品值得你耐心观察十分钟？"
+    },
+    {
+      "en": "Where could the word probably make one of your claims more trustworthy?",
+      "zh": "在哪个表达中加入 probably，会让你的判断更可信？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-question-touch-the-world/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-question-touch-the-world/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-question-touch-the-world/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-question-touch-the-world/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-question-touch-the-world/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-question-touch-the-world/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-question-touch-the-world/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-question-touch-the-world/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-question-touch-the-world/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-question-touch-the-world/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-question-touch-the-world/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-question-touch-the-world/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-question-touch-the-world/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-question-touch-the-world/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-question-touch-the-world/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-question-touch-the-world/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-question-touch-the-world/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-question-touch-the-world/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-question-touch-the-world/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-question-touch-the-world/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-question-touch-the-world/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-question-touch-the-world/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-question-touch-the-world/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-question-touch-the-world/clips/sources_0.mp3"
+    }
+  }
+}

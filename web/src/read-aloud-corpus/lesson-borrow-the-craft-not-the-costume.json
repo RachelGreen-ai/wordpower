@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "borrow-the-craft-not-the-costume",
+  "title": {
+    "en": "Borrow the Craft, Not the Costume",
+    "zh": "借鉴手艺，不模仿外衣"
+  },
+  "subtitle": {
+    "en": "An original reflection on apprenticeship, influence, and finding a professional voice that can grow.",
+    "zh": "一篇原创美文：关于学徒式成长、影响，以及找到能够生长的职业声音。"
+  },
+  "tags": [
+    "Learning",
+    "Career",
+    "Craft",
+    "Self-trust",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20203",
+      "note": {
+        "en": "Public-domain inspiration on deliberate self-education and craft; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对自我教育与技艺训练的思考；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical warmth. Sound experienced but still teachable, especially when the passage turns from imitation toward judgment.",
+    "zh": "用务实而温暖的语气朗读。声音要显得有经验却仍愿学习，尤其是在文章从模仿转向判断时。"
+  },
+  "passage": {
+    "title": {
+      "en": "An Apprenticeship in Your Own Name",
+      "zh": "以自己的名字完成一场学徒训练"
+    },
+    "intro": {
+      "en": "This original passage distinguishes useful imitation from the slower work of developing independent judgment.",
+      "zh": "这篇原创文章区分有益的模仿与更缓慢的独立判断力培养。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Study the Seam",
+          "zh": "1. 研究接缝"
+        },
+        "text": "When we admire excellent work, we first notice its surface: the confident opening, the clean slide, the graceful answer delivered without notes. The surface is tempting because it can be copied by Tuesday. But the real lesson is usually hidden in the seam. What decision made the opening brief? What was removed from the slide? What preparation allowed the answer to sound unprepared? A craft becomes teachable when we look beneath polish and find the sequence of choices holding it together.",
+        "coaching": {
+          "en": "Move from surface admiration to hidden construction. Give extra weight to seam and sequence of choices.",
+          "zh": "从表面的赞叹转向隐藏的结构。重读 seam 和 sequence of choices。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Copy with a Question in Your Hand",
+          "zh": "2. 带着问题去模仿"
+        },
+        "text": "Imitation is not a disgrace; it is one of the body’s oldest schools. A pianist borrows a fingering. A young manager borrows the shape of a difficult conversation. A writer copies the architecture of a paragraph and fills it with different weather. The danger begins when borrowing stops being an experiment and becomes a disguise. Ask what the borrowed form helps you do. Keep it while it teaches. Release it when you are only performing someone else’s certainty.",
+        "coaching": {
+          "en": "Let the three examples build naturally. Soften the final sentence without losing its firmness.",
+          "zh": "让三个例子自然推进。最后一句语气放柔，但要保持坚定。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep a Ledger of Friction",
+          "zh": "3. 记录那些不顺手之处"
+        },
+        "text": "Your own method often appears first as discomfort. The script is effective, but one phrase feels false in your mouth. The routine is efficient, but it leaves no time to notice the quiet colleague. Do not dismiss these moments as lack of discipline. Record them. Friction may reveal a weakness in your skill, and practice may solve it. Or it may reveal a value that the borrowed method cannot carry. Judgment grows by learning the difference. A useful apprenticeship trains obedience to reality, not obedience to style.",
+        "coaching": {
+          "en": "Slow slightly through the two possible meanings of friction. Make the final contrast decisive.",
+          "zh": "在 friction 的两种可能含义处稍微放慢。最后的对比要读得果断。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Sign the Work by Taking Responsibility",
+          "zh": "4. 用承担责任为作品署名"
+        },
+        "text": "A personal voice is not a collection of charming habits. It is the sound of choices you are prepared to explain, revise, and own. Over time, borrowed techniques settle into the hand. Some remain; others fall away. What emerges will not feel dramatically original. It may feel quieter: a sentence you can stand behind, a meeting you can lead without pretending, a standard you keep even when nobody important is watching. That is enough. Put your name to the work by becoming answerable for its effects.",
+        "coaching": {
+          "en": "Keep the list calm and grounded. End on answerable for its effects with mature resolve.",
+          "zh": "清静稳地读出三个例子。结尾 answerable for its effects 要带着成熟的决心。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "apprenticeship",
+      "meaning": {
+        "en": "a period of learning a craft through guided practice",
+        "zh": "学徒训练；通过指导与实践学习一门技艺的阶段"
+      },
+      "use": {
+        "en": "Her first job became an apprenticeship in clear writing.",
+        "zh": "她的第一份工作成了一场清晰写作的学徒训练。"
+      }
+    },
+    {
+      "term": "seam",
+      "meaning": {
+        "en": "a joining line; figuratively, where parts of a work connect",
+        "zh": "接缝；也指作品各部分连接之处"
+      },
+      "use": {
+        "en": "Study the seam between the claim and the evidence.",
+        "zh": "研究观点与证据之间的接缝。"
+      }
+    },
+    {
+      "term": "polish",
+      "meaning": {
+        "en": "a smooth, refined quality produced by careful work",
+        "zh": "打磨后的成熟感；通过细致工作形成的精炼品质"
+      },
+      "use": {
+        "en": "The talk had polish but still felt human.",
+        "zh": "演讲很成熟，却仍有人味。"
+      }
+    },
+    {
+      "term": "disguise",
+      "meaning": {
+        "en": "an appearance that hides what something really is",
+        "zh": "伪装；掩盖真实面貌的外表"
+      },
+      "use": {
+        "en": "Confidence can become a disguise for uncertainty.",
+        "zh": "自信有时会成为不确定的伪装。"
+      }
+    },
+    {
+      "term": "friction",
+      "meaning": {
+        "en": "difficulty or resistance that reveals a point of tension",
+        "zh": "摩擦；揭示紧张点的阻力或不适"
+      },
+      "use": {
+        "en": "The new process created useful friction.",
+        "zh": "新流程带来了有价值的摩擦。"
+      }
+    },
+    {
+      "term": "answerable",
+      "meaning": {
+        "en": "responsible for explaining or accepting the effects of an action",
+        "zh": "需负责的；要为行动后果作出说明并承担责任的"
+      },
+      "use": {
+        "en": "Leaders are answerable for the culture they create.",
+        "zh": "领导者要为自己塑造的文化负责。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the clusters crisp in confident opening, clean slide, and graceful answer.",
+      "zh": "清楚读出 confident opening、clean slide 和 graceful answer 中的辅音组合。"
+    },
+    {
+      "en": "Use parallel rhythm for a pianist borrows, a manager borrows, a writer copies.",
+      "zh": "在 a pianist borrows、a manager borrows、a writer copies 中使用排比节奏。"
+    },
+    {
+      "en": "Stress explain, revise, and own as three equal responsibilities.",
+      "zh": "把 explain、revise 和 own 读成三项同等重要的责任。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a trusted mentor who respects both tradition and the learner’s emerging judgment.",
+      "zh": "跟读时，想象自己是一位可信赖的导师，既尊重传统，也尊重学习者正在形成的判断。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: reveal the hidden construction beneath polished work.",
+        "zh": "第一遍：读出成熟作品表面之下的隐藏结构。"
+      },
+      {
+        "en": "Pass two: make the difference between experiment and disguise audible.",
+        "zh": "第二遍：清楚读出 experiment 与 disguise 的区别。"
+      },
+      {
+        "en": "Pass three: let the ending sound accountable, not self-congratulatory.",
+        "zh": "第三遍：让结尾显得愿意负责，而非自我赞美。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Whose craft do you admire, and which hidden decision could you study?",
+      "zh": "你欣赏谁的手艺？其中哪一个隐藏决定值得研究？"
+    },
+    {
+      "en": "What professional friction might be pointing to a value rather than a weakness?",
+      "zh": "哪一种职业上的不适，可能指向一种价值，而非一个弱点？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/borrow-the-craft-not-the-costume/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/borrow-the-craft-not-the-costume/clips/sources_0.mp3"
+    }
+  }
+}

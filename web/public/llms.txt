@@ -77,6 +77,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Borrow Another Window](https://wordpower-seven.vercel.app/read-aloud/borrow-another-window): An original reflection on moral imagination, incomplete stories, and the effort required to judge fairly.
 - [Borrow Courage from Evidence](https://wordpower-seven.vercel.app/read-aloud/borrow-courage-from-evidence): An original reflection on self-trust, tested judgment, and acting before certainty arrives.
 - [Borrow No One Else’s Voice](https://wordpower-seven.vercel.app/read-aloud/borrow-no-one-elses-voice): An original reflection on self-trust, honest speech, and the slow making of a voice that is truly yours.
+- [Borrow the Craft, Not the Costume](https://wordpower-seven.vercel.app/read-aloud/borrow-the-craft-not-the-costume): An original reflection on apprenticeship, influence, and finding a professional voice that can grow.
 - [Borrow the Stranger's Morning](https://wordpower-seven.vercel.app/read-aloud/borrow-the-strangers-morning): An original reflection on moral imagination and the hidden weight carried by ordinary lives.
 - [Build a Bridge for the No](https://wordpower-seven.vercel.app/read-aloud/build-a-bridge-for-the-no): An original reflection on principled disagreement, calm language, and keeping human dignity inside a firm refusal.
 - [Build a Career with Open Doors](https://wordpower-seven.vercel.app/read-aloud/build-a-career-with-open-doors): An original reflection on useful work, changing direction, and becoming through practice.
@@ -87,6 +88,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Carry a Lantern, Not a Verdict](https://wordpower-seven.vercel.app/read-aloud/carry-a-lantern-not-a-verdict): An original reflection on moral imagination, incomplete stories, and the discipline of seeing people whole.
 - [Carry a Question](https://wordpower-seven.vercel.app/read-aloud/carry-a-question): An original reflection on scientific wonder, patient inquiry, and the value of not knowing yet.
 - [Carry Calm into the Storm](https://wordpower-seven.vercel.app/read-aloud/carry-calm-into-the-storm): An original reflection on leadership, shared uncertainty, and the practical courage of the next clear action.
+- [Carry One Brave Sentence](https://wordpower-seven.vercel.app/read-aloud/carry-one-brave-sentence): An original reflection on everyday civic courage, proportion, and speaking before silence becomes consent.
 - [Carry the Decision Calmly](https://wordpower-seven.vercel.app/read-aloud/carry-the-decision-calmly): An original reflection on leadership after the meeting, when a difficult decision must become shared work.
 - [Carry the Lantern into the Fog](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-into-the-fog): An original reflection on leadership when the map is incomplete and certainty is unavailable.
 - [Carry the Lantern, Not the Spotlight](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-not-the-spotlight): An original reflection on quiet leadership, shared credit, and making useful work visible.
@@ -208,6 +210,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Path Interrupt You](https://wordpower-seven.vercel.app/read-aloud/let-the-path-interrupt-you): An original reflection on walking without conquest, noticing what resists hurry, and returning with a more spacious mind.
 - [Let the Question Breathe](https://wordpower-seven.vercel.app/read-aloud/let-the-question-breathe): An original reflection on reflective thinking, useful pauses, and answers that improve under attention.
 - [Let the Question Ripen](https://wordpower-seven.vercel.app/read-aloud/let-the-question-ripen): An original reflection on inquiry, patient learning, and the courage to remain unfinished.
+- [Let the Question Touch the World](https://wordpower-seven.vercel.app/read-aloud/let-the-question-touch-the-world): An original reflection on observation, experiment, and the disciplined wonder behind good science.
 - [Let the River Set the Pace](https://wordpower-seven.vercel.app/read-aloud/let-the-river-set-the-pace): An original reflection on attention, recovery, and finding a pace that can carry a whole life.
 - [Let the Small Proof Change the Plan](https://wordpower-seven.vercel.app/read-aloud/let-the-small-proof-change-the-plan): An original reflection on experiments, useful doubt, and learning before scaling.
 - [Let the Stars Correct Your Scale](https://wordpower-seven.vercel.app/read-aloud/let-the-stars-correct-your-scale): An original reflection on scientific wonder, proportion, and the freedom of a larger view.
