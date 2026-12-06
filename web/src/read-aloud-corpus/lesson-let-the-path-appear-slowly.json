@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-path-appear-slowly",
+  "title": {
+    "en": "Let the Path Appear Slowly",
+    "zh": "让小径慢慢显现"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, uncertainty, and learning to read a living landscape.",
+    "zh": "一篇原创美文：关于专注、不确定性，以及学习读懂一片有生命的风景。"
+  },
+  "tags": [
+    "Attention",
+    "Nature",
+    "Patience",
+    "Observation"
+  ],
+  "sources": [
+    {
+      "title": "Wake-Robin",
+      "author": "John Burroughs",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4203",
+      "note": {
+        "en": "Public-domain inspiration for attentive walking and exact observation in nature; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中专注行走与准确观察自然的精神；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read at a walking pace. Let each physical detail arrive before you explain what it means.",
+    "zh": "用步行般的节奏朗读。让每个具体细节先出现，再解释它的意义。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Trail Made by Attention",
+      "zh": "专注走出的小径"
+    },
+    "intro": {
+      "en": "This passage follows a morning walk in which certainty gives way to patient noticing.",
+      "zh": "这篇文章写一次清晨散步：确定感逐渐退去，耐心的观察开始接手。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Enter Without a Conclusion",
+          "zh": "1. 不带结论地进入"
+        },
+        "text": "At the edge of the wood, the path seems certain. Gravel gives way to packed earth, and a pale line runs between the ferns. Ten minutes later, rain has softened every border. A fallen branch points one way; a row of boot marks bends another. My first impulse is to choose quickly and defend the choice. Yet the forest is not asking for confidence. It is asking for attention. I stop. Water gathers in the cups of small leaves. A spider web holds three bright drops without breaking. Somewhere beyond the alder trees, a stream makes the low, continuous sound of cloth being torn. None of these details gives me an answer, but together they return me to the place I am actually standing.",
+        "coaching": {
+          "en": "Begin with confidence, then slow after the rain. Give the small details clear space.",
+          "zh": "开头读出确定感，写到雨后便放慢。给细小景物清晰的空间。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Read What Repeats",
+          "zh": "2. 读懂反复出现的线索"
+        },
+        "text": "A landscape rarely announces its meaning once. It repeats itself quietly. Moss thickens on the shaded side of stones. Bent grass shows where feet have passed more than once. The stream grows louder, disappears, then returns. I begin to follow patterns rather than isolated signs. This is a useful habit beyond the woods. One sharp remark does not define a friendship; one difficult afternoon does not settle a career. We understand more when we notice what persists, what changes with the weather, and what appears only under strain. Patience is not passive waiting. It is active collection: one fact beside another, held lightly until a shape becomes visible. The path emerges not because I force it to appear, but because I have stayed long enough to see its grammar.",
+        "coaching": {
+          "en": "Use a measured rhythm for the repeated clues. Stress patience is active collection.",
+          "zh": "反复线索要读出有分寸的节奏。重读 patience is active collection。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Leave Room for Correction",
+          "zh": "3. 为修正留出余地"
+        },
+        "text": "Soon I reach a cedar split by lightning, the landmark I had hoped to find. The correct trail is twenty steps behind me. Turning back feels less like failure than it did an hour ago. The morning has changed the meaning of being wrong. A mistaken direction can become useful when it sharpens the eye and loosens pride. On the return walk, I notice a thrush flicking leaves aside with its beak. I notice the clean scent released by a crushed bay leaf. The path is now obvious, but I do not hurry. A route can take us home while still offering more than arrival. Some days, wisdom is simply this: walk carefully enough for the world to correct you, and gently enough that correction does not close your heart.",
+        "coaching": {
+          "en": "Let the turn back sound relieved, not defeated. End warmly, with quiet conviction.",
+          "zh": "回头时要读出释然，而不是挫败。结尾温暖而坚定。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "border",
+      "meaning": {
+        "en": "a line separating two areas",
+        "zh": "边界；分隔两个区域的线"
+      },
+      "use": {
+        "en": "Rain blurred the border of the trail.",
+        "zh": "雨水模糊了小径的边界。"
+      }
+    },
+    {
+      "term": "impulse",
+      "meaning": {
+        "en": "a sudden strong desire to act",
+        "zh": "冲动；突然强烈的行动欲望"
+      },
+      "use": {
+        "en": "Resist the impulse to answer too soon.",
+        "zh": "克制过早回答的冲动。"
+      }
+    },
+    {
+      "term": "isolated",
+      "meaning": {
+        "en": "separate from other related things",
+        "zh": "孤立的；与相关事物分开的"
+      },
+      "use": {
+        "en": "Do not judge from one isolated event.",
+        "zh": "不要根据一个孤立事件判断。"
+      }
+    },
+    {
+      "term": "persist",
+      "meaning": {
+        "en": "to continue over time",
+        "zh": "持续；在一段时间内继续存在"
+      },
+      "use": {
+        "en": "Notice which concerns persist.",
+        "zh": "留意哪些担忧持续存在。"
+      }
+    },
+    {
+      "term": "sharpen",
+      "meaning": {
+        "en": "to make clearer or more effective",
+        "zh": "使敏锐；使更清晰有效"
+      },
+      "use": {
+        "en": "Practice can sharpen your attention.",
+        "zh": "练习可以让你的注意力更敏锐。"
+      }
+    },
+    {
+      "term": "conviction",
+      "meaning": {
+        "en": "a firmly held belief or confident manner",
+        "zh": "信念；坚定自信的表达方式"
+      },
+      "use": {
+        "en": "She spoke with quiet conviction.",
+        "zh": "她以平静而坚定的语气说话。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep final consonants clear in path, branch, and fact.",
+      "zh": "清晰读出 path、branch、fact 的词尾辅音。"
+    },
+    {
+      "en": "Link gently in one fact beside another.",
+      "zh": "在 one fact beside another 中自然连读。"
+    },
+    {
+      "en": "Contrast force it to appear with stayed long enough.",
+      "zh": "突出 force it to appear 与 stayed long enough 的对比。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if guiding a companion who is learning to notice before deciding.",
+      "zh": "跟读时，想象你在引导一位同伴先观察、后判断。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the opening concrete and unhurried.",
+        "zh": "第一遍：开头具体而从容。"
+      },
+      {
+        "en": "Pass two: make the repeated patterns easy to hear.",
+        "zh": "第二遍：让反复出现的模式清晰可闻。"
+      },
+      {
+        "en": "Pass three: let correction sound generous.",
+        "zh": "第三遍：把修正读出宽容感。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where in your life are you relying on one isolated sign?",
+      "zh": "生活中哪件事上，你正依赖一个孤立的信号？"
+    },
+    {
+      "en": "What might become visible if you stayed attentive a little longer?",
+      "zh": "如果你再多保持一会儿专注，什么可能会显现？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-path-appear-slowly/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-path-appear-slowly/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-path-appear-slowly/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-path-appear-slowly/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-path-appear-slowly/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/let-the-path-appear-slowly/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-path-appear-slowly/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-path-appear-slowly/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-path-appear-slowly/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-path-appear-slowly/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-path-appear-slowly/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-path-appear-slowly/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-path-appear-slowly/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-path-appear-slowly/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-path-appear-slowly/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-path-appear-slowly/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-path-appear-slowly/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-path-appear-slowly/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-path-appear-slowly/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-path-appear-slowly/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-path-appear-slowly/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-path-appear-slowly/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-path-appear-slowly/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-path-appear-slowly/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-path-appear-slowly/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-path-appear-slowly/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-path-appear-slowly/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-path-appear-slowly/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-path-appear-slowly/clips/sources_0.mp3"
+    }
+  }
+}

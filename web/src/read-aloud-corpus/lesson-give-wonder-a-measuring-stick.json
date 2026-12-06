@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-wonder-a-measuring-stick",
+  "title": {
+    "en": "Give Wonder a Measuring Stick",
+    "zh": "给惊奇一把尺子"
+  },
+  "subtitle": {
+    "en": "An original reflection on science, curiosity, and the friendship between imagination and evidence.",
+    "zh": "一篇原创美文：关于科学、好奇心，以及想象与证据之间的友谊。"
+  },
+  "tags": [
+    "Science",
+    "Curiosity",
+    "Evidence",
+    "Learning"
+  ],
+  "sources": [
+    {
+      "title": "On the Connexion of the Physical Sciences",
+      "author": "Mary Somerville",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/5317",
+      "note": {
+        "en": "Public-domain inspiration for connecting observation across fields of science; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版科学著作中跨领域连接观察的精神；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert curiosity. Keep technical images precise, then let the larger questions open naturally.",
+    "zh": "带着敏锐的好奇心朗读。技术性画面要准确，更大的问题则自然展开。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Notebook Beside the Telescope",
+      "zh": "望远镜旁的笔记本"
+    },
+    "intro": {
+      "en": "This passage explores how measurement can deepen wonder instead of reducing it.",
+      "zh": "这篇文章探讨：测量如何加深惊奇，而不是削弱它。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin with Astonishment",
+          "zh": "1. 从惊奇开始"
+        },
+        "text": "On the first clear night of winter, the moon appears sharp enough to touch. Through a small telescope, its bright surface breaks into ridges, plains, and round shadows. A child at the eyepiece whispers, “It has weather.” The statement is not correct in the ordinary sense, yet it contains an excellent beginning: a noticed pattern and a desire to explain it. Science often starts in this charged interval between surprise and accuracy. We should not rush to silence the first metaphor. We can thank it for opening the door, then ask better questions. Which shadows change as the moon moves? How long are they? What shape of ground could cast them? Wonder supplies energy; measurement gives that energy direction.",
+        "coaching": {
+          "en": "Let the first view feel intimate and bright. Turn the questions into genuine investigation.",
+          "zh": "第一次观测要读得亲近而明亮。几个问题要读成真正的探究。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Let Numbers Correct the Picture",
+          "zh": "2. 让数字修正画面"
+        },
+        "text": "The notebook beside the telescope is not an enemy of imagination. It is imagination’s honest companion. A sketch records the angle of a shadow. A time stamp allows tomorrow’s view to be compared with tonight’s. Repeated measurements reveal that a confident first impression was slightly wrong. This correction does not drain beauty from the moon. It replaces a vague marvel with a more durable one: light crossing a known distance, striking a curved world, and drawing its mountains in darkness. Evidence can feel restrictive when we want our favorite idea to win. But its deeper gift is freedom from private illusion. It lets different minds meet around something they can examine together, disagree about precisely, and test again.",
+        "coaching": {
+          "en": "Read notebook and companion warmly. Give the long image of light a spacious arc.",
+          "zh": "notebook 与 companion 要读得温暖。描写光线的长句要拉出开阔弧线。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Carry the Method Home",
+          "zh": "3. 把方法带回生活"
+        },
+        "text": "By midnight, frost has silvered the telescope legs. The child closes the notebook but keeps asking questions. That habit belongs everywhere. In a meeting, distinguish what you observed from what you inferred. In an argument, ask what evidence would change your mind. In a new project, record the result that surprised you instead of hiding it. These practices may sound modest, yet they protect curiosity from turning into certainty too soon. A measuring stick does not make wonder smaller; it gives wonder somewhere to travel. The universe is not honored by our being easily impressed. It is honored by attention strong enough to revise itself. Look closely, write clearly, compare patiently, and allow the beautiful fact to be stranger than your first idea.",
+        "coaching": {
+          "en": "Make the practical examples brisk and clear. Slow for the final four verbs and land on first idea.",
+          "zh": "实际例子要利落清楚。最后四个动词放慢，并稳稳落在 first idea。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "astonishment",
+      "meaning": {
+        "en": "a feeling of great surprise and wonder",
+        "zh": "惊奇；强烈的惊讶与赞叹"
+      },
+      "use": {
+        "en": "The result produced genuine astonishment.",
+        "zh": "这个结果带来了真正的惊奇。"
+      }
+    },
+    {
+      "term": "interval",
+      "meaning": {
+        "en": "a period or space between two things",
+        "zh": "间隔；两件事之间的时间或空间"
+      },
+      "use": {
+        "en": "Pause in the interval before answering.",
+        "zh": "回答前在间隙中停一下。"
+      }
+    },
+    {
+      "term": "metaphor",
+      "meaning": {
+        "en": "an image that describes one thing as another",
+        "zh": "隐喻；用另一事物来描述某物的意象"
+      },
+      "use": {
+        "en": "The metaphor opened a useful question.",
+        "zh": "这个隐喻开启了一个有用的问题。"
+      }
+    },
+    {
+      "term": "durable",
+      "meaning": {
+        "en": "able to last for a long time",
+        "zh": "持久的；能够长期存在的"
+      },
+      "use": {
+        "en": "Evidence creates durable understanding.",
+        "zh": "证据带来持久的理解。"
+      }
+    },
+    {
+      "term": "restrictive",
+      "meaning": {
+        "en": "limiting freedom or possibility",
+        "zh": "限制性的；限制自由或可能性的"
+      },
+      "use": {
+        "en": "The rule felt restrictive at first.",
+        "zh": "这条规则起初让人觉得受限。"
+      }
+    },
+    {
+      "term": "infer",
+      "meaning": {
+        "en": "to form a conclusion from evidence",
+        "zh": "推断；根据证据形成结论"
+      },
+      "use": {
+        "en": "Separate what you saw from what you inferred.",
+        "zh": "把你看到的与推断出的区分开。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the endings clear in ridges, plains, and shadows.",
+      "zh": "清晰读出 ridges、plains、shadows 的词尾。"
+    },
+    {
+      "en": "Stress the contrast in observed and inferred.",
+      "zh": "重读 observed 与 inferred 的对比。"
+    },
+    {
+      "en": "Use four even beats for look, write, compare, and allow.",
+      "zh": "用四个均匀节拍读 look、write、compare、allow。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if inviting a curious listener to love both mystery and accuracy.",
+      "zh": "跟读时，想象你在邀请一位好奇的听者同时热爱神秘与准确。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the telescope scene vivid.",
+        "zh": "第一遍：让望远镜场景鲜明。"
+      },
+      {
+        "en": "Pass two: let correction sound exciting, not punitive.",
+        "zh": "第二遍：把修正读得令人兴奋，而非惩罚。"
+      },
+      {
+        "en": "Pass three: give the final method a memorable rhythm.",
+        "zh": "第三遍：让结尾的方法具有好记的节奏。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where could measurement deepen rather than diminish your wonder?",
+      "zh": "在哪件事上，测量可以加深而不是削弱你的惊奇？"
+    },
+    {
+      "en": "What evidence would genuinely change one of your current opinions?",
+      "zh": "什么证据会真正改变你目前的一个看法？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-wonder-a-measuring-stick/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-wonder-a-measuring-stick/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-wonder-a-measuring-stick/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-wonder-a-measuring-stick/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-wonder-a-measuring-stick/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/give-wonder-a-measuring-stick/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-wonder-a-measuring-stick/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-wonder-a-measuring-stick/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-wonder-a-measuring-stick/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-wonder-a-measuring-stick/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-wonder-a-measuring-stick/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-wonder-a-measuring-stick/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-wonder-a-measuring-stick/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-wonder-a-measuring-stick/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-wonder-a-measuring-stick/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-wonder-a-measuring-stick/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-wonder-a-measuring-stick/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-wonder-a-measuring-stick/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-wonder-a-measuring-stick/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-wonder-a-measuring-stick/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-wonder-a-measuring-stick/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-wonder-a-measuring-stick/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-wonder-a-measuring-stick/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-wonder-a-measuring-stick/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-wonder-a-measuring-stick/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-wonder-a-measuring-stick/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-wonder-a-measuring-stick/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-wonder-a-measuring-stick/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-wonder-a-measuring-stick/clips/sources_0.mp3"
+    }
+  }
+}

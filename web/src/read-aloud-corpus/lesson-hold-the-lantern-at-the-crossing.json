@@ -1,0 +1,229 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "hold-the-lantern-at-the-crossing",
+  "title": {
+    "en": "Hold the Lantern at the Crossing",
+    "zh": "在岔路口举稳灯"
+  },
+  "subtitle": {
+    "en": "An original reflection on leadership, uncertainty, and making the next honest step visible.",
+    "zh": "一篇原创美文：关于领导力、不确定性，以及让下一个诚实的步骤变得可见。"
+  },
+  "tags": [
+    "Leadership",
+    "Courage",
+    "Clarity",
+    "Trust"
+  ],
+  "sources": [
+    {
+      "title": "Self-Made Men",
+      "author": "Frederick Douglass",
+      "organization": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Self-Made_Men",
+      "note": {
+        "en": "Public-domain inspiration for self-command, effort, and responsible action; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这篇公版演讲中自我掌控、努力与负责行动的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Use a grounded, generous voice. Leadership here means helping people see, not pretending to know everything.",
+    "zh": "用沉稳而宽厚的声音朗读。这里的领导力是帮助他人看清，而不是假装无所不知。"
+  },
+  "passage": {
+    "title": {
+      "en": "Enough Light for the Next Step",
+      "zh": "照亮下一步就足够"
+    },
+    "intro": {
+      "en": "This passage imagines leadership as carrying a limited light through shared uncertainty.",
+      "zh": "这篇文章把领导力想象成：在共同的不确定中举着一束有限的光。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Admit the Darkness",
+          "zh": "1. 承认黑暗"
+        },
+        "text": "The road divides just beyond the last house. One branch climbs toward the ridge; the other drops into a valley where fog has covered the signs. Everyone turns toward the person holding the lantern. In such a moment, authority can feel like pressure to invent certainty. A weak leader may speak too loudly, hoping volume will disguise doubt. A steadier one names what can and cannot be seen. The bridge on the lower road was safe yesterday. The ridge road is longer but less exposed to floodwater. We do not yet know how high the river has risen. These sentences do not remove fear, but they give fear edges. Once uncertainty is described honestly, a group can think together instead of merely absorbing one person’s performance of confidence.",
+        "coaching": {
+          "en": "Keep the scene tense but controlled. Read the known facts with plain authority.",
+          "zh": "场景要紧张但克制。已知事实要读得朴素而有分量。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make One Promise",
+          "zh": "2. 作出一个承诺"
+        },
+        "text": "People do not always need a grand plan. Often they need one reliable promise. We will walk as far as the stone wall, check the river, and return if the current is unsafe. A limited promise can be stronger than a sweeping assurance because everyone understands how it will be tested. Leadership gains credibility through this rhythm: say what you will do, do it, report what you found, and revise the plan without vanity. Courage lives inside that rhythm. It is not the absence of hesitation; it is the refusal to let hesitation become concealment. The lantern holder does not own the road or command the weather. The task is humbler and more demanding: protect the light, invite useful voices, and keep the next responsible action visible.",
+        "coaching": {
+          "en": "Give the promise a practical cadence. Let the four-part rhythm sound dependable.",
+          "zh": "承诺部分要有务实节奏。四步结构要读出可靠感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Share the Light",
+          "zh": "3. 分享光亮"
+        },
+        "text": "At the stone wall, someone notices fresh branches caught high in the reeds. Another hears loose rocks moving in the dark below. Their observations change the decision: the group takes the ridge. The person with the lantern has led well not because the first answer was perfect, but because other people could contribute to a better one. Real authority does not make everyone else smaller. It enlarges the field of attention. Before the climb, the lantern is passed to a younger walker while its keeper ties a bootlace. The circle of light moves, yet no one loses direction. That small transfer is the final lesson of the crossing. If wisdom depends on one hand forever, the group remains fragile. Hold the lantern steadily, then teach others how to carry it.",
+        "coaching": {
+          "en": "Brighten as the group contributes. End on teach others with calm emphasis.",
+          "zh": "众人贡献线索时语气转亮。结尾 teach others 要平静重读。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "authority",
+      "meaning": {
+        "en": "the power or right to lead and decide",
+        "zh": "权威；领导和决策的权力"
+      },
+      "use": {
+        "en": "Authority should make responsibility visible.",
+        "zh": "权威应当让责任变得清晰。"
+      }
+    },
+    {
+      "term": "disguise",
+      "meaning": {
+        "en": "to hide the true nature of something",
+        "zh": "掩饰；隐藏事物的真实状态"
+      },
+      "use": {
+        "en": "Volume cannot disguise uncertainty.",
+        "zh": "音量无法掩饰不确定。"
+      }
+    },
+    {
+      "term": "assurance",
+      "meaning": {
+        "en": "a confident promise or statement",
+        "zh": "保证；自信的承诺或陈述"
+      },
+      "use": {
+        "en": "Avoid an assurance you cannot test.",
+        "zh": "避免作出无法检验的保证。"
+      }
+    },
+    {
+      "term": "credibility",
+      "meaning": {
+        "en": "the quality of being trusted and believed",
+        "zh": "可信度；值得信任与相信的品质"
+      },
+      "use": {
+        "en": "Consistency builds credibility.",
+        "zh": "一致的行动建立可信度。"
+      }
+    },
+    {
+      "term": "concealment",
+      "meaning": {
+        "en": "the act of hiding something",
+        "zh": "隐瞒；隐藏某事的行为"
+      },
+      "use": {
+        "en": "Hesitation should not become concealment.",
+        "zh": "犹豫不应变成隐瞒。"
+      }
+    },
+    {
+      "term": "fragile",
+      "meaning": {
+        "en": "easily damaged or weakened",
+        "zh": "脆弱的；容易受损或削弱的"
+      },
+      "use": {
+        "en": "A team built around one voice is fragile.",
+        "zh": "围绕一个声音建立的团队很脆弱。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Stress the contrast in can and cannot be seen.",
+      "zh": "重读 can 与 cannot be seen 的对比。"
+    },
+    {
+      "en": "Use clear beats for say, do, report, and revise.",
+      "zh": "读 say、do、report、revise 时打出清晰节拍。"
+    },
+    {
+      "en": "Keep the consonant clusters crisp in protect, trusted, and fragile.",
+      "zh": "清晰读出 protect、trusted、fragile 中的辅音组合。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if speaking to a capable team during a difficult decision.",
+      "zh": "跟读时，想象你正对一个有能力的团队讲述艰难决策。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: name uncertainty without sounding helpless.",
+        "zh": "第一遍：承认不确定，但不要显得无助。"
+      },
+      {
+        "en": "Pass two: make the limited promise sound strong.",
+        "zh": "第二遍：把有限的承诺读得有力量。"
+      },
+      {
+        "en": "Pass three: widen the voice as leadership becomes shared.",
+        "zh": "第三遍：当领导力被分享时，让声音更开阔。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What limited promise could you make and keep this week?",
+      "zh": "本周你能作出并兑现哪个有限的承诺？"
+    },
+    {
+      "en": "Whose observation could improve your next decision?",
+      "zh": "谁的观察可以改善你的下一个决定？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/hold-the-lantern-at-the-crossing/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/hold-the-lantern-at-the-crossing/clips/sources_0.mp3"
+    }
+  }
+}
