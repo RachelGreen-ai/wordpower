@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "lower-the-heat-keep-the-light",
+  "title": {
+    "en": "Lower the Heat, Keep the Light",
+    "zh": "降下温度，留住光"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm communication, honest disagreement, and protecting the shared room.",
+    "zh": "一篇原创美文：关于冷静沟通、诚实分歧，以及守护共同空间。"
+  },
+  "tags": [
+    "Communication",
+    "Calm",
+    "Conflict",
+    "Leadership",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Enchiridion",
+      "author": "Epictetus",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/45109",
+      "note": {
+        "en": "Public-domain inspiration on governing one’s response; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于管理自身回应的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded calm. Sound honest and firm, never icy or morally superior.",
+    "zh": "用踏实的冷静朗读。声音要诚实坚定，但不要冰冷或道德优越。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Room Where Truth Can Stay",
+      "zh": "让真话留下的房间"
+    },
+    "intro": {
+      "en": "This original passage offers a practical voice for disagreement without retreat, performance, or contempt.",
+      "zh": "这篇原创文章提供一种务实的表达方式：面对分歧，不退缩、不表演，也不轻蔑。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Notice the Temperature",
+          "zh": "1. 留意温度"
+        },
+        "text": "Conflict has a climate before it has a conclusion. A jaw tightens. Someone begins speaking faster. A harmless phrase acquires a sharp edge because the room is already hot. At such moments, facts alone cannot carry the conversation. First notice the temperature without turning it into a verdict. Say, “We are moving quickly,” or, “I want to understand this before I answer.” Lower your own volume by one degree, not as a trick, but as an invitation. Naming the pace creates a small distance from it. That distance is not avoidance. It is the space in which choice returns.",
+        "coaching": {
+          "en": "Keep the opening observational, not dramatic. Make the sample phrases slow and usable.",
+          "zh": "开头要像观察，不要戏剧化。示范句要读得缓慢、实用。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Claim Smaller",
+          "zh": "2. 把主张缩小"
+        },
+        "text": "Anger likes enormous sentences: you never listen; this always happens; nobody here cares. Large claims feel powerful, but they give the other person only one job—to defend the whole of their character. A smaller claim can be stronger because it can be examined. Name the moment, the effect, and the request. “When the decision changed after the meeting, I lost the chance to prepare. Next time, please tell me directly.” Precision lowers the heat without dimming the light. The truth becomes easier to see because it is no longer filling the entire sky.",
+        "coaching": {
+          "en": "Give the sweeping claims speed, then slow sharply for the precise example.",
+          "zh": "概括性指责要读得稍快，随后在精准示例处明显放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Protect the Shared Room",
+          "zh": "3. 守护共同空间"
+        },
+        "text": "The purpose of calm is not to appear superior. A cold voice can wound as efficiently as a shout. Calm is useful when it protects a shared room where both people may remain human and the problem may remain specific. You can be firm there. You can say no, pause the conversation, or name a consequence. A boundary does not require a performance of disgust. But leave contempt outside; it poisons the chair you are sitting in as well as the one across from you. Speak so that tomorrow’s self can recognize your courage and your proportion. Lower the heat. Keep enough light for everyone to find the door.",
+        "coaching": {
+          "en": "Avoid a superior tone. Give the final two sentences spacious, steady authority.",
+          "zh": "避免居高临下。最后两句要读得宽阔、稳定而有力量。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "climate",
+      "meaning": {
+        "en": "the general emotional conditions of a situation",
+        "zh": "氛围；某种情境的整体情绪条件"
+      },
+      "use": {
+        "en": "Trust changes the climate of a meeting.",
+        "zh": "信任会改变会议的氛围。"
+      }
+    },
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "a final judgment or decision",
+        "zh": "裁决；最终的判断或决定"
+      },
+      "use": {
+        "en": "An observation is not a verdict.",
+        "zh": "观察并不是裁决。"
+      }
+    },
+    {
+      "term": "avoidance",
+      "meaning": {
+        "en": "the act of staying away from something difficult",
+        "zh": "回避；躲开困难之事的行为"
+      },
+      "use": {
+        "en": "A pause can be wise, not avoidance.",
+        "zh": "暂停可以是明智，而非回避。"
+      }
+    },
+    {
+      "term": "precision",
+      "meaning": {
+        "en": "the quality of being exact and clear",
+        "zh": "精准；准确而清晰的品质"
+      },
+      "use": {
+        "en": "Precision made the feedback useful.",
+        "zh": "精准让反馈变得有用。"
+      }
+    },
+    {
+      "term": "dim",
+      "meaning": {
+        "en": "to make less bright or clear",
+        "zh": "使变暗；使不那么明亮或清楚"
+      },
+      "use": {
+        "en": "Kindness need not dim the truth.",
+        "zh": "善意不必让真相黯淡。"
+      }
+    },
+    {
+      "term": "contempt",
+      "meaning": {
+        "en": "the feeling that someone is beneath respect",
+        "zh": "轻蔑；认为某人不值得尊重的感觉"
+      },
+      "use": {
+        "en": "Contempt closes the shared room.",
+        "zh": "轻蔑会关闭共同空间。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clean in conflict, climate, and choice.",
+      "zh": "清楚读出 conflict、climate 和 choice 中的辅音组合。"
+    },
+    {
+      "en": "Use contrastive stress in smaller claim and stronger claim.",
+      "zh": "在 smaller claim 和 stronger claim 中使用对比重音。"
+    },
+    {
+      "en": "Pause between lower the heat and keep the light.",
+      "zh": "在 lower the heat 和 keep the light 之间停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a steady colleague who wants both truth and relationship to survive.",
+      "zh": "跟读时，想象自己是一位沉稳的同事，希望真相与关系都能继续存在。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: observe the rising temperature without blame.",
+        "zh": "第一遍：不带责备地观察升高的温度。"
+      },
+      {
+        "en": "Pass two: make the precise request easy to hear.",
+        "zh": "第二遍：让精准的请求清楚易懂。"
+      },
+      {
+        "en": "Pass three: end with firmness and shared dignity.",
+        "zh": "第三遍：以坚定和共同尊严收束。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which large claim could you replace with one precise observation?",
+      "zh": "你可以把哪一个过大的主张，换成一项精准观察？"
+    },
+    {
+      "en": "What helps you stay calm without becoming cold?",
+      "zh": "什么能帮助你保持冷静，同时不变得冷漠？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/lower-the-heat-keep-the-light/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/lower-the-heat-keep-the-light/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/lower-the-heat-keep-the-light/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/lower-the-heat-keep-the-light/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/lower-the-heat-keep-the-light/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/lower-the-heat-keep-the-light/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/lower-the-heat-keep-the-light/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/lower-the-heat-keep-the-light/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/lower-the-heat-keep-the-light/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/lower-the-heat-keep-the-light/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/lower-the-heat-keep-the-light/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/lower-the-heat-keep-the-light/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/lower-the-heat-keep-the-light/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/lower-the-heat-keep-the-light/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/lower-the-heat-keep-the-light/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/lower-the-heat-keep-the-light/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/lower-the-heat-keep-the-light/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/lower-the-heat-keep-the-light/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/lower-the-heat-keep-the-light/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/lower-the-heat-keep-the-light/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/lower-the-heat-keep-the-light/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/lower-the-heat-keep-the-light/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/lower-the-heat-keep-the-light/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/lower-the-heat-keep-the-light/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/lower-the-heat-keep-the-light/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/lower-the-heat-keep-the-light/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/lower-the-heat-keep-the-light/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/lower-the-heat-keep-the-light/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/lower-the-heat-keep-the-light/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/lower-the-heat-keep-the-light/clips/sources_0.mp3"
+    }
+  }
+}

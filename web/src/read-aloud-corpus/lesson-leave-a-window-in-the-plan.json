@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "leave-a-window-in-the-plan",
+  "title": {
+    "en": "Leave a Window in the Plan",
+    "zh": "在计划里留一扇窗"
+  },
+  "subtitle": {
+    "en": "An original reflection on parenting, guidance, and making room for a child’s own attention.",
+    "zh": "一篇原创美文：关于养育、引导，以及为孩子自己的注意力留出空间。"
+  },
+  "tags": [
+    "Parenting",
+    "Learning",
+    "Attention",
+    "Trust",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Emile, or On Education",
+      "author": "Jean-Jacques Rousseau",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/5427",
+      "note": {
+        "en": "Public-domain inspiration on education through experience; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于经验式教育的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with affectionate steadiness. Let guidance sound spacious rather than controlling.",
+    "zh": "用亲切而沉稳的语气朗读。让引导听起来留有空间，而不是充满控制。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Education of an Unscheduled Hour",
+      "zh": "一小时空白的教育"
+    },
+    "intro": {
+      "en": "This original passage explores what children can discover when adults prepare the conditions without scripting every result.",
+      "zh": "这篇原创文章探讨：当成人准备好条件，却不预先写定结果时，孩子能够发现什么。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Prepare the Ground",
+          "zh": "1. 准备土壤"
+        },
+        "text": "Care often arrives carrying a calendar. We book the lesson, pack the snack, calculate the journey, and try to protect a child from the blankness in between. The impulse is tender. Yet a day with no unclaimed space can teach an unintended lesson: that every worthwhile question has already been chosen by an adult. Good guidance prepares the ground, but it does not pull at the seed. It offers materials, safety, and an available presence. It allows boredom to knock once or twice without treating it as an emergency. Then it waits long enough for interest to declare itself.",
+        "coaching": {
+          "en": "Begin warmly, then make the unintended lesson clear without accusation. Give the seed image gentle emphasis.",
+          "zh": "开头要温暖；读到 unintended lesson 时清楚但不责备。轻轻重读 seed 的意象。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Follow the Crooked Question",
+          "zh": "2. 跟随那个拐弯的问题"
+        },
+        "text": "A child begins by asking why the moon follows the car. The efficient answer names distance and perspective. The generous answer may begin there, then notice where the question wants to go. Does the moon follow everyone? Can something appear close and remain far away? Soon there is a flashlight, a wall, two moving shadows, and an experiment no lesson plan predicted. Learning often travels by a crooked path because curiosity connects what the syllabus keeps apart. On that path, physics may meet drawing, and a new word may attach itself to a remembered night. The adult’s task is not to straighten every turn. It is to keep the path safe enough for discovery.",
+        "coaching": {
+          "en": "Let the questions rise with genuine curiosity. Keep the final distinction calm and confident.",
+          "zh": "把一连串问题读出真正的好奇。最后的区别要平静而坚定。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Be Near Without Taking Over",
+          "zh": "3. 陪在身边，不要接管"
+        },
+        "text": "Restraint is difficult when we can see the faster way. We reach for the stubborn zipper, complete the model, improve the sentence. Sometimes help is necessary. But before helping, ask a smaller question: is this danger, distress, or merely effort? Effort deserves company before rescue. Sit nearby. Name what you see. Offer one tool, not five instructions. A child who is allowed to remain with a manageable difficulty learns more than a technique. They learn the shape of their own persistence—and the quiet assurance that love does not disappear when the answer takes time.",
+        "coaching": {
+          "en": "Separate danger, distress, and effort distinctly. End with patience and quiet emotional weight.",
+          "zh": "清楚区分 danger、distress 和 effort。结尾要耐心，并带有安静的情感分量。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "unclaimed",
+      "meaning": {
+        "en": "not occupied or assigned",
+        "zh": "未被占用或安排的"
+      },
+      "use": {
+        "en": "Keep one unclaimed hour this weekend.",
+        "zh": "这个周末留出一个未被安排的小时。"
+      }
+    },
+    {
+      "term": "declare itself",
+      "meaning": {
+        "en": "to become clear without being forced",
+        "zh": "自然显现；不经强迫而变得清楚"
+      },
+      "use": {
+        "en": "Give the idea time to declare itself.",
+        "zh": "给这个想法时间，让它自然显现。"
+      }
+    },
+    {
+      "term": "crooked",
+      "meaning": {
+        "en": "not straight; indirect or irregular",
+        "zh": "弯曲的；不直接或不规则的"
+      },
+      "use": {
+        "en": "Our conversation took a crooked but useful path.",
+        "zh": "我们的谈话走了一条曲折却有用的路。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "calm control over an impulse",
+        "zh": "克制；对冲动的冷静控制"
+      },
+      "use": {
+        "en": "Good coaching requires restraint.",
+        "zh": "好的指导需要克制。"
+      }
+    },
+    {
+      "term": "manageable",
+      "meaning": {
+        "en": "difficult but possible to handle",
+        "zh": "可应对的；虽有困难但能够处理的"
+      },
+      "use": {
+        "en": "Break the challenge into manageable steps.",
+        "zh": "把挑战拆成可应对的步骤。"
+      }
+    },
+    {
+      "term": "assurance",
+      "meaning": {
+        "en": "a feeling or statement of confidence",
+        "zh": "确信；带来信心的保证"
+      },
+      "use": {
+        "en": "Her calm voice offered assurance.",
+        "zh": "她平静的声音带来了安心。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final sounds clear in ground, blankness, and interest.",
+      "zh": "清楚读出 ground、blankness 和 interest 的词尾音。"
+    },
+    {
+      "en": "Use rising intonation for the moon questions, then settle into the explanation.",
+      "zh": "月亮的几个问题使用升调，随后在解释中回落。"
+    },
+    {
+      "en": "Stress danger, distress, and effort as three careful categories.",
+      "zh": "重读 danger、distress 和 effort，读出三个谨慎分类。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a patient adult whose presence gives curiosity room to breathe.",
+      "zh": "跟读时，想象自己是一位耐心的成人，用陪伴让好奇心得以呼吸。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the practical opening warm and unhurried.",
+        "zh": "第一遍：把务实的开头读得温暖而从容。"
+      },
+      {
+        "en": "Pass two: let each question open the next one.",
+        "zh": "第二遍：让每个问题自然打开下一个问题。"
+      },
+      {
+        "en": "Pass three: make the ending reassuring, never sentimental.",
+        "zh": "第三遍：结尾要让人安心，但不要煽情。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where could you leave a small window in a child’s schedule?",
+      "zh": "你可以在孩子的日程里留出哪一扇小小的窗？"
+    },
+    {
+      "en": "When does your help become a rescue from useful effort?",
+      "zh": "你的帮助何时会变成对有益努力的过早解救？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/leave-a-window-in-the-plan/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/leave-a-window-in-the-plan/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/leave-a-window-in-the-plan/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/leave-a-window-in-the-plan/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/leave-a-window-in-the-plan/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/leave-a-window-in-the-plan/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/leave-a-window-in-the-plan/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/leave-a-window-in-the-plan/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/leave-a-window-in-the-plan/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/leave-a-window-in-the-plan/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/leave-a-window-in-the-plan/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/leave-a-window-in-the-plan/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/leave-a-window-in-the-plan/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/leave-a-window-in-the-plan/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/leave-a-window-in-the-plan/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/leave-a-window-in-the-plan/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/leave-a-window-in-the-plan/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/leave-a-window-in-the-plan/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/leave-a-window-in-the-plan/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/leave-a-window-in-the-plan/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/leave-a-window-in-the-plan/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/leave-a-window-in-the-plan/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/leave-a-window-in-the-plan/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/leave-a-window-in-the-plan/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/leave-a-window-in-the-plan/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/leave-a-window-in-the-plan/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/leave-a-window-in-the-plan/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/leave-a-window-in-the-plan/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/leave-a-window-in-the-plan/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/leave-a-window-in-the-plan/clips/sources_0.mp3"
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-draft-breathe",
+  "title": {
+    "en": "Let the Draft Breathe",
+    "zh": "让初稿呼吸"
+  },
+  "subtitle": {
+    "en": "An original reflection on art, revision, and the courage to leave honest traces in finished work.",
+    "zh": "一篇原创美文：关于艺术、修改，以及在成品中保留真实痕迹的勇气。"
+  },
+  "tags": [
+    "Art",
+    "Craft",
+    "Revision",
+    "Courage",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Practice and Science of Drawing",
+      "author": "Harold Speed",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14264",
+      "note": {
+        "en": "Public-domain inspiration on artistic practice; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于艺术实践的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with a maker’s patience. Let the language move from roughness toward clarity without losing warmth.",
+    "zh": "用创作者的耐心朗读。让语言从粗糙走向清晰，同时不失温度。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Honest Surface",
+      "zh": "诚实的表面"
+    },
+    "intro": {
+      "en": "This original passage considers revision as an art of clearer seeing rather than endless correction.",
+      "zh": "这篇原创文章把修改视为一种更清楚地观看，而不是无止境的纠错。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Keep the First Mark",
+          "zh": "1. 留住第一笔"
+        },
+        "text": "A first draft enters the room before good manners arrive. It reaches too far, changes direction, leaves a muddy footprint across the page. Our instinct is to apologize by cleaning immediately. But the awkward mark contains information. It records where energy gathered before judgment organized it. Save a copy. Circle the sentence that surprises you, even if it is not yet elegant. Ask what promise that sentence makes to the rest of the piece. The first task of revision is not to make the work respectable. It is to discover what the work is trying, imperfectly, to become.",
+        "coaching": {
+          "en": "Begin with amused affection, then slow down at contains information. Keep the ending open and curious.",
+          "zh": "开头带一点温和的幽默；读到 contains information 时放慢。结尾保持开放和好奇。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Revise by Listening",
+          "zh": "2. 用倾听来修改"
+        },
+        "text": "Revision is often pictured as a stern red pencil, but useful revision begins with the ear. Read the piece aloud. Where does the breath tighten? Which sentence asks for more air? Where does an abstract word arrive because the image has not yet been found? The voice detects strain that the eye has learned to excuse. It also detects false grandeur: language dressed for an occasion the thought has not earned. A plain verb can restore the floor beneath an ambitious sentence. Make one change at a time, then listen again. A paragraph is not improved because every surface shines. It improves when its movement feels inevitable without becoming mechanical.",
+        "coaching": {
+          "en": "Give each question a distinct shape. Contrast inevitable with mechanical clearly.",
+          "zh": "让每个问题都有清楚的语调。明确对比 inevitable 和 mechanical。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Leave One Living Edge",
+          "zh": "3. 留下一道鲜活的边缘"
+        },
+        "text": "Polish can become a form of fear. We smooth the strange rhythm, replace the risky image, and remove every sign that a person once hesitated here. The result may be flawless and airless. Finished work needs discipline, but it also needs a living edge: a detail specific enough to resist decoration, a silence the audience can enter, a turn of phrase only this speaker would choose. Do not preserve confusion for the sake of personality. Preserve the honest pressure that gave the work its shape. Let the craft hold that pressure without erasing it.",
+        "coaching": {
+          "en": "Read the list with measured firmness. End on without erasing it with quiet conviction.",
+          "zh": "用沉稳坚定的节奏读出排比。结尾 without erasing it 要有安静的确信。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "awkward",
+      "meaning": {
+        "en": "not smooth or comfortable",
+        "zh": "笨拙的；不流畅或不自然的"
+      },
+      "use": {
+        "en": "The awkward opening still had energy.",
+        "zh": "那个笨拙的开头仍然充满能量。"
+      }
+    },
+    {
+      "term": "gather",
+      "meaning": {
+        "en": "to collect or grow in one place",
+        "zh": "聚集；在一处积累或增长"
+      },
+      "use": {
+        "en": "Tension gathered in the final paragraph.",
+        "zh": "张力在最后一段聚集起来。"
+      }
+    },
+    {
+      "term": "stern",
+      "meaning": {
+        "en": "strict and serious",
+        "zh": "严厉的；严格而严肃的"
+      },
+      "use": {
+        "en": "The editor was exact but not stern.",
+        "zh": "编辑很精确，却不严厉。"
+      }
+    },
+    {
+      "term": "strain",
+      "meaning": {
+        "en": "effort or tension that feels unnatural",
+        "zh": "勉强；不自然的用力或紧张"
+      },
+      "use": {
+        "en": "I could hear strain in the sentence.",
+        "zh": "我能听出句子里的勉强。"
+      }
+    },
+    {
+      "term": "inevitable",
+      "meaning": {
+        "en": "seeming natural and impossible to avoid",
+        "zh": "必然的；自然得仿佛无法避免"
+      },
+      "use": {
+        "en": "The conclusion felt inevitable.",
+        "zh": "这个结论让人觉得水到渠成。"
+      }
+    },
+    {
+      "term": "airless",
+      "meaning": {
+        "en": "lacking freshness, openness, or life",
+        "zh": "不透气的；缺少清新、空间或生命力的"
+      },
+      "use": {
+        "en": "Perfect language can feel airless.",
+        "zh": "完美的语言有时让人觉得不透气。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep final consonants audible in draft, mark, and respect.",
+      "zh": "清楚读出 draft、mark 和 respect 的词尾辅音。"
+    },
+    {
+      "en": "Let the revision questions rise naturally without sounding like a checklist.",
+      "zh": "让修改问题自然上扬，不要读得像清单。"
+    },
+    {
+      "en": "Stress flawless and airless to make the contrast memorable.",
+      "zh": "重读 flawless 和 airless，让对比更鲜明。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as an artist who trusts both instinct and disciplined revision.",
+      "zh": "跟读时，想象自己是一位同时信任直觉与严格修改的艺术家。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: welcome the rough first mark.",
+        "zh": "第一遍：欢迎那道粗糙的第一笔。"
+      },
+      {
+        "en": "Pass two: let the questions guide the breath.",
+        "zh": "第二遍：让问题引导呼吸。"
+      },
+      {
+        "en": "Pass three: finish with disciplined aliveness.",
+        "zh": "第三遍：以有纪律的鲜活感收束。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What surprising line in a recent draft deserves to survive?",
+      "zh": "你最近的初稿中，哪句意外之语值得保留？"
+    },
+    {
+      "en": "Where has polish removed too much life from your work?",
+      "zh": "你的作品在哪一处因为过度打磨而失去了生命力？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-draft-breathe/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-draft-breathe/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-draft-breathe/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-draft-breathe/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-draft-breathe/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-draft-breathe/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-draft-breathe/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-draft-breathe/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-draft-breathe/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-draft-breathe/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-draft-breathe/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-draft-breathe/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-draft-breathe/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-draft-breathe/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-draft-breathe/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-draft-breathe/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-draft-breathe/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-draft-breathe/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-draft-breathe/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-draft-breathe/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-draft-breathe/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-draft-breathe/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-draft-breathe/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-draft-breathe/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-draft-breathe/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-draft-breathe/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-draft-breathe/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-draft-breathe/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-draft-breathe/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-draft-breathe/clips/sources_0.mp3"
+    }
+  }
+}

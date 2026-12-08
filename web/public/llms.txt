@@ -166,6 +166,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Leave an Honest Edge](https://wordpower-seven.vercel.app/read-aloud/leave-a-honest-edge): An original reflection on craft, revision, and making work that still bears the warmth of a human hand.
 - [Leave a Margin in the Day](https://wordpower-seven.vercel.app/read-aloud/leave-a-margin-in-the-day): An original reflection on rest, attention, and the small spaces that return us to ourselves.
 - [Leave a Place for the Unseen](https://wordpower-seven.vercel.app/read-aloud/leave-a-place-for-the-unseen): An original reflection on moral imagination, incomplete stories, and the discipline of generous judgment.
+- [Leave a Window in the Plan](https://wordpower-seven.vercel.app/read-aloud/leave-a-window-in-the-plan): An original reflection on parenting, guidance, and making room for a child’s own attention.
 - [Leave Clear Footprints](https://wordpower-seven.vercel.app/read-aloud/leave-clear-footprints): An original reflection on handovers, useful records, and the quiet generosity of work that others can continue.
 - [Leave One Edge Unfinished](https://wordpower-seven.vercel.app/read-aloud/leave-one-edge-unfinished): An original reflection on art, restraint, and the creative power of deliberate incompleteness.
 - [Leave One Stroke Unfinished](https://wordpower-seven.vercel.app/read-aloud/leave-one-stroke-unfinished): An original reflection on drawing, attention, and the courage to keep looking.
@@ -198,6 +199,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Child Finish the Map](https://wordpower-seven.vercel.app/read-aloud/let-the-child-finish-the-map): An original reflection on guidance, useful mistakes, and the patience to let understanding take shape.
 - [Let the Child Finish](https://wordpower-seven.vercel.app/read-aloud/let-the-child-finish): An original reflection on patient listening, imperfect stories, and the trust built when adults resist supplying every answer.
 - [Let the Detail Change You](https://wordpower-seven.vercel.app/read-aloud/let-the-detail-change-you): An original reflection on patient observation, honest revision, and the courage to notice what does not fit.
+- [Let the Draft Breathe](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-breathe): An original reflection on art, revision, and the courage to leave honest traces in finished work.
 - [Let the Draft Disagree with You](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-disagree-with-you): An original reflection on revision, useful resistance, and the working courage to change one’s mind.
 - [Let the Draft Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-teach-you): An original reflection on learning by making, useful mistakes, and the intelligence that appears during revision.
 - [Let the Evidence Surprise You](https://wordpower-seven.vercel.app/read-aloud/let-the-evidence-surprise-you): An original reflection on scientific curiosity, careful observation, and the freedom to revise a cherished idea.
@@ -228,6 +230,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Listen Until the Room Has Depth](https://wordpower-seven.vercel.app/read-aloud/listen-until-the-room-has-depth): An original reflection on attention, silence, and recovering the layered world around us.
 - [Look Again Before You Explain](https://wordpower-seven.vercel.app/read-aloud/look-again-before-you-explain): An original reflection on close observation, patient questions, and the living world.
 - [Look Again Until the World Changes](https://wordpower-seven.vercel.app/read-aloud/look-again-until-the-world-changes): An original reflection on drawing, attention, and learning to see beyond familiar names.
+- [Lower the Heat, Keep the Light](https://wordpower-seven.vercel.app/read-aloud/lower-the-heat-keep-the-light): An original reflection on calm communication, honest disagreement, and protecting the shared room.
 - [Lower the Lamp, Not the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-lamp-not-the-truth): An original reflection on calm communication, honest boundaries, and language that leaves dignity intact.
 - [Lower the Temperature, Keep the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature-keep-the-truth): An original reflection on calm communication, clean boundaries, and the courage to speak without adding heat.
 - [Lower the Temperature of the Room](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature-of-the-room): An original reflection on calm communication, leadership, and the strength of a well-timed pause.
