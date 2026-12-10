@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "stand-where-your-words-can-find-you",
+  "title": {
+    "en": "Stand Where Your Words Can Find You",
+    "zh": "站到你的话语能够找到你的地方"
+  },
+  "subtitle": {
+    "en": "An original reflection on earned courage, moral clarity, and leadership that does not borrow a louder voice.",
+    "zh": "一篇原创美文：关于赢得的勇气、道德清醒，以及不借用更大嗓门的领导力。"
+  },
+  "tags": [
+    "Courage",
+    "Leadership",
+    "Integrity",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Self-Made Men",
+      "author": "Frederick Douglass",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/41170",
+      "note": {
+        "en": "Public-domain inspiration for self-command, effort, and principled public character; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中对自我掌控、努力与有原则的公共品格的讨论；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded conviction. Build strength through clean phrasing and deliberate pauses, not extra volume.",
+    "zh": "用沉稳的信念朗读。力量来自清晰的语组和有意的停顿，而非一味提高音量。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Courage Before the Speech",
+      "zh": "开口之前的勇气"
+    },
+    "intro": {
+      "en": "This original passage considers how a trustworthy voice is formed before anyone steps forward to speak.",
+      "zh": "这篇原创文章思考：一个值得信赖的声音，是如何在开口之前形成的。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Courage Has a Private Rehearsal",
+          "zh": "1. 勇气有一场私下的排练"
+        },
+        "text": "The courageous sentence rarely begins at the microphone. It begins earlier, in a room where no one applauds: when you admit that the convenient story is incomplete, when you return credit that could have remained yours, or when you write down the question everyone has learned to avoid. These acts are small rehearsals for public integrity. They teach the voice not to abandon the conscience when attention arrives. Without that practice, confidence can become costume—impressive from a distance, hollow at the seams. With it, even a quiet speaker carries weight, because the words have already been tested against private choices.",
+        "coaching": {
+          "en": "Start intimate and measured. Let the examples gather force, then land firmly on private choices.",
+          "zh": "开头亲近而克制。让例子逐步积蓄力量，最后稳稳落在 private choices。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Name the Cost Without Worshiping It",
+          "zh": "2. 看清代价，但不崇拜代价"
+        },
+        "text": "Bravery is not proven by suffering more than necessary. Before taking a stand, name the likely cost: a tense meeting, a delayed promotion, the discomfort of revising your own position. Then ask what can reduce needless damage without diluting the truth. Bring evidence. Choose a useful moment. Speak to the person who can act. Courage becomes more effective when it is joined by craft. Yet calculation has a boundary. If every principle disappears the moment it becomes expensive, prudence has become surrender wearing a sensible coat. The aim is neither recklessness nor safety at any price. It is a clear bargain with yourself about what you will not purchase with silence.",
+        "coaching": {
+          "en": "Keep the practical advice crisp. Slow down for the contrast between prudence and surrender.",
+          "zh": "实用建议读得利落。在 prudence 与 surrender 的对比处放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Lend the Room Your Steadiness",
+          "zh": "3. 把你的稳定借给整个房间"
+        },
+        "text": "Leadership is often described as moving people, but first it may require helping a room become still enough to think. When blame begins to ricochet, do not add another sharp surface. Summarize what is known. Separate urgency from panic. Ask the overlooked person to finish. A steady voice does not pretend that conflict is mild; it gives conflict a shape that people can work with. This is especially important when you hold authority. Your tone becomes part of the weather others must stand in. If you make honesty dangerous, you will soon be surrounded by agreeable information. If you reward clarity, the room can bring you news that improves the decision.",
+        "coaching": {
+          "en": "Let ricochet sound quick, then restore steadiness through shorter clauses. Give the final contrast authority.",
+          "zh": "ricochet 读得迅速，随后用短句恢复稳定。最后的对比要有权威感。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Speak So You Can Remain Beside It",
+          "zh": "4. 说出你愿意与之并肩的话"
+        },
+        "text": "Before you speak, imagine meeting your words tomorrow, after the heat has left the room. Could you remain beside them? This test discourages both cowardice and performance. It asks for language firm enough to carry truth and fair enough to survive reflection. Say what happened. Say what you believe should change. Say what responsibility you will take. Then stop before certainty becomes theater. You do not need the largest voice in the room. You need a voice that can find you where you actually stand—among your evidence, your values, and the consequences you are prepared to share. That is not borrowed courage. It is character made audible.",
+        "coaching": {
+          "en": "Use the repeated Say what lines as clear steps. Finish with restrained power on character made audible.",
+          "zh": "把反复出现的 Say what 读成清晰步骤。最后在 character made audible 上克制而有力地收束。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "conviction",
+      "meaning": {
+        "en": "A firmly held belief expressed with confidence.",
+        "zh": "坚定的信念。"
+      },
+      "use": {
+        "en": "She spoke with calm conviction.",
+        "zh": "她带着平静的信念发言。"
+      }
+    },
+    {
+      "term": "integrity",
+      "meaning": {
+        "en": "The quality of being honest and guided by strong principles.",
+        "zh": "正直；以坚定原则行事的品质。"
+      },
+      "use": {
+        "en": "Private choices build public integrity.",
+        "zh": "私下的选择塑造公共场合的正直。"
+      }
+    },
+    {
+      "term": "dilute",
+      "meaning": {
+        "en": "To make something weaker or less effective.",
+        "zh": "削弱；使效力降低。"
+      },
+      "use": {
+        "en": "Tact need not dilute the truth.",
+        "zh": "得体并不需要削弱真相。"
+      }
+    },
+    {
+      "term": "prudence",
+      "meaning": {
+        "en": "Careful judgment that avoids unnecessary risk.",
+        "zh": "审慎；避免不必要风险的判断力。"
+      },
+      "use": {
+        "en": "Prudence improved the timing of the conversation.",
+        "zh": "审慎让谈话的时机更好。"
+      }
+    },
+    {
+      "term": "ricochet",
+      "meaning": {
+        "en": "To bounce quickly from one surface or person to another.",
+        "zh": "迅速弹跳；在人群间来回冲撞。"
+      },
+      "use": {
+        "en": "Blame began to ricochet around the room.",
+        "zh": "责备开始在房间里来回冲撞。"
+      }
+    },
+    {
+      "term": "restrained",
+      "meaning": {
+        "en": "Controlled and not excessive.",
+        "zh": "克制的；不过度的。"
+      },
+      "use": {
+        "en": "His restrained answer carried more force.",
+        "zh": "他克制的回答更有力量。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep final consonants audible in stand, cost, craft, and act.",
+      "zh": "清楚读出 stand、cost、craft、act 的词尾辅音。"
+    },
+    {
+      "en": "Use contrastive stress in neither recklessness nor safety at any price.",
+      "zh": "在 neither recklessness nor safety at any price 中使用对比重音。"
+    },
+    {
+      "en": "Group the repeated sentence openings—Say what happened; Say what you believe; Say what responsibility—to build momentum.",
+      "zh": "把重复句首 Say what happened、Say what you believe、Say what responsibility 分组，形成推进感。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are addressing a difficult meeting with courage that has already been tested in private.",
+      "zh": "跟读时，想象你正面对一场艰难会议，而你的勇气已在私下经受过检验。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the tone grounded and avoid rushing the moral contrasts.",
+        "zh": "第一遍：语气沉稳，道德对比处不要匆忙。"
+      },
+      {
+        "en": "Pass two: make the practical leadership verbs precise.",
+        "zh": "第二遍：把领导力相关的行动动词读准确。"
+      },
+      {
+        "en": "Pass three: finish with quiet authority rather than dramatic volume.",
+        "zh": "第三遍：以安静的权威感收束，而非戏剧化地提高音量。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which courageous sentence needs a private rehearsal first?",
+      "zh": "哪一句勇敢的话，需要先在私下排练？"
+    },
+    {
+      "en": "What kind of weather does your voice create for other people?",
+      "zh": "你的声音为他人创造了怎样的“天气”？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/stand-where-your-words-can-find-you/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/stand-where-your-words-can-find-you/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/stand-where-your-words-can-find-you/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/stand-where-your-words-can-find-you/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/stand-where-your-words-can-find-you/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/stand-where-your-words-can-find-you/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/stand-where-your-words-can-find-you/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/stand-where-your-words-can-find-you/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/stand-where-your-words-can-find-you/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/stand-where-your-words-can-find-you/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/stand-where-your-words-can-find-you/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/stand-where-your-words-can-find-you/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/stand-where-your-words-can-find-you/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/stand-where-your-words-can-find-you/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/stand-where-your-words-can-find-you/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/stand-where-your-words-can-find-you/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/stand-where-your-words-can-find-you/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/stand-where-your-words-can-find-you/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/stand-where-your-words-can-find-you/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/stand-where-your-words-can-find-you/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/stand-where-your-words-can-find-you/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/stand-where-your-words-can-find-you/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/stand-where-your-words-can-find-you/clips/sources_0.mp3"
+    }
+  }
+}

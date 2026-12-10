@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "walk-until-the-world-becomes-specific",
+  "title": {
+    "en": "Walk Until the World Becomes Specific",
+    "zh": "走到世界变得具体"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, exact observation, and the quiet education of a daily walk.",
+    "zh": "一篇原创美文：关于专注、准确观察，以及日常散步带来的安静教育。"
+  },
+  "tags": [
+    "Attention",
+    "Nature",
+    "Observation",
+    "Presence"
+  ],
+  "sources": [
+    {
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "note": {
+        "en": "Public-domain inspiration for attentive life and direct encounters with nature; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中对专注生活与亲近自然的讨论；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with unhurried alertness. Let concrete nouns shine, and give the questions enough space to awaken curiosity.",
+    "zh": "带着从容而清醒的注意力朗读。让具体名词发亮，也给问题留出唤醒好奇心的空间。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Map Made by Looking",
+      "zh": "用凝视绘成的地图"
+    },
+    "intro": {
+      "en": "This original passage follows a familiar path until patient attention turns it into a place of discovery.",
+      "zh": "这篇原创文章沿着一条熟悉的小路前行，直到耐心的注意把它变成发现之地。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Leave the Name Behind",
+          "zh": "1. 暂时放下名称"
+        },
+        "text": "A path can become invisible through familiarity. We say park, river, corner shop, and the names do the looking for us. One morning, walk as if the labels have loosened. Notice how the pavement changes color beneath a plane tree, where rain remains in the shallow print of a bicycle tire, and which window catches the earliest sun. Attention begins when a general word opens into particulars. The world has not suddenly become richer; we have stopped reducing it. This is a useful correction for speech as well as sight. Instead of saying the morning was nice, say what the light touched, what the air carried, and what made you lift your head.",
+        "coaching": {
+          "en": "Begin conversationally, then brighten the concrete details. Stress opens into particulars.",
+          "zh": "开头读得自然，具体细节处逐渐明亮。重读 opens into particulars。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Follow One Small Evidence",
+          "zh": "2. 跟随一条微小线索"
+        },
+        "text": "Choose one modest clue and let it lead. A feather beside a drain may point to the hidden traffic of birds. Fresh soil on a path may reveal the night work of roots, rain, or a patient animal. You do not need to identify everything. Exact uncertainty is more alive than a careless conclusion. Say, I cannot name this tree yet, but its buds arrive before its leaves. Such a sentence holds knowledge and wonder in the same hand. It also trains a generous habit: observe before you claim, and describe before you judge. Many misunderstandings shrink when we offer another person the same careful attention we give an unfamiliar track in the mud.",
+        "coaching": {
+          "en": "Keep the clue small and intriguing. Make exact uncertainty sound confident, not hesitant.",
+          "zh": "把线索读得细小而引人。让 exact uncertainty 听起来笃定，而非犹豫。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let the Walk Revise You",
+          "zh": "3. 让散步修正你"
+        },
+        "text": "We often leave home carrying a private weather system. A difficult message follows us; an unfinished task keeps speaking after the door has closed. The walk does not erase these things, but it can change their scale. A crow balancing on a wire is not advice. Wind moving through dry grass is not a solution. Their gift is simpler: they interrupt the belief that our concern is the only event occurring. Beside other lives and other motions, the mind recovers proportion. We may return with the same problem and a less cramped way of holding it. That small widening is not escape. It is perspective earned by contact with a world that does not revolve around our urgency.",
+        "coaching": {
+          "en": "Give private weather system a slight weight, then let the natural images create air. Slow on perspective earned by contact.",
+          "zh": "“私人天气系统”稍加重量，随后让自然画面带来空气感。读到 perspective earned by contact 时放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Bring Home a True Sentence",
+          "zh": "4. 带一句真实的话回家"
+        },
+        "text": "Before the walk ends, gather one sentence that could not have been written at the beginning. Perhaps: The creek was loud beneath the bridge, though the street above it barely heard. Or: Three kinds of green survived on the same winter wall. A true sentence is not necessarily grand. It is accountable to what you noticed. Keep it in a notebook, speak it aloud, or offer it at the dinner table. Over time, these sentences become a map—not only of where you have walked, but of how you have learned to see. Go out without demanding revelation. Look long enough for the ordinary world to become specific. Then return with language that has touched something real.",
+        "coaching": {
+          "en": "Read the example sentences with fresh discovery. End quietly but decisively on something real.",
+          "zh": "示例句要读出新发现。最后在 something real 上安静而坚定地收束。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "particular",
+      "meaning": {
+        "en": "A specific detail rather than a general idea.",
+        "zh": "具体细节，而非笼统概念。"
+      },
+      "use": {
+        "en": "Good storytellers notice particulars.",
+        "zh": "好的叙述者会注意具体细节。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "Small or limited, without being unimportant.",
+        "zh": "不大或有限，但并非不重要。"
+      },
+      "use": {
+        "en": "Begin with one modest clue.",
+        "zh": "从一条小小的线索开始。"
+      }
+    },
+    {
+      "term": "accountable",
+      "meaning": {
+        "en": "Able to be explained or supported by evidence.",
+        "zh": "有依据的；能够由证据说明的。"
+      },
+      "use": {
+        "en": "The description is accountable to what we saw.",
+        "zh": "这段描述以我们所见为依据。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "A balanced sense of the size or importance of things.",
+        "zh": "分寸；对事物大小或重要性的平衡感。"
+      },
+      "use": {
+        "en": "Distance helped me recover a sense of proportion.",
+        "zh": "距离帮助我重新找回分寸感。"
+      }
+    },
+    {
+      "term": "cramped",
+      "meaning": {
+        "en": "Restricted and uncomfortably narrow.",
+        "zh": "局促的；受到限制的。"
+      },
+      "use": {
+        "en": "Stress gave my thinking a cramped shape.",
+        "zh": "压力让我的思路变得局促。"
+      }
+    },
+    {
+      "term": "revelation",
+      "meaning": {
+        "en": "A surprising discovery that makes something clear.",
+        "zh": "启示；令人豁然开朗的发现。"
+      },
+      "use": {
+        "en": "Do not demand a revelation from every walk.",
+        "zh": "不要要求每次散步都带来启示。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link consonants smoothly in world becomes, exact observation, and kinds of green.",
+      "zh": "在 world becomes、exact observation、kinds of green 中顺畅连读辅音。"
+    },
+    {
+      "en": "Contrast general words with concrete details by stressing park, river, pavement, feather, and creek.",
+      "zh": "通过重读 park、river、pavement、feather、creek，对比笼统词与具体细节。"
+    },
+    {
+      "en": "Use a gentle fall-rise on I cannot name this tree yet to signal uncertainty with confidence.",
+      "zh": "在 I cannot name this tree yet 中使用轻柔的降升调，表达笃定的未知。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are guiding a friend along a familiar path that has become newly vivid.",
+      "zh": "跟读时，想象你正带朋友走过一条熟悉却重新鲜活起来的小路。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every concrete image clear and unhurried.",
+        "zh": "第一遍：把每个具体画面读得清楚从容。"
+      },
+      {
+        "en": "Pass two: shape the contrasts between naming and noticing.",
+        "zh": "第二遍：读出“命名”与“看见”之间的对比。"
+      },
+      {
+        "en": "Pass three: let the final paragraph sound like a calm invitation.",
+        "zh": "第三遍：把最后一段读成平静的邀请。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What familiar place would change if you described three exact details?",
+      "zh": "如果描述三个准确细节，哪个熟悉的地方会变得不同？"
+    },
+    {
+      "en": "What true sentence could you bring home from today?",
+      "zh": "今天你能带回家一句怎样的真实话语？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/walk-until-the-world-becomes-specific/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/walk-until-the-world-becomes-specific/clips/sources_0.mp3"
+    }
+  }
+}

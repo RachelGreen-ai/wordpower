@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-usefulness-teach-the-hands",
+  "title": {
+    "en": "Let Usefulness Teach the Hands",
+    "zh": "让实用之事教会双手"
+  },
+  "subtitle": {
+    "en": "An original reflection on learning through service, visible work, and the dignity of becoming useful.",
+    "zh": "一篇原创美文：关于在服务、可见的劳动与“成为有用之人”的尊严中学习。"
+  },
+  "tags": [
+    "Learning",
+    "Work",
+    "Service",
+    "Craft"
+  ],
+  "sources": [
+    {
+      "title": "Up from Slavery",
+      "author": "Booker T. Washington",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2376",
+      "note": {
+        "en": "Public-domain inspiration for education joined with practical work, service, and self-respect; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自这部公版作品中对教育与实际劳动、服务及自尊的结合的讨论；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical warmth. Give the work verbs energy, and let the quieter reflections sound earned rather than sentimental.",
+    "zh": "带着务实的温度朗读。行动动词要有活力，较安静的思考要显得由经历得来，而非煽情。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Lesson That Leaves a Handle",
+      "zh": "留下一只把手的功课"
+    },
+    "intro": {
+      "en": "This original passage explores how useful work turns knowledge into judgment, confidence, and shared value.",
+      "zh": "这篇原创文章探索：有用的劳动如何把知识变成判断力、自信与共同价值。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin With Something That Must Work",
+          "zh": "1. 从一件必须管用的事开始"
+        },
+        "text": "Some lessons become serious the moment another person must rely on the result. A shelf has to hold weight. A spreadsheet has to tell the truth. A meal has to arrive warm enough to welcome someone. Useful work gives knowledge a destination. It asks more than, Do you understand? It asks, Can what you understand survive contact with a real need? This question is not hostile to imagination. It gives imagination grain, resistance, and consequence. The learner discovers that an elegant idea may still wobble, that a rough first attempt may contain the better design, and that care is visible in details no examination could predict.",
+        "coaching": {
+          "en": "Give the opening examples a steady working rhythm. Stress survive contact with a real need.",
+          "zh": "开头的例子读出稳定的劳动节奏。重读 survive contact with a real need。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Let the Material Answer Back",
+          "zh": "2. 让材料回话"
+        },
+        "text": "A plan on paper is politely obedient. Wood, weather, code, and human schedules are less accommodating. They answer back. The joint does not meet; the soil drains too slowly; the customer uses the tool in a way the designer never imagined. This resistance can feel like failure, but it is also instruction with excellent timing. It arrives exactly where our understanding is thin. Instead of defending the first plan, ask what the material knows that you do not. Skilled people are not those who never meet resistance. They are those who have learned to read it without insult, revise without drama, and keep the purpose of the work in view.",
+        "coaching": {
+          "en": "Make the list of materials tactile. Read the three final verbs with calm competence.",
+          "zh": "材料清单要读出触感。最后三个动词要读出从容的胜任感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Make Helpfulness Specific",
+          "zh": "3. 让帮助变得具体"
+        },
+        "text": "The wish to help is generous, but usefulness requires a closer question: helpful to whom, and in what way? A beautiful report may burden the colleague who needs one clear decision. An ambitious lesson may discourage the beginner who needs a first foothold. Service improves when we look at the work from the receiving side. Ask what the person is trying to do next. Remove one obstacle. Label the drawer. Shorten the form. Explain the choice that cannot be reversed. These are humble acts, but humility here is not self-erasure. It is attention disciplined by another person's reality. Work becomes dignified when skill is used to enlarge someone else's ability to act.",
+        "coaching": {
+          "en": "Keep the questions direct and humane. Let the short commands sound satisfyingly useful.",
+          "zh": "问题读得直接而有人情味。简短指令要读出实用带来的满足感。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave a Handle for the Next Person",
+          "zh": "4. 为下一个人留下一只把手"
+        },
+        "text": "Good work does not merely finish; it leaves a handle. The next person can lift it, understand it, repair it, or carry it farther. A clear note beside a complicated process is a handle. So is a clean workspace, an honest estimate, or a patient explanation of why the decision was made. Leaving such handles changes the worker too. It replaces the lonely pride of being indispensable with the deeper confidence of building continuity. Ask at the end of the day: What can someone now do because I learned this well? The answer may be modest. A door closes properly. A newcomer knows where to begin. A family has one less worry. Usefulness has taught the hands, and the hands have given knowledge a home.",
+        "coaching": {
+          "en": "Warm the image of leaving a handle. End with gratitude and a sense of completion.",
+          "zh": "“留下一只把手”的意象读得温暖。结尾读出感激与完成感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "destination",
+      "meaning": {
+        "en": "The place or purpose toward which something moves.",
+        "zh": "目的地；事物朝向的目标。"
+      },
+      "use": {
+        "en": "Useful work gives knowledge a destination.",
+        "zh": "有用的劳动给知识一个去处。"
+      }
+    },
+    {
+      "term": "resistance",
+      "meaning": {
+        "en": "Force or difficulty that opposes progress.",
+        "zh": "阻力；妨碍进展的困难。"
+      },
+      "use": {
+        "en": "The material offered useful resistance.",
+        "zh": "材料提供了有益的阻力。"
+      }
+    },
+    {
+      "term": "accommodating",
+      "meaning": {
+        "en": "Willing or able to adjust to someone’s wishes.",
+        "zh": "愿意配合的；能适应他人需要的。"
+      },
+      "use": {
+        "en": "Real schedules are not always accommodating.",
+        "zh": "现实中的日程并不总是配合。"
+      }
+    },
+    {
+      "term": "foothold",
+      "meaning": {
+        "en": "A secure first position from which progress is possible.",
+        "zh": "立足点；可由此进步的稳固起点。"
+      },
+      "use": {
+        "en": "The beginner needs a clear foothold.",
+        "zh": "初学者需要一个清晰的立足点。"
+      }
+    },
+    {
+      "term": "indispensable",
+      "meaning": {
+        "en": "So important that it seems impossible to replace.",
+        "zh": "不可或缺的；似乎无法替代的。"
+      },
+      "use": {
+        "en": "Good systems do not depend on one indispensable person.",
+        "zh": "好的系统不依赖某一个不可替代的人。"
+      }
+    },
+    {
+      "term": "continuity",
+      "meaning": {
+        "en": "The quality of continuing without a damaging break.",
+        "zh": "连续性；不中断地延续。"
+      },
+      "use": {
+        "en": "Clear notes create continuity across the team.",
+        "zh": "清晰的记录让团队工作保持连续。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Release final consonants lightly in shelf, weight, work, and next.",
+      "zh": "轻轻但清楚地读出 shelf、weight、work、next 的词尾辅音。"
+    },
+    {
+      "en": "Keep the /θ/ sound distinct in something, understanding, and with.",
+      "zh": "清楚区分 something、understanding、with 中的 /θ/ 音。"
+    },
+    {
+      "en": "Build rhythm through the short verbs: Remove, Label, Shorten, Explain.",
+      "zh": "通过短动词 Remove、Label、Shorten、Explain 建立节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are teaching a capable apprentice who wants both principle and something useful to do next.",
+      "zh": "跟读时，想象你在教一位能干的学徒：既给原则，也给下一步可做的实事。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each practical example concrete and energetic.",
+        "zh": "第一遍：把每个实际例子读得具体有力。"
+      },
+      {
+        "en": "Pass two: hear resistance as instruction, not defeat.",
+        "zh": "第二遍：把“阻力”读成指导，而非失败。"
+      },
+      {
+        "en": "Pass three: carry warmth into the image of leaving a handle.",
+        "zh": "第三遍：把温度带入“留下一只把手”的意象。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What real need could give your current learning a destination?",
+      "zh": "什么真实需要能为你当前的学习提供一个去处？"
+    },
+    {
+      "en": "What handle could you leave for the next person?",
+      "zh": "你能为下一个人留下一只怎样的“把手”？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-usefulness-teach-the-hands/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-usefulness-teach-the-hands/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-usefulness-teach-the-hands/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-usefulness-teach-the-hands/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-usefulness-teach-the-hands/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/let-usefulness-teach-the-hands/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-usefulness-teach-the-hands/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-usefulness-teach-the-hands/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-usefulness-teach-the-hands/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-usefulness-teach-the-hands/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-usefulness-teach-the-hands/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-usefulness-teach-the-hands/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-usefulness-teach-the-hands/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-usefulness-teach-the-hands/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-usefulness-teach-the-hands/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-usefulness-teach-the-hands/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-usefulness-teach-the-hands/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-usefulness-teach-the-hands/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-usefulness-teach-the-hands/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-usefulness-teach-the-hands/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-usefulness-teach-the-hands/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-usefulness-teach-the-hands/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-usefulness-teach-the-hands/clips/sources_0.mp3"
+    }
+  }
+}
