@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-small-world-teach-you",
+  "title": {
+    "en": "Let the Small World Teach You",
+    "zh": "让微小世界教你"
+  },
+  "subtitle": {
+    "en": "An original reflection on patient observation, nature, and the discipline of noticing.",
+    "zh": "一篇原创美文：关于耐心观察、自然，以及留心的修炼。"
+  },
+  "tags": [
+    "Nature",
+    "Attention",
+    "Science",
+    "Wonder",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Voyage of the Beagle",
+      "author": "Charles Darwin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3704",
+      "note": {
+        "en": "Public-domain inspiration on close observation in the natural world; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中对自然的细致观察；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as if you are looking through a clear lens. Keep the pace unhurried, but let each discovery brighten the voice.",
+    "zh": "像透过一枚清澈的镜片那样朗读。节奏不急，每次发现都让声音亮起来。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Country in a Cup of Rain",
+      "zh": "一杯雨水里的国度"
+    },
+    "intro": {
+      "en": "This original passage explores how careful attention can make an ordinary place spacious again.",
+      "zh": "这篇原创文章探讨细致的注意力如何让寻常之地重新变得辽阔。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Kneel Before the Ordinary",
+          "zh": "1. 在寻常之物前俯身"
+        },
+        "text": "After rain, a shallow hollow in the garden holds a cup of sky. At first it appears empty: brown water, one bent leaf, a rim of dark soil. Kneel, and the scale changes. A thread of green trembles beneath the surface. A beetle tests the edge with polished feet. Pollen gathers in a pale constellation. Nothing has traveled far, yet a whole country has come into view. Attention does not invent this richness. It removes the distance created by hurry. The ordinary world is often only the unnoticed world, waiting at the height of a lowered gaze.",
+        "coaching": {
+          "en": "Begin quietly and widen the tone after the scale changes. Give the final phrase a gentle downward cadence.",
+          "zh": "开头轻声，读到 the scale changes 后拓宽语气。最后一句用柔和的降调收束。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Let the Detail Resist You",
+          "zh": "2. 让细节向你提出阻力"
+        },
+        "text": "Real observation is not a hunt for pretty details. It asks us to remain when the scene refuses our first description. Call the water still, and a faint current moves the dust. Call the leaf dead, and a small larva cuts a doorway through it. The world corrects us without embarrassment. This is one reason attention can make the mind both sharper and more modest. We learn to replace a quick label with a patient verb: drifting, fastening, dissolving, emerging. Each accurate word is a small surrender. We allow the thing before us to be stranger than the name we brought to it.",
+        "coaching": {
+          "en": "Make the repeated Call the phrases crisp. Slow the list of verbs, then soften on small surrender.",
+          "zh": "清楚读出重复的 Call the 句式。动词排比放慢，在 small surrender 处柔下来。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Carry the Lens Home",
+          "zh": "3. 把镜片带回生活"
+        },
+        "text": "The habit follows us indoors. We hear the tired pause beneath a confident answer. We notice which task gives a colleague energy and which one makes every sentence heavy. We catch our own irritation before it hardens into a verdict. Close attention is not cold inspection; at its best, it is a form of hospitality. It gives reality enough room to arrive before we arrange it. The rain cup will dry by afternoon. The beetle will vanish into grass. But the trained eye keeps a trace of that small country, and the trained voice speaks with more precision because it has learned to look twice.",
+        "coaching": {
+          "en": "Use a warm, human tone indoors. Stress hospitality, reality, and look twice without overplaying them.",
+          "zh": "转到室内生活时用温暖的人情味。自然重读 hospitality、reality 和 look twice。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "hollow",
+      "meaning": {
+        "en": "a small low or empty place",
+        "zh": "凹处；低洼或空陷的地方"
+      },
+      "use": {
+        "en": "Rain collected in a hollow beside the path.",
+        "zh": "雨水积在小路旁的凹处。"
+      }
+    },
+    {
+      "term": "constellation",
+      "meaning": {
+        "en": "a group that forms a noticeable pattern",
+        "zh": "星座般的组合；形成图案的一组事物"
+      },
+      "use": {
+        "en": "Lights formed a constellation across the harbor.",
+        "zh": "灯光在港湾上连成一片星座。"
+      }
+    },
+    {
+      "term": "unhurried",
+      "meaning": {
+        "en": "calm and not rushed",
+        "zh": "从容的；不匆忙的"
+      },
+      "use": {
+        "en": "She gave the question an unhurried answer.",
+        "zh": "她从容地回答了这个问题。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "aware of the limits of one’s knowledge",
+        "zh": "谦逊的；知道自身认知有限的"
+      },
+      "use": {
+        "en": "The evidence made us more modest about our theory.",
+        "zh": "证据让我们对自己的理论更加谦逊。"
+      }
+    },
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "a firm judgment or decision",
+        "zh": "定论；明确的判断或决定"
+      },
+      "use": {
+        "en": "Do not turn one mistake into a verdict.",
+        "zh": "不要把一次错误变成定论。"
+      }
+    },
+    {
+      "term": "hospitality",
+      "meaning": {
+        "en": "a generous welcome that makes room for others",
+        "zh": "好客；慷慨接纳并为他者留出空间"
+      },
+      "use": {
+        "en": "Good listening is a form of hospitality.",
+        "zh": "善于倾听是一种好客。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in bent leaf, dark soil, and trained voice.",
+      "zh": "清楚读出 bent leaf、dark soil 和 trained voice 中的词尾辅音。"
+    },
+    {
+      "en": "Link waiting at the height smoothly without swallowing the stressed words.",
+      "zh": "流畅连读 waiting at the height，同时保留重读词。"
+    },
+    {
+      "en": "Build the verb list—drifting, fastening, dissolving, emerging—with four even beats.",
+      "zh": "用四个均匀节拍读出 drifting、fastening、dissolving、emerging。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with the alert calm of a field observer describing what is truly there.",
+      "zh": "跟读时保持田野观察者般警醒而安静的状态，只描述真正存在之物。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the images clear and spacious.",
+        "zh": "第一遍：让画面清晰而有空间。"
+      },
+      {
+        "en": "Pass two: sharpen every contrast and active verb.",
+        "zh": "第二遍：突出每组对比和主动动词。"
+      },
+      {
+        "en": "Pass three: carry scientific precision into a warm human voice.",
+        "zh": "第三遍：把科学的准确带入温暖的人声。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What ordinary place becomes richer when you lower your gaze?",
+      "zh": "当你俯下目光，哪个寻常之地会变得更加丰富？"
+    },
+    {
+      "en": "Which quick label in your life deserves a second look?",
+      "zh": "你生活中的哪个仓促标签值得再看一眼？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-small-world-teach-you/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-small-world-teach-you/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-small-world-teach-you/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-small-world-teach-you/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-small-world-teach-you/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-small-world-teach-you/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-small-world-teach-you/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-small-world-teach-you/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-small-world-teach-you/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-small-world-teach-you/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-small-world-teach-you/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-small-world-teach-you/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-small-world-teach-you/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-small-world-teach-you/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-small-world-teach-you/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-small-world-teach-you/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-small-world-teach-you/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-small-world-teach-you/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-small-world-teach-you/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-small-world-teach-you/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-small-world-teach-you/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-small-world-teach-you/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-small-world-teach-you/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-small-world-teach-you/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-small-world-teach-you/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-small-world-teach-you/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-small-world-teach-you/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-small-world-teach-you/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-small-world-teach-you/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-small-world-teach-you/clips/sources_0.mp3"
+    }
+  }
+}

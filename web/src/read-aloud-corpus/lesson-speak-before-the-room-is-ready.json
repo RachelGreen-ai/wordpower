@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "speak-before-the-room-is-ready",
+  "title": {
+    "en": "Speak Before the Room Is Ready",
+    "zh": "在全场准备好之前开口"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral courage, leadership, and giving a clear voice to difficult truth.",
+    "zh": "一篇原创美文：关于道德勇气、领导力，以及用清晰的声音说出艰难真相。"
+  },
+  "tags": [
+    "Courage",
+    "Leadership",
+    "Voice",
+    "Justice",
+    "Integrity"
+  ],
+  "sources": [
+    {
+      "title": "Narrative of the Life of Frederick Douglass",
+      "author": "Frederick Douglass",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/23",
+      "note": {
+        "en": "Public-domain inspiration on literacy, freedom, and moral courage; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于读写、自由与道德勇气的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded courage. Keep the voice clear rather than loud, and let conviction grow from sentence to sentence.",
+    "zh": "用脚踏实地的勇气朗读。声音要清晰而非高亢，让确信逐句增长。"
+  },
+  "passage": {
+    "title": {
+      "en": "The First Honest Sentence",
+      "zh": "第一句诚实的话"
+    },
+    "intro": {
+      "en": "This original passage considers the moment when responsible speech must begin before certainty or approval arrives.",
+      "zh": "这篇原创文章思考一个时刻：负责任的表达必须在确定与赞同到来之前开始。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Hear the Missing Sentence",
+          "zh": "1. 听见那句缺席的话"
+        },
+        "text": "Every room has sentences that arrive easily. We praise the schedule, repeat the familiar reason, and thank the people already thanked. Then there is the missing sentence. It waits beneath the polished conversation: the deadline is harming the work; the quiet person has been ignored; the rule is being applied unfairly. Most of us can hear it. We also hear the chair scrape, the breath pause, the imagined reply. Courage begins in that narrow interval. It is not the absence of social fear. It is the decision that a shared reality matters more than a smooth minute.",
+        "coaching": {
+          "en": "Keep the opening observant, then make each example more definite. Pause fully before Courage begins.",
+          "zh": "开头保持观察感，随后让每个例子更加明确。在 Courage begins 前完整停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Give Truth a Useful Shape",
+          "zh": "2. 让真相具有可用的形状"
+        },
+        "text": "An honest sentence can still be careless. If it arrives wrapped in contempt, people defend their dignity before they can examine the claim. Responsible candor has a useful shape. Name what you observed. Explain what it affects. Offer the next question without pretending to own the only answer. Instead of saying, Nobody here listens, try, We have heard three proposals from one side; what are we missing? This language does not weaken the truth. It gives the truth a door. The aim is not to display bravery but to make brave attention possible for everyone else.",
+        "coaching": {
+          "en": "Contrast the two example sentences sharply. Stress useful shape, door, and everyone else.",
+          "zh": "鲜明对比两句示例。自然重读 useful shape、door 和 everyone else。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Accept the Unfinished Echo",
+          "zh": "3. 接受尚未结束的回声"
+        },
+        "text": "You may speak well and still receive silence. Someone may change the subject. A good question may be answered badly today and honestly next week. Leadership cannot demand immediate proof that courage was worthwhile. Its work is to place a sound in the room that others can recognize when they are ready. After speaking, remain teachable. Correct what you overstated. Listen for facts that complicate your view. But do not confuse humility with retreat. The first honest sentence is rarely the whole conversation. It is a bell across fog: not the destination, only a clear direction by which people can begin to move.",
+        "coaching": {
+          "en": "Let the first lines carry uncertainty without apology. Finish the bell image with calm resonance.",
+          "zh": "前几句要带着不确定，却不要显得抱歉。用平静而有回响的声音完成钟声意象。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "polished",
+      "meaning": {
+        "en": "smooth and carefully presented",
+        "zh": "精心修饰的；流畅而讲究的"
+      },
+      "use": {
+        "en": "The polished report avoided the central problem.",
+        "zh": "这份精心修饰的报告避开了核心问题。"
+      }
+    },
+    {
+      "term": "interval",
+      "meaning": {
+        "en": "a short period or space between things",
+        "zh": "间隙；事物之间的一小段时间或空间"
+      },
+      "use": {
+        "en": "There was a brief interval before she replied.",
+        "zh": "她回答前有一个短暂的停顿。"
+      }
+    },
+    {
+      "term": "contempt",
+      "meaning": {
+        "en": "the feeling that someone is beneath respect",
+        "zh": "轻蔑；认为某人不值得尊重"
+      },
+      "use": {
+        "en": "Disagreement does not require contempt.",
+        "zh": "分歧并不需要轻蔑。"
+      }
+    },
+    {
+      "term": "candor",
+      "meaning": {
+        "en": "honest and direct expression",
+        "zh": "坦率；诚实直接的表达"
+      },
+      "use": {
+        "en": "Her candor helped the team change course.",
+        "zh": "她的坦率帮助团队改变了方向。"
+      }
+    },
+    {
+      "term": "overstate",
+      "meaning": {
+        "en": "to describe something as stronger than it is",
+        "zh": "夸大；把事情说得比实际更严重"
+      },
+      "use": {
+        "en": "Do not overstate the evidence.",
+        "zh": "不要夸大证据。"
+      }
+    },
+    {
+      "term": "retreat",
+      "meaning": {
+        "en": "a movement away from a difficult position",
+        "zh": "退却；从困难立场上后退"
+      },
+      "use": {
+        "en": "A thoughtful correction is not a retreat.",
+        "zh": "深思熟虑的纠正并不是退却。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use firm final consonants in shared fact, smooth minute, and clear direction.",
+      "zh": "清楚读出 shared fact、smooth minute 和 clear direction 中的词尾辅音。"
+    },
+    {
+      "en": "Pause around the colon before each difficult truth so the examples land cleanly.",
+      "zh": "在引出艰难真相的冒号处停顿，让例子清楚落下。"
+    },
+    {
+      "en": "Keep courage and candor distinct: courage begins with a K sound; candor with a softer K and open vowel.",
+      "zh": "区分 courage 与 candor：两者都以 K 音起始，但后续元音不同。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a leader whose steadiness makes room for truth rather than performance.",
+      "zh": "跟读时，想象自己是一位以沉稳为真相留出空间、而非追求表演的领导者。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: hear the unspoken tension beneath the calm surface.",
+        "zh": "第一遍：听见平静表面下未说出口的张力。"
+      },
+      {
+        "en": "Pass two: make each practical sentence precise and usable.",
+        "zh": "第二遍：让每个实用句子准确而可用。"
+      },
+      {
+        "en": "Pass three: end with courage that resonates instead of shouts.",
+        "zh": "第三遍：用有回响而不喧喊的勇气收束。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What missing sentence does one of your rooms need?",
+      "zh": "你所在的某个空间里，缺少的是哪一句话？"
+    },
+    {
+      "en": "How could you give that truth a useful, respectful shape?",
+      "zh": "你怎样能为这个真相赋予一种有用且尊重他人的表达形式？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/speak-before-the-room-is-ready/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/speak-before-the-room-is-ready/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/speak-before-the-room-is-ready/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/speak-before-the-room-is-ready/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/speak-before-the-room-is-ready/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/speak-before-the-room-is-ready/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/speak-before-the-room-is-ready/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/speak-before-the-room-is-ready/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/speak-before-the-room-is-ready/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/speak-before-the-room-is-ready/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/speak-before-the-room-is-ready/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/speak-before-the-room-is-ready/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/speak-before-the-room-is-ready/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/speak-before-the-room-is-ready/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/speak-before-the-room-is-ready/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/speak-before-the-room-is-ready/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/speak-before-the-room-is-ready/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/speak-before-the-room-is-ready/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/speak-before-the-room-is-ready/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/speak-before-the-room-is-ready/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/speak-before-the-room-is-ready/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/speak-before-the-room-is-ready/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/speak-before-the-room-is-ready/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/speak-before-the-room-is-ready/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/speak-before-the-room-is-ready/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/speak-before-the-room-is-ready/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/speak-before-the-room-is-ready/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/speak-before-the-room-is-ready/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/speak-before-the-room-is-ready/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/speak-before-the-room-is-ready/clips/sources_0.mp3"
+    }
+  }
+}

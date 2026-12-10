@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "build-the-hand-that-builds-the-work",
+  "title": {
+    "en": "Build the Hand That Builds the Work",
+    "zh": "先练就那双成事的手"
+  },
+  "subtitle": {
+    "en": "An original reflection on learning, career, and becoming reliable through deliberate practice.",
+    "zh": "一篇原创美文：关于学习、职业，以及如何通过刻意练习成为可靠的人。"
+  },
+  "tags": [
+    "Learning",
+    "Career",
+    "Craft",
+    "Practice",
+    "Self-Trust"
+  ],
+  "sources": [
+    {
+      "title": "Self-Help; with Illustrations of Character and Conduct",
+      "author": "Samuel Smiles",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/935",
+      "note": {
+        "en": "Public-domain inspiration on character, work, and self-directed improvement; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于品格、工作与自主成长的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical warmth. Let the concrete actions feel steady, and allow confidence to emerge without boasting.",
+    "zh": "用务实而温暖的语气朗读。让具体行动显得稳健，让自信自然生长而不夸耀。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Workshop Inside the Day",
+      "zh": "一天之中的工坊"
+    },
+    "intro": {
+      "en": "This original passage explores how self-trust grows from small promises kept in the practice of a craft.",
+      "zh": "这篇原创文章探讨自我信任如何从技艺练习中一次次兑现的小承诺里生长。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Practice Below the Applause Line",
+          "zh": "1. 在掌声线以下练习"
+        },
+        "text": "Most useful learning happens below the applause line. No one sees the analyst rename a confusing column, the teacher rewrite one question, or the carpenter sharpen a blade before the shop opens. These acts look too small to announce, yet they change the quality of everything that follows. A career is not built only from visible opportunities. It is also built from private standards: how carefully you prepare when praise is unlikely, how quickly you admit a gap, how faithfully you finish the last ten percent. Quiet practice is where ambition learns to become dependable.",
+        "coaching": {
+          "en": "Keep the examples light and exact. Slow down for the three private standards, then land firmly on dependable.",
+          "zh": "例子读得轻巧而准确。三项 private standards 放慢，最后坚定落在 dependable。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Task Small Enough to Repeat",
+          "zh": "2. 把任务缩小到可以重复"
+        },
+        "text": "We often design practice for our most energetic future self. The plan is heroic, the calendar beautiful, and the second day impossible. Better training begins with a unit that can survive an ordinary Tuesday. Explain one idea without notes. Repair one weak paragraph. Ask for one piece of specific feedback. Repetition is not glamorous, but it gives the nervous system evidence. The hand becomes less hesitant; the eye notices errors sooner; the voice finds the direct sentence. What once required courage becomes a sequence. Then courage is free to meet a harder edge.",
+        "coaching": {
+          "en": "Give the short practice instructions an even pulse. Contrast heroic with ordinary Tuesday using gentle humor.",
+          "zh": "用均匀节奏读出简短的练习指令。以温和幽默对比 heroic 和 ordinary Tuesday。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Trust the Evidence You Have Earned",
+          "zh": "3. 相信你亲手赢得的证据"
+        },
+        "text": "Self-trust is sometimes described as a feeling we must summon before beginning. In durable work, it often arrives afterward. You promised to return to the problem, and you returned. You said you would ask the awkward question, and you asked it. You made an error, repaired it, and recorded what it taught you. These are receipts the mind can believe. They do not prove that the next task will be easy. They prove that difficulty will meet someone who knows how to stay. Build the hand patiently, and when opportunity finally places weight in it, the hand will not need a speech. It will know what to do.",
+        "coaching": {
+          "en": "Let each repeated You statement add quiet authority. Finish the final two sentences simply, without triumph.",
+          "zh": "让每个重复的 You 句式逐步增加安静的力量。最后两句朴素收束，不要读成凯旋。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "reliable",
+      "meaning": {
+        "en": "consistently able to be trusted",
+        "zh": "可靠的；能够持续被信任的"
+      },
+      "use": {
+        "en": "A reliable process matters more than a lucky result.",
+        "zh": "可靠的过程比偶然的结果更重要。"
+      }
+    },
+    {
+      "term": "standard",
+      "meaning": {
+        "en": "a level of quality used to guide work",
+        "zh": "标准；用来指导工作的质量水平"
+      },
+      "use": {
+        "en": "She kept the same standard when no one was watching.",
+        "zh": "即使无人注视，她也保持同样的标准。"
+      }
+    },
+    {
+      "term": "dependable",
+      "meaning": {
+        "en": "worthy of trust because of steady behavior",
+        "zh": "可信赖的；因表现稳定而值得信任的"
+      },
+      "use": {
+        "en": "He became a dependable partner under pressure.",
+        "zh": "他在压力下成了可靠的伙伴。"
+      }
+    },
+    {
+      "term": "glamorous",
+      "meaning": {
+        "en": "exciting and attractive in an obvious way",
+        "zh": "光鲜迷人的；显得刺激而有吸引力的"
+      },
+      "use": {
+        "en": "The solution was useful, not glamorous.",
+        "zh": "这个解决办法很实用，却并不光鲜。"
+      }
+    },
+    {
+      "term": "hesitant",
+      "meaning": {
+        "en": "slow to act because of uncertainty",
+        "zh": "犹豫的；因不确定而迟迟不行动的"
+      },
+      "use": {
+        "en": "My first explanation sounded hesitant.",
+        "zh": "我的第一次解释听起来有些犹豫。"
+      }
+    },
+    {
+      "term": "durable",
+      "meaning": {
+        "en": "able to remain useful or strong over time",
+        "zh": "持久的；能够长期保持效用或力量的"
+      },
+      "use": {
+        "en": "Durable confidence grows from evidence.",
+        "zh": "持久的自信从证据中生长。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Release final consonants in last ten percent, weak paragraph, and direct sentence.",
+      "zh": "清楚释放 last ten percent、weak paragraph 和 direct sentence 的词尾辅音。"
+    },
+    {
+      "en": "Keep the repeated how phrases parallel, with the main stress landing on the action words.",
+      "zh": "平行读出重复的 how 短语，把主要重音落在行动词上。"
+    },
+    {
+      "en": "In You promised, and you returned, reduce and you naturally while keeping returned strong.",
+      "zh": "在 You promised, and you returned 中自然弱读 and you，同时重读 returned。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow like a craftsperson who trusts repetition more than display.",
+      "zh": "跟读时，像一位更信任重复练习而非外在表演的手艺人。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every concrete action easy to picture.",
+        "zh": "第一遍：让每个具体行动都容易想象。"
+      },
+      {
+        "en": "Pass two: keep the repeated structures balanced and steady.",
+        "zh": "第二遍：让重复句式保持平衡和稳定。"
+      },
+      {
+        "en": "Pass three: let earned confidence settle into the final line.",
+        "zh": "第三遍：让赢得的自信沉入最后一句。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which invisible standard most improves the quality of your work?",
+      "zh": "哪一条看不见的标准最能提升你的工作质量？"
+    },
+    {
+      "en": "What practice unit is small enough to survive an ordinary Tuesday?",
+      "zh": "哪一个练习单元足够小，能在普通的星期二坚持下来？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/build-the-hand-that-builds-the-work/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/build-the-hand-that-builds-the-work/clips/sources_0.mp3"
+    }
+  }
+}
