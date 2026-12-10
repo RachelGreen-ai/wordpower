@@ -61,6 +61,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Answer After the Room Gets Quiet](https://wordpower-seven.vercel.app/read-aloud/answer-after-the-room-gets-quiet): An original reflection on composure, difficult conversations, and choosing a voice that can carry the truth.
 - [Answer with Room](https://wordpower-seven.vercel.app/read-aloud/answer-with-room): An original reflection on keeping dignity and clarity inside a difficult conversation.
 - [Ask the Apprenticeship Question](https://wordpower-seven.vercel.app/read-aloud/ask-the-apprenticeship-question): An original reflection on career learning, useful work, and the courage to begin below mastery.
+- [Ask the Candle Better Questions](https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-better-questions): An original reflection on scientific attention, patient observation, and the courage to revise an explanation.
 - [Ask the Candle Why](https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-why): An original reflection on scientific curiosity, patient questions, and the wonder hidden in ordinary things.
 - [Ask the Experiment](https://wordpower-seven.vercel.app/read-aloud/ask-the-experiment): An original reflection on learning, intellectual humility, and the courage to test a cherished idea.
 - [Ask the Ordinary Thing Again](https://wordpower-seven.vercel.app/read-aloud/ask-the-ordinary-thing-again): An original reflection on scientific wonder, disciplined questions, and the hidden depth of familiar things.
@@ -113,6 +114,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Follow the Smallest Change](https://wordpower-seven.vercel.app/read-aloud/follow-the-smallest-change): An original reflection on scientific attention, patient wonder, and the art of asking the next exact question.
 - [Freedom Needs an Inner Home.](https://wordpower-seven.vercel.app/read-aloud/freedom-needs-inner-home): A Fromm-inspired reflective passage on why freedom can feel frightening unless the self has somewhere to stand.
 - [Give Conviction a Listening Ear](https://wordpower-seven.vercel.app/read-aloud/give-conviction-a-listening-ear): An original reflection on principled speech, intellectual courage, and disagreement without domination.
+- [Give Courage a Small Job](https://wordpower-seven.vercel.app/read-aloud/give-courage-a-small-job): An original reflection on practical courage, useful leadership, and beginning before confidence arrives.
 - [Give the Child a Real Task](https://wordpower-seven.vercel.app/read-aloud/give-the-child-a-real-task): An original reflection on trust, capable hands, and the dignity of contributing to family life.
 - [Give the Day a Clean Ending](https://wordpower-seven.vercel.app/read-aloud/give-the-day-a-clean-ending): An original reflection on evening attention, honest closure, and the quiet art of beginning again.
 - [Give the Idea a Smaller Room](https://wordpower-seven.vercel.app/read-aloud/give-the-idea-a-smaller-room): An original reflection on how creative limits can turn hesitation into invention.
@@ -277,6 +279,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Rehearse Courage in Small Rooms](https://wordpower-seven.vercel.app/read-aloud/rehearse-courage-in-small-rooms): An original reflection on moral courage as a practice built before the decisive moment arrives.
 - [Repair Before You Explain](https://wordpower-seven.vercel.app/read-aloud/repair-before-you-explain): An original reflection on calm accountability, apology, and restoring trust after harm.
 - [Say the Name Again](https://wordpower-seven.vercel.app/read-aloud/say-the-name-again): An original reflection on names, attentive pronunciation, and the everyday dignity of trying again.
+- [See the Person Before the Story](https://wordpower-seven.vercel.app/read-aloud/see-the-person-before-the-story): An original reflection on moral imagination, quiet community, and the stories we assign to strangers.
 - [Self-Trust Is an Inner Compass.](https://wordpower-seven.vercel.app/read-aloud/self-trust-inner-compass): A reflective passage for practicing thoughtful pacing, self-reliance vocabulary, and a more mature speaking presence.
 - [Set an Extra Place at the Table](https://wordpower-seven.vercel.app/read-aloud/set-an-extra-place-at-the-table): An original reflection on moral imagination, unseen lives, and decisions widened by human presence.
 - [Set One More Place](https://wordpower-seven.vercel.app/read-aloud/set-one-more-place): An original reflection on hospitality, belonging, and the small civic art of making room.

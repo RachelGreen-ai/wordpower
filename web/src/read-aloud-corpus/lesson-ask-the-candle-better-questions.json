@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "ask-the-candle-better-questions",
+  "title": {
+    "en": "Ask the Candle Better Questions",
+    "zh": "向烛光提出更好的问题"
+  },
+  "subtitle": {
+    "en": "An original reflection on scientific attention, patient observation, and the courage to revise an explanation.",
+    "zh": "一篇原创美文：关于科学的专注、耐心观察，以及修正解释的勇气。"
+  },
+  "tags": [
+    "Science",
+    "Attention",
+    "Curiosity",
+    "Learning",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "Public-domain inspiration on learning science through close observation; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中以细致观察学习科学的方法；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert wonder. Let each question sound precise, generous, and genuinely open to surprise.",
+    "zh": "带着清醒的惊奇朗读。让每个问题都显得精准、从容，并真正愿意接受意外。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Discipline of Wonder",
+      "zh": "惊奇的纪律"
+    },
+    "intro": {
+      "en": "This original passage explores how ordinary things become teachers when attention grows more exact.",
+      "zh": "这篇原创文章探讨：当注意力变得更精准时，寻常事物如何成为老师。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Stay After the First Answer",
+          "zh": "1. 在第一个答案之后多停一会儿"
+        },
+        "text": "A candle seems simple until we give it more than a glance. There is a wick, a small pool of wax, a flame leaning whenever the air moves. We say, “It burns,” and the sentence feels complete. Yet the useful question begins where the quick answer ends. Why does the wax climb? Why is the flame blue near its base and gold above? What invisible traffic passes through that bright shape? Close attention does not make the familiar less beautiful. It gives beauty a structure. The object remains ordinary, but our looking becomes capable of surprise.",
+        "coaching": {
+          "en": "Begin plainly, then let the three questions widen the sense of wonder. Land firmly on capable of surprise.",
+          "zh": "开头要朴素；三个问题逐步扩大惊奇感。最后 capable of surprise 要落得坚定。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Let Evidence Interrupt You",
+          "zh": "2. 让证据打断你"
+        },
+        "text": "Observation becomes science when it is allowed to correct the observer. Suppose we expect smoke, but a clean glass held briefly above the flame gathers clear drops. The result is not an insult to our intelligence. It is an invitation to improve the question. We repeat the test, change one condition, and describe only what we can defend. This habit matters far beyond a laboratory. In a meeting, a classroom, or a difficult conversation, evidence may arrive in a form we did not request. A mature mind does not confuse consistency with honesty. It can say, “That detail changes my explanation,” and become more trustworthy, not less.",
+        "coaching": {
+          "en": "Keep the experiment concrete. Give the quoted sentence calm confidence, without apology.",
+          "zh": "把实验细节读得具体。引语要平静自信，不带歉意。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Carry the Method Home",
+          "zh": "3. 把方法带回日常"
+        },
+        "text": "The deepest lesson of a demonstration is not a collection of facts. It is a manner of meeting the world. Look before naming. Separate what happened from what you expected. Prefer a small accurate claim to a grand careless one. Then remain curious about what the claim cannot yet explain. Such discipline does not drain life of mystery; it protects mystery from vagueness. Tonight, notice one common thing: steam on a lid, dust turning in a sunbeam, the delayed echo of a closing door. Ask one question you cannot answer immediately. Wonder becomes a voice when patience gives it grammar.",
+        "coaching": {
+          "en": "Use measured rhythm for the method. Slow down through the final images and end with quiet brightness.",
+          "zh": "方法部分用有分寸的节奏。最后几幅画面放慢，并以安静明亮的声音收束。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "glance",
+      "meaning": {
+        "en": "a quick look",
+        "zh": "一瞥；快速的一眼"
+      },
+      "use": {
+        "en": "Give the chart more than a glance.",
+        "zh": "别只匆匆看一眼这张图表。"
+      }
+    },
+    {
+      "term": "wick",
+      "meaning": {
+        "en": "the cord inside a candle that carries fuel to the flame",
+        "zh": "烛芯；把燃料送到火焰的细绳"
+      },
+      "use": {
+        "en": "The wick bent toward the open window.",
+        "zh": "烛芯朝着开着的窗户弯去。"
+      }
+    },
+    {
+      "term": "precise",
+      "meaning": {
+        "en": "exact and carefully expressed",
+        "zh": "精确的；表达严谨的"
+      },
+      "use": {
+        "en": "A precise question improved the discussion.",
+        "zh": "一个精准的问题改善了讨论。"
+      }
+    },
+    {
+      "term": "interrupt",
+      "meaning": {
+        "en": "to break into the course of something",
+        "zh": "打断；中止某事的进程"
+      },
+      "use": {
+        "en": "Let the new evidence interrupt your assumption.",
+        "zh": "让新证据打断你的假设。"
+      }
+    },
+    {
+      "term": "defend",
+      "meaning": {
+        "en": "to support with sound reasons or evidence",
+        "zh": "用充分理由或证据支持"
+      },
+      "use": {
+        "en": "Make only the claim you can defend.",
+        "zh": "只提出你能够用证据支持的主张。"
+      }
+    },
+    {
+      "term": "vagueness",
+      "meaning": {
+        "en": "a lack of clear detail or meaning",
+        "zh": "含糊；缺少清晰细节或意义"
+      },
+      "use": {
+        "en": "Mystery is not the same as vagueness.",
+        "zh": "神秘并不等于含糊。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in wick, fact, and defend.",
+      "zh": "清楚读出 wick、fact 和 defend 的词尾辅音。"
+    },
+    {
+      "en": "Use rising intonation for the candle questions, then settle into each observation.",
+      "zh": "烛光问题使用升调，随后在每项观察中回落。"
+    },
+    {
+      "en": "Stress small accurate claim and grand careless one to sharpen the contrast.",
+      "zh": "重读 small accurate claim 和 grand careless one，读出鲜明对比。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a patient scientist inviting a listener to see an ordinary object anew.",
+      "zh": "跟读时，想象自己是一位耐心的科学家，邀请听者重新观看寻常事物。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every physical detail easy to picture.",
+        "zh": "第一遍：让每个物理细节都容易想象。"
+      },
+      {
+        "en": "Pass two: let evidence change the emotional direction.",
+        "zh": "第二遍：让证据改变情绪的方向。"
+      },
+      {
+        "en": "Pass three: finish with disciplined wonder, not drama.",
+        "zh": "第三遍：以有纪律的惊奇收束，不要戏剧化。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What ordinary object could reward ten minutes of exact attention?",
+      "zh": "哪件寻常之物值得你用十分钟精准观察？"
+    },
+    {
+      "en": "When did one detail last improve an explanation you believed?",
+      "zh": "最近哪一个细节曾改进你原本相信的解释？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/ask-the-candle-better-questions/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/ask-the-candle-better-questions/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/ask-the-candle-better-questions/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/ask-the-candle-better-questions/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/ask-the-candle-better-questions/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/ask-the-candle-better-questions/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/ask-the-candle-better-questions/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/ask-the-candle-better-questions/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/ask-the-candle-better-questions/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/ask-the-candle-better-questions/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/ask-the-candle-better-questions/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/ask-the-candle-better-questions/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/ask-the-candle-better-questions/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/ask-the-candle-better-questions/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/ask-the-candle-better-questions/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/ask-the-candle-better-questions/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/ask-the-candle-better-questions/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/ask-the-candle-better-questions/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/ask-the-candle-better-questions/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/ask-the-candle-better-questions/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/ask-the-candle-better-questions/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/ask-the-candle-better-questions/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/ask-the-candle-better-questions/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/ask-the-candle-better-questions/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/ask-the-candle-better-questions/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/ask-the-candle-better-questions/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/ask-the-candle-better-questions/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/ask-the-candle-better-questions/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/ask-the-candle-better-questions/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/ask-the-candle-better-questions/clips/sources_0.mp3"
+    }
+  }
+}

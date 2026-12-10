@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "see-the-person-before-the-story",
+  "title": {
+    "en": "See the Person Before the Story",
+    "zh": "先看见人，再下结论"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, quiet community, and the stories we assign to strangers.",
+    "zh": "一篇原创美文：关于道德想象力、安静的共同体，以及我们加在陌生人身上的故事。"
+  },
+  "tags": [
+    "Empathy",
+    "Community",
+    "Imagination",
+    "Character",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Silas Marner",
+      "author": "George Eliot",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/550",
+      "note": {
+        "en": "Public-domain inspiration on isolation, community, and renewed trust; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于孤独、共同体与重建信任的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with humane curiosity. Avoid pity; let the voice offer dignity, patience, and room for revision.",
+    "zh": "带着有人情味的好奇朗读。不要怜悯；声音里要有尊严、耐心，以及修正判断的余地。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Story We Do Not Know",
+      "zh": "我们尚不知道的故事"
+    },
+    "intro": {
+      "en": "This original passage asks how a community changes when certainty about other people softens into attention.",
+      "zh": "这篇原创文章追问：当我们对他人的武断确信转化为关注时，共同体会如何改变。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Fast Biography",
+          "zh": "1. 那篇写得太快的传记"
+        },
+        "text": "We write small biographies of strangers without noticing the pen in our hand. The man who never joins lunch is unfriendly. The mother who arrives late is careless. The new colleague who speaks little has nothing to add. A few visible facts become a whole interior life. The story is efficient, and efficiency feels like understanding. But a person is not the explanation that first saves us time. Behind one closed expression may be grief, concentration, shyness, or simply a difficult morning. Moral imagination begins with a modest sentence: I may not yet know what I am seeing.",
+        "coaching": {
+          "en": "Read the quick judgments lightly but clearly. Slow down for the modest sentence and leave space around it.",
+          "zh": "几项快速判断读得轻一些，但要清楚。读到那句谦逊的话时放慢，并在前后留白。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Offer a Low Doorway",
+          "zh": "2. 提供一道低门槛的入口"
+        },
+        "text": "Understanding does not require an invasion of privacy. We do not need to demand a confession from everyone who seems distant. Often the kinder act is smaller: keep a seat open, explain the local custom, send the notes without making a ceremony of generosity. A low doorway allows a person to enter without first proving need. It also protects dignity, because the welcome is ordinary rather than charitable. Communities are shaped by such quiet architecture. A repeated greeting, a name pronounced carefully, a question asked without pressure—these are small structures in which trust can begin to live.",
+        "coaching": {
+          "en": "Keep the gestures understated. Let low doorway and quiet architecture carry gentle emphasis.",
+          "zh": "这些举动要读得克制。轻轻重读 low doorway 和 quiet architecture。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Revise the Story Together",
+          "zh": "3. 一起修正故事"
+        },
+        "text": "Sometimes the stranger becomes familiar, and our first account proves embarrassingly thin. This discovery should not make us suspicious of imagination; it should make imagination more responsible. We can replace invention with attention. Ask, listen, and allow the answer to be more complicated than the question. We can also offer ourselves the same mercy. No one should be imprisoned inside a single bad season or one awkward entrance. A humane community remembers, but it does not freeze. It leaves room for apology, changed habits, and unexpected usefulness. To see a person clearly is not to finish their story. It is to stop pretending that we already have.",
+        "coaching": {
+          "en": "Build warmth without sentimentality. Give the final two sentences spacious moral clarity.",
+          "zh": "逐步增加温度，但不要煽情。最后两句要读出宽阔而清醒的道德力量。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "assign",
+      "meaning": {
+        "en": "to give someone a role, meaning, or category",
+        "zh": "赋予；把角色、意义或类别加在某人身上"
+      },
+      "use": {
+        "en": "Do not assign a motive too quickly.",
+        "zh": "不要太快给别人安上某种动机。"
+      }
+    },
+    {
+      "term": "interior",
+      "meaning": {
+        "en": "the private inner part of a person's life",
+        "zh": "内在的；一个人私密的内心生活"
+      },
+      "use": {
+        "en": "A résumé cannot show an interior life.",
+        "zh": "简历无法呈现一个人的内心生活。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "limited and careful rather than sweeping",
+        "zh": "审慎的；有限而不武断的"
+      },
+      "use": {
+        "en": "Begin with a modest explanation.",
+        "zh": "先从一个审慎的解释开始。"
+      }
+    },
+    {
+      "term": "invasion",
+      "meaning": {
+        "en": "an unwelcome intrusion into someone's space or privacy",
+        "zh": "侵犯；不受欢迎地闯入他人空间或隐私"
+      },
+      "use": {
+        "en": "Concern should not become an invasion.",
+        "zh": "关心不应变成侵犯。"
+      }
+    },
+    {
+      "term": "understated",
+      "meaning": {
+        "en": "quiet and restrained in expression",
+        "zh": "克制的；表达安静而不过度"
+      },
+      "use": {
+        "en": "Her welcome was understated but sincere.",
+        "zh": "她的欢迎很克制，却很真诚。"
+      }
+    },
+    {
+      "term": "humane",
+      "meaning": {
+        "en": "showing compassion and respect for dignity",
+        "zh": "仁厚的；体现同情与尊严的"
+      },
+      "use": {
+        "en": "We need a more humane policy.",
+        "zh": "我们需要一项更有人情味的政策。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link the words smoothly in may not yet know and without first proving need.",
+      "zh": "顺畅连读 may not yet know 和 without first proving need。"
+    },
+    {
+      "en": "Keep dignity, generosity, and community rhythmically clear without rushing the unstressed syllables.",
+      "zh": "清楚读出 dignity、generosity 和 community 的节奏，不要匆忙带过非重读音节。"
+    },
+    {
+      "en": "Stress not to finish and stop pretending in the final contrast.",
+      "zh": "在结尾对比中重读 not to finish 和 stop pretending。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a thoughtful neighbor whose curiosity protects another person's dignity.",
+      "zh": "跟读时，想象自己是一位体贴的邻居，用好奇心守护他人的尊严。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: expose the quick judgments without contempt.",
+        "zh": "第一遍：揭示快速判断，但不要带轻蔑。"
+      },
+      {
+        "en": "Pass two: make each welcoming gesture feel natural.",
+        "zh": "第二遍：让每个欢迎的举动都显得自然。"
+      },
+      {
+        "en": "Pass three: finish with mercy and clear boundaries.",
+        "zh": "第三遍：以宽厚和清晰的边界收束。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Whose fast biography might you need to revise?",
+      "zh": "你可能需要重写对谁的快速判断？"
+    },
+    {
+      "en": "What low doorway could make one group easier to enter?",
+      "zh": "你能提供怎样的低门槛，让某个群体更容易加入？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/see-the-person-before-the-story/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/see-the-person-before-the-story/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/see-the-person-before-the-story/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/see-the-person-before-the-story/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/see-the-person-before-the-story/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/see-the-person-before-the-story/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/see-the-person-before-the-story/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/see-the-person-before-the-story/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/see-the-person-before-the-story/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/see-the-person-before-the-story/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/see-the-person-before-the-story/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/see-the-person-before-the-story/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/see-the-person-before-the-story/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/see-the-person-before-the-story/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/see-the-person-before-the-story/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/see-the-person-before-the-story/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/see-the-person-before-the-story/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/see-the-person-before-the-story/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/see-the-person-before-the-story/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/see-the-person-before-the-story/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/see-the-person-before-the-story/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/see-the-person-before-the-story/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/see-the-person-before-the-story/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/see-the-person-before-the-story/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/see-the-person-before-the-story/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/see-the-person-before-the-story/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/see-the-person-before-the-story/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/see-the-person-before-the-story/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/see-the-person-before-the-story/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/see-the-person-before-the-story/clips/sources_0.mp3"
+    }
+  }
+}

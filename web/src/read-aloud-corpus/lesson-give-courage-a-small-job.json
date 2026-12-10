@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-courage-a-small-job",
+  "title": {
+    "en": "Give Courage a Small Job",
+    "zh": "给勇气一件小事去做"
+  },
+  "subtitle": {
+    "en": "An original reflection on practical courage, useful leadership, and beginning before confidence arrives.",
+    "zh": "一篇原创美文：关于务实的勇气、有用的领导力，以及在自信到来之前先行动。"
+  },
+  "tags": [
+    "Courage",
+    "Leadership",
+    "Action",
+    "Character",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Plutarch's Lives, Volume I",
+      "author": "Plutarch",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14033",
+      "note": {
+        "en": "Public-domain inspiration on character revealed through action; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中以行动显露品格的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded resolve. Let courage sound practical and companionable, never grand or reckless.",
+    "zh": "用踏实的决心朗读。让勇气听起来务实、可亲，而不是宏大或鲁莽。"
+  },
+  "passage": {
+    "title": {
+      "en": "Before Confidence Arrives",
+      "zh": "在自信到来之前"
+    },
+    "intro": {
+      "en": "This original passage finds courage in the next responsible action rather than in a heroic feeling.",
+      "zh": "这篇原创文章不在英雄式情绪中寻找勇气，而在下一步负责任的行动中寻找它。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Do Not Wait for the Trumpet",
+          "zh": "1. 不要等待号角"
+        },
+        "text": "We often imagine courage arriving with music: the chest lifts, doubt falls silent, and the right path shines. Real courage is usually less theatrical. The room is uncertain. Your hands remain cold. Someone still needs to make the call, admit the mistake, or ask the first clear question. Confidence may follow, but it is a poor requirement for beginning. Give courage a smaller job. Let it open the document, cross the hallway, or speak one honest sentence. A modest action gives the mind new evidence: fear is present, and movement is still possible.",
+        "coaching": {
+          "en": "Contrast the musical fantasy with the ordinary room. Make the final sentence steady and usable.",
+          "zh": "把带音乐的幻想与普通房间形成对比。最后一句要沉稳、实用。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make Yourself Useful",
+          "zh": "2. 让自己成为有用的人"
+        },
+        "text": "In a difficult moment, leadership begins by noticing what the situation requires, not what the ego wants to display. A frightened group does not need a performance of certainty. It needs someone to name what is known, what remains unclear, and what will happen next. Carry the extra chair. Write down the decision. Check on the quiet person after the meeting. Ask who has the missing information, and make it safe for them to speak. These actions seem small because they do not advertise themselves. Yet usefulness steadies a room. It turns courage from a private test of character into a form of service that other people can lean on.",
+        "coaching": {
+          "en": "Keep the practical list brisk and warm. Stress usefulness steadies a room without sounding heroic.",
+          "zh": "务实的行动清单要轻快而温暖。重读 usefulness steadies a room，但不要读出英雄腔。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Leave a Door for Revision",
+          "zh": "3. 为修正留一扇门"
+        },
+        "text": "Boldness without correction is only speed. Courageous people can choose and still remain teachable. They say, “Here is my best judgment with what we know now.” They set a time to review the decision. If the facts change, they change course without inventing a prettier history. This is not weakness. It is strength released from the burden of pretending to be flawless. The goal is not to become the person who never hesitates. Become the person whose hesitation can be examined, whose promise can be trusted, and whose next step makes the path safer for someone else.",
+        "coaching": {
+          "en": "Give the quoted sentence transparent authority. Build the final three clauses with calm momentum.",
+          "zh": "引语要有坦诚的权威感。最后三个分句用平静的推动力逐步展开。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "resolve",
+      "meaning": {
+        "en": "firm determination",
+        "zh": "决心；坚定的意志"
+      },
+      "use": {
+        "en": "She answered with quiet resolve.",
+        "zh": "她带着安静的决心回答。"
+      }
+    },
+    {
+      "term": "theatrical",
+      "meaning": {
+        "en": "dramatic in a way meant to attract attention",
+        "zh": "戏剧化的；意在吸引注意的"
+      },
+      "use": {
+        "en": "The solution was calm, not theatrical.",
+        "zh": "解决方式很冷静，并不戏剧化。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "limited in size but still useful",
+        "zh": "适度的；规模不大但仍有用的"
+      },
+      "use": {
+        "en": "Begin with one modest action.",
+        "zh": "从一个适度的小行动开始。"
+      }
+    },
+    {
+      "term": "steady",
+      "meaning": {
+        "en": "to make stable or calm",
+        "zh": "使稳定；使平静"
+      },
+      "use": {
+        "en": "A clear plan steadied the team.",
+        "zh": "清晰的计划让团队稳定下来。"
+      }
+    },
+    {
+      "term": "teachable",
+      "meaning": {
+        "en": "willing and able to learn or be corrected",
+        "zh": "愿意学习和接受纠正的"
+      },
+      "use": {
+        "en": "Strong leaders remain teachable.",
+        "zh": "优秀的领导者始终愿意学习。"
+      }
+    },
+    {
+      "term": "flawless",
+      "meaning": {
+        "en": "without any fault or imperfection",
+        "zh": "毫无瑕疵的；完美无缺的"
+      },
+      "use": {
+        "en": "Trust does not require a flawless record.",
+        "zh": "信任并不要求一份完美无缺的记录。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clean in strength, frightened, and trusted.",
+      "zh": "清楚读出 strength、frightened 和 trusted 中的辅音组合。"
+    },
+    {
+      "en": "Stress small job, clear question, and next step to keep courage concrete.",
+      "zh": "重读 small job、clear question 和 next step，让勇气保持具体。"
+    },
+    {
+      "en": "Pause after each item in what is known, what remains unclear, and what will happen next.",
+      "zh": "在 what is known、what remains unclear 和 what will happen next 各项之间停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a dependable leader who makes bravery feel possible for ordinary people.",
+      "zh": "跟读时，想象自己是一位可靠的领导者，让普通人也感到勇敢是可以做到的。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the opening honest about fear.",
+        "zh": "第一遍：开头要诚实面对恐惧。"
+      },
+      {
+        "en": "Pass two: make every useful action sound specific.",
+        "zh": "第二遍：让每个有用的行动都听起来具体。"
+      },
+      {
+        "en": "Pass three: end with responsibility, not triumph.",
+        "zh": "第三遍：以责任感而非胜利感收束。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What small job could courage do for you today?",
+      "zh": "今天，勇气可以替你完成哪一件小事？"
+    },
+    {
+      "en": "How could you make one uncertain room more useful and clear?",
+      "zh": "你如何让一个充满不确定的空间变得更有用、更清晰？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-courage-a-small-job/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-courage-a-small-job/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-courage-a-small-job/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-courage-a-small-job/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-courage-a-small-job/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/give-courage-a-small-job/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/give-courage-a-small-job/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-courage-a-small-job/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-courage-a-small-job/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-courage-a-small-job/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-courage-a-small-job/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-courage-a-small-job/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-courage-a-small-job/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-courage-a-small-job/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-courage-a-small-job/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-courage-a-small-job/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-courage-a-small-job/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-courage-a-small-job/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-courage-a-small-job/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-courage-a-small-job/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-courage-a-small-job/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-courage-a-small-job/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-courage-a-small-job/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-courage-a-small-job/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-courage-a-small-job/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-courage-a-small-job/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-courage-a-small-job/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-courage-a-small-job/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-courage-a-small-job/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-courage-a-small-job/clips/sources_0.mp3"
+    }
+  }
+}
