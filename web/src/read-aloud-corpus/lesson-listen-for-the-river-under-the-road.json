@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "listen-for-the-river-under-the-road",
+  "title": {
+    "en": "Listen for the River Under the Road",
+    "zh": "听见道路之下的河流"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, urban nature, and recovering a more patient way of seeing.",
+    "zh": "一篇原创美文：关于注意力、城市自然，以及重新找回更耐心的观看方式。"
+  },
+  "tags": [
+    "Nature",
+    "Attention",
+    "City",
+    "Observation",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Walden; or, Life in the Woods",
+      "author": "Henry David Thoreau",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "note": {
+        "en": "Public-domain inspiration on deliberate observation and the living world; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于专注观察与鲜活世界的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert calm. Let ordinary details become vivid without making them sound magical.",
+    "zh": "用警醒而平静的语气朗读。让日常细节变得鲜明，但不要故作神奇。"
+  },
+  "passage": {
+    "title": {
+      "en": "The City Has a Pulse You Can Hear",
+      "zh": "城市有一条可听见的脉搏"
+    },
+    "intro": {
+      "en": "This original passage invites us to notice how nature persists within the structures and schedules of a city.",
+      "zh": "这篇原创文章邀请我们留意：自然如何在城市的结构与日程之中继续生长。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin at the Gutter",
+          "zh": "1. 从排水沟开始"
+        },
+        "text": "After rain, the city speaks in a different register. Tires loosen a silver hiss from the road. Water gathers at the curb, carrying a maple seed, a receipt, and the brief reflection of a traffic light. Most of us step over this narrow current because we are already late for somewhere dry. Yet the gutter is not merely leftover weather. It is a small river with an address. Follow it with your eyes and the engineered street becomes part of a watershed again. Attention does not require a distant mountain. It requires a moment in which usefulness is not the only question we ask.",
+        "coaching": {
+          "en": "Start with crisp sensory detail. Slow down at a small river with an address, then give the final sentence quiet weight.",
+          "zh": "开头的感官细节要清晰。读到 a small river with an address 时放慢，最后一句要安静而有分量。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Notice What Negotiates",
+          "zh": "2. 留意那些正在协商的生命"
+        },
+        "text": "At the base of a wall, moss negotiates with brick. A plane tree lifts one square of pavement by a patient fraction. Sparrows turn the scaffolding into a temporary neighborhood, arguing from metal bars as if the structure were built for them. None of this makes the city less human. It makes our idea of the city more accurate. We live among other forms of persistence. Their timelines are not ours: roots work below the meeting; lichen colors a stone while three shops change names. To notice these lives is to step out of the flattering belief that every scene is arranged around our urgency.",
+        "coaching": {
+          "en": "Give the living verbs—negotiates, lifts, turn—clear energy. Keep the ending thoughtful rather than accusing.",
+          "zh": "清楚重读 negotiates、lifts、turn 这些有生命力的动词。结尾要引人思考，不要带责备。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Return with a Changed Pace",
+          "zh": "3. 带着改变后的步速回来"
+        },
+        "text": "Observation is not escape. The email still waits; the bus still closes its doors on time. But five attentive minutes can alter the pace we bring back to our obligations. We may answer before reacting, describe before judging, and recognize that a difficult day contains more than its difficulty. Choose one ordinary route and learn it slowly. Where does water pause? Which tree flowers first? At what hour does a window borrow the sky? Familiarity will not make the route smaller. It will give the place depth, and it may give your voice a steadier source: not the wish to sound interesting, but the practice of being interested.",
+        "coaching": {
+          "en": "Keep the practical opening grounded. Let the three questions open gently, and finish with warm conviction.",
+          "zh": "开头要务实沉稳。三个问题要温柔地展开，结尾带着温暖的确信。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "register",
+      "meaning": {
+        "en": "a particular range or style of sound or language",
+        "zh": "音域；声音或语言的特定风格"
+      },
+      "use": {
+        "en": "Her voice moved into a calmer register.",
+        "zh": "她的声音转入了更平静的音域。"
+      }
+    },
+    {
+      "term": "watershed",
+      "meaning": {
+        "en": "an area from which water drains into the same place",
+        "zh": "流域；雨水汇入同一水系的区域"
+      },
+      "use": {
+        "en": "Every street belongs to a watershed.",
+        "zh": "每条街道都属于某个流域。"
+      }
+    },
+    {
+      "term": "negotiate",
+      "meaning": {
+        "en": "to find a workable way through limits or differences",
+        "zh": "协商；在限制或差异中找到可行方式"
+      },
+      "use": {
+        "en": "We negotiated a path through the crowded room.",
+        "zh": "我们在拥挤的房间里找到了一条可行路线。"
+      }
+    },
+    {
+      "term": "persistence",
+      "meaning": {
+        "en": "the quality of continuing despite difficulty",
+        "zh": "坚持；面对困难仍继续的品质"
+      },
+      "use": {
+        "en": "Quiet persistence changed the project.",
+        "zh": "安静的坚持改变了这个项目。"
+      }
+    },
+    {
+      "term": "flattering",
+      "meaning": {
+        "en": "pleasing because it makes us feel important",
+        "zh": "讨好的；因让我们觉得自己重要而令人愉悦的"
+      },
+      "use": {
+        "en": "That is a flattering but incomplete story.",
+        "zh": "那是一个讨喜却不完整的故事。"
+      }
+    },
+    {
+      "term": "obligation",
+      "meaning": {
+        "en": "a duty or responsibility",
+        "zh": "义务；应承担的责任"
+      },
+      "use": {
+        "en": "I returned to my obligations with more patience.",
+        "zh": "我以更多耐心回到自己的责任中。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonants distinct in street, structure, and scaffolding.",
+      "zh": "清楚读出 street、structure 和 scaffolding 中的辅音组合。"
+    },
+    {
+      "en": "Use light contrastive stress in describe before judging.",
+      "zh": "在 describe before judging 中使用轻微的对比重音。"
+    },
+    {
+      "en": "Let the three final questions rise naturally, with a small pause between them.",
+      "zh": "最后三个问题自然升调，问题之间稍作停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a careful observer whose calm comes from contact with the real world.",
+      "zh": "跟读时，想象自己是一位细心的观察者，平静来自与真实世界的接触。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the rainy street audible.",
+        "zh": "第一遍：让雨后街道仿佛可以听见。"
+      },
+      {
+        "en": "Pass two: give each living verb patient energy.",
+        "zh": "第二遍：给每个有生命力的动词以耐心的力量。"
+      },
+      {
+        "en": "Pass three: return to daily life with a steadier pace.",
+        "zh": "第三遍：以更稳定的步速回到日常生活。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What ordinary route could you learn more slowly?",
+      "zh": "你可以更慢地认识哪一条日常路线？"
+    },
+    {
+      "en": "What becomes visible when usefulness is not your only question?",
+      "zh": "当“是否有用”不再是唯一问题时，什么会显现出来？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/listen-for-the-river-under-the-road/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/listen-for-the-river-under-the-road/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/listen-for-the-river-under-the-road/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/listen-for-the-river-under-the-road/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/listen-for-the-river-under-the-road/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/listen-for-the-river-under-the-road/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/listen-for-the-river-under-the-road/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/listen-for-the-river-under-the-road/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/listen-for-the-river-under-the-road/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/listen-for-the-river-under-the-road/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/listen-for-the-river-under-the-road/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/listen-for-the-river-under-the-road/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/listen-for-the-river-under-the-road/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/listen-for-the-river-under-the-road/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/listen-for-the-river-under-the-road/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/listen-for-the-river-under-the-road/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/listen-for-the-river-under-the-road/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/listen-for-the-river-under-the-road/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/listen-for-the-river-under-the-road/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/listen-for-the-river-under-the-road/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/listen-for-the-river-under-the-road/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/listen-for-the-river-under-the-road/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/listen-for-the-river-under-the-road/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/listen-for-the-river-under-the-road/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/listen-for-the-river-under-the-road/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/listen-for-the-river-under-the-road/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/listen-for-the-river-under-the-road/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/listen-for-the-river-under-the-road/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/listen-for-the-river-under-the-road/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/listen-for-the-river-under-the-road/clips/sources_0.mp3"
+    }
+  }
+}

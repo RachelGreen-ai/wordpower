@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-candle-teach-the-room",
+  "title": {
+    "en": "Let the Candle Teach the Room",
+    "zh": "让蜡烛教会整个房间"
+  },
+  "subtitle": {
+    "en": "An original reflection on scientific wonder, careful explanation, and the ethics of making knowledge shareable.",
+    "zh": "一篇原创美文：关于科学惊奇、谨慎解释，以及让知识可以共享的伦理。"
+  },
+  "tags": [
+    "Science",
+    "Wonder",
+    "Learning",
+    "Explanation",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "Public-domain inspiration on learning science through close observation of a candle; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中通过细察蜡烛学习科学的方法；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with lucid wonder. Make the science inviting and exact, never childish or showy.",
+    "zh": "用清澈的惊奇感朗读。让科学既准确又可亲，不要幼稚或炫技。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Question with a Flame Inside",
+      "zh": "一个内部燃着火焰的问题"
+    },
+    "intro": {
+      "en": "This original passage considers how a simple object can train observation, explanation, and intellectual generosity.",
+      "zh": "这篇原创文章思考：一个简单物件如何训练观察、解释与智识上的慷慨。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Refuse to Call It Simple",
+          "zh": "1. 不要轻易称它简单"
+        },
+        "text": "Place a candle on a table and the mind labels it before the match is struck: wax, wick, flame. Three familiar words seem to close the case. Then the flame begins its quiet work. A cup of liquid wax forms around the wick. The liquid climbs where gravity would send it down. The flame narrows, brightens, and leans when a hand moves nearby. Familiarity has not explained anything; it has merely made surprise less fashionable. Science begins when we restore surprise to an ordinary object and make it answerable to careful questions. What is moving? What is changing state? What evidence would prove us wrong?",
+        "coaching": {
+          "en": "Begin plainly, then let curiosity gather. Give the three closing questions clean, distinct shapes.",
+          "zh": "开头朴素，随后让好奇逐渐聚集。结尾三个问题要清晰分开。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Build a Bridge, Not a Wall",
+          "zh": "2. 建一座桥，而不是一堵墙"
+        },
+        "text": "A good explanation does not display how far the speaker stands above the listener. It builds a bridge from something seen to something not yet understood. Watch the melted wax rise through the wick: that motion offers a path toward capillary action. Notice the flame's darker center: observation opens a question about vapor and combustion. The technical words matter because they compress precise ideas, but they should arrive after experience has prepared a place for them. Knowledge becomes generous when it gives the listener a handle—an image, a sequence, a test—without sanding away the truth's complexity.",
+        "coaching": {
+          "en": "Keep the examples visual. Stress bridge, handle, and complexity without sounding academic.",
+          "zh": "让例子保持画面感。重读 bridge、handle 和 complexity，但不要读得学究气。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Pass the Match Carefully",
+          "zh": "3. 小心地递出火柴"
+        },
+        "text": "To explain is also to exercise power. We choose which facts enter the room, which uncertainty remains visible, and whether a learner feels invited to ask the next question. A polished answer can end inquiry too soon. Better to say, “Here is what we can observe; here is the model that fits; here is where the model may fail.” Such language does not weaken expertise. It shows expertise with its doors open. The deepest lesson of the candle is not that one small flame contains all of chemistry. It is that a patient question can connect a kitchen table to the structure of matter—and that understanding grows brighter when it is passed from hand to hand with care.",
+        "coaching": {
+          "en": "Make the quoted sequence calm and transparent. Let the final image glow without becoming sentimental.",
+          "zh": "引用的三步表达要平静透明。最后的意象要有光，但不要煽情。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "wick",
+      "meaning": {
+        "en": "the cord in a candle that draws fuel to the flame",
+        "zh": "烛芯；把燃料引向火焰的线芯"
+      },
+      "use": {
+        "en": "The wax travels upward through the wick.",
+        "zh": "蜡沿着烛芯向上移动。"
+      }
+    },
+    {
+      "term": "strike",
+      "meaning": {
+        "en": "to light a match by rubbing it against a rough surface",
+        "zh": "划燃；在粗糙表面摩擦点燃火柴"
+      },
+      "use": {
+        "en": "She struck a match near the window.",
+        "zh": "她在窗边划燃了一根火柴。"
+      }
+    },
+    {
+      "term": "capillary action",
+      "meaning": {
+        "en": "the movement of liquid through a narrow space without external force",
+        "zh": "毛细作用；液体在狭窄空间中自行移动的现象"
+      },
+      "use": {
+        "en": "A paper towel demonstrates capillary action.",
+        "zh": "纸巾可以展示毛细作用。"
+      }
+    },
+    {
+      "term": "combustion",
+      "meaning": {
+        "en": "the chemical process of burning",
+        "zh": "燃烧；物质燃烧的化学过程"
+      },
+      "use": {
+        "en": "Combustion releases heat and light.",
+        "zh": "燃烧会释放热和光。"
+      }
+    },
+    {
+      "term": "compress",
+      "meaning": {
+        "en": "to express or pack much into a smaller form",
+        "zh": "压缩；把较多内容集中到较小形式中"
+      },
+      "use": {
+        "en": "A useful term can compress a complex idea.",
+        "zh": "一个有用术语可以压缩复杂概念。"
+      }
+    },
+    {
+      "term": "inquiry",
+      "meaning": {
+        "en": "a process of asking questions and investigating",
+        "zh": "探究；提问并调查的过程"
+      },
+      "use": {
+        "en": "The best answer continued the inquiry.",
+        "zh": "最好的答案延续了探究。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the initial consonants distinct in flame, familiar, and fashionable.",
+      "zh": "清楚区分 flame、familiar 和 fashionable 的开头辅音。"
+    },
+    {
+      "en": "Stress seen and not yet understood to mark the bridge in an explanation.",
+      "zh": "重读 seen 和 not yet understood，读出解释中的桥梁。"
+    },
+    {
+      "en": "Use measured pauses in here is what we can observe; here is the model; here is where it may fail.",
+      "zh": "在 here is what we can observe、here is the model、here is where it may fail 之间有节制地停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a scientist who makes precision feel like an invitation.",
+      "zh": "跟读时，想象自己是一位让精准听起来像邀请的科学家。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: recover surprise from the ordinary candle.",
+        "zh": "第一遍：从普通蜡烛中重新找回惊奇。"
+      },
+      {
+        "en": "Pass two: make each explanation a visible bridge.",
+        "zh": "第二遍：让每个解释都像一座可见的桥。"
+      },
+      {
+        "en": "Pass three: share uncertainty with open confidence.",
+        "zh": "第三遍：以开放而自信的方式分享不确定性。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What familiar object deserves three better questions?",
+      "zh": "哪个熟悉的物件值得你提出三个更好的问题？"
+    },
+    {
+      "en": "How could you explain one difficult idea without building a wall?",
+      "zh": "你如何解释一个困难概念，而不在听者面前筑起一堵墙？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-candle-teach-the-room/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-candle-teach-the-room/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-candle-teach-the-room/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-candle-teach-the-room/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-candle-teach-the-room/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-candle-teach-the-room/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-candle-teach-the-room/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-candle-teach-the-room/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-candle-teach-the-room/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-candle-teach-the-room/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-candle-teach-the-room/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-candle-teach-the-room/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-candle-teach-the-room/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-candle-teach-the-room/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-candle-teach-the-room/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-candle-teach-the-room/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-candle-teach-the-room/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-candle-teach-the-room/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-candle-teach-the-room/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-candle-teach-the-room/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-candle-teach-the-room/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-candle-teach-the-room/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-candle-teach-the-room/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-candle-teach-the-room/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-candle-teach-the-room/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-candle-teach-the-room/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-candle-teach-the-room/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-candle-teach-the-room/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-candle-teach-the-room/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-candle-teach-the-room/clips/sources_0.mp3"
+    }
+  }
+}

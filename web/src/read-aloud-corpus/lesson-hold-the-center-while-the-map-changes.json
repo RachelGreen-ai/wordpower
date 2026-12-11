@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "hold-the-center-while-the-map-changes",
+  "title": {
+    "en": "Hold the Center While the Map Changes",
+    "zh": "地图改变时，守住中心"
+  },
+  "subtitle": {
+    "en": "An original reflection on leadership, uncertainty, and giving a team honest steadiness without false certainty.",
+    "zh": "一篇原创美文：关于领导力、不确定性，以及在不假装确定的前提下给予团队诚实的稳定。"
+  },
+  "tags": [
+    "Leadership",
+    "Courage",
+    "Uncertainty",
+    "Trust",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Souls of Black Folk",
+      "author": "W. E. B. Du Bois",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/408",
+      "note": {
+        "en": "Public-domain inspiration on moral clarity, responsibility, and a voice equal to difficult circumstances; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于道德清晰、责任与直面困境之声音的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with composed authority. Sound trustworthy because you are precise, not because you pretend to know everything.",
+    "zh": "用沉着的力量朗读。可信来自精准，而不是假装无所不知。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Honest Compass",
+      "zh": "诚实的指南针"
+    },
+    "intro": {
+      "en": "This original passage explores how leaders can offer direction when facts, plans, and conditions are still changing.",
+      "zh": "这篇原创文章探讨：当事实、计划和环境仍在变化时，领导者如何提供方向。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Name the Weather",
+          "zh": "1. 说清眼前的天气"
+        },
+        "text": "When conditions change quickly, a room begins to manufacture certainty. One person predicts disaster; another promises that nothing important will change. Both may be trying to protect the group from fear. A leader has a different task: name the weather without pretending to command it. Say what has changed, what remains unknown, and when the next decision will be made. A clear sentence can carry more confidence than a confident performance. “We have lost the original route. We have not lost the destination. By Thursday, we will choose between these two paths.” Precision gives anxiety edges. What has edges can be examined together.",
+        "coaching": {
+          "en": "Make the contrast between prediction and promise clear. Deliver the sample statement slowly, as usable leadership language.",
+          "zh": "清楚读出“预言灾难”与“保证不变”的对比。示范句要缓慢，像真正可用的领导表达。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Separate the Anchor from the Map",
+          "zh": "2. 分清锚与地图"
+        },
+        "text": "Plans are maps, not vows. They deserve preparation, but not loyalty after the ground has moved. The anchor lies deeper: the purpose, the standards, and the people we refuse to treat as expendable. In a difficult week, repeat those commitments before revising the schedule. This is not decoration. It helps the team distinguish adaptation from drift. We can change the method without changing what the work is for. We can reduce the scope without reducing our honesty. Courage in leadership is often less theatrical than endurance. It is the willingness to revise the map in public while keeping one hand on the compass.",
+        "coaching": {
+          "en": "Stress maps, vows, anchor, and compass. Keep the middle parallel sentences balanced and firm.",
+          "zh": "重读 maps、vows、anchor 和 compass。中间的平行句要均衡而坚定。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Give the Next Step a Human Size",
+          "zh": "3. 让下一步具有人的尺度"
+        },
+        "text": "Uncertainty becomes overwhelming when everyone is asked to solve the whole horizon. Bring the next step close enough to touch. Who needs a call today? Which assumption can we test by noon? What work should stop so attention can return to the essential task? Then invite dissent before motion hardens into pride. The person nearest the problem may see the broken bridge first. Listening does not weaken direction; it keeps direction in contact with reality. At the end of the meeting, do not offer a grand finale. Offer a responsible next step, an owner, and a time to look again. Steadiness is not standing still. It is moving without abandoning the center.",
+        "coaching": {
+          "en": "Let the practical questions sound brisk but humane. End with grounded resolve, not grandeur.",
+          "zh": "几个实际问题要利落但有人情味。结尾要脚踏实地、坚定，不要宏大空泛。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "manufacture",
+      "meaning": {
+        "en": "to produce something artificially or deliberately",
+        "zh": "制造；人为或刻意地产生"
+      },
+      "use": {
+        "en": "We should not manufacture certainty.",
+        "zh": "我们不该人为制造确定感。"
+      }
+    },
+    {
+      "term": "precision",
+      "meaning": {
+        "en": "exactness and clarity",
+        "zh": "精准；准确与清晰"
+      },
+      "use": {
+        "en": "Precision reduced the team's anxiety.",
+        "zh": "精准减轻了团队的焦虑。"
+      }
+    },
+    {
+      "term": "expendable",
+      "meaning": {
+        "en": "considered easy to sacrifice or replace",
+        "zh": "可牺牲的；被视为容易舍弃或替换的"
+      },
+      "use": {
+        "en": "No colleague should feel expendable.",
+        "zh": "不该让任何同事觉得自己可以被随意舍弃。"
+      }
+    },
+    {
+      "term": "adaptation",
+      "meaning": {
+        "en": "a change made to fit new conditions",
+        "zh": "适应；为符合新情况而作出的改变"
+      },
+      "use": {
+        "en": "The new schedule was an adaptation, not a retreat.",
+        "zh": "新日程是适应，而不是退缩。"
+      }
+    },
+    {
+      "term": "theatrical",
+      "meaning": {
+        "en": "dramatic in a way designed to impress",
+        "zh": "戏剧化的；刻意制造效果的"
+      },
+      "use": {
+        "en": "Real courage is rarely theatrical.",
+        "zh": "真正的勇气很少是戏剧化的。"
+      }
+    },
+    {
+      "term": "dissent",
+      "meaning": {
+        "en": "a reasoned disagreement with a prevailing view",
+        "zh": "异议；对主流看法有理由的不同意见"
+      },
+      "use": {
+        "en": "Invite dissent before the plan is fixed.",
+        "zh": "在计划定型前邀请不同意见。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in lost, changed, and next.",
+      "zh": "清楚读出 lost、changed 和 next 的词尾辅音。"
+    },
+    {
+      "en": "Use contrastive stress in lost the route and not lost the destination.",
+      "zh": "在 lost the route 与 not lost the destination 中使用对比重音。"
+    },
+    {
+      "en": "Pause lightly around the three-part list: a next step, an owner, and a time.",
+      "zh": "在三项列举 a next step、an owner、a time 之间轻微停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a leader who replaces performance with clear, responsible language.",
+      "zh": "跟读时，想象自己是一位用清晰、负责的语言取代表演式自信的领导者。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: name uncertainty without spreading alarm.",
+        "zh": "第一遍：说清不确定性，但不扩散恐慌。"
+      },
+      {
+        "en": "Pass two: hold the anchor-and-map contrast firmly.",
+        "zh": "第二遍：坚定读出锚与地图的对比。"
+      },
+      {
+        "en": "Pass three: make the next step feel possible and shared.",
+        "zh": "第三遍：让下一步显得可行，也由大家共同承担。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which part of your current plan is a map, and which part is the compass?",
+      "zh": "你当前计划的哪一部分是地图，哪一部分是指南针？"
+    },
+    {
+      "en": "What uncertainty could become more manageable through one precise sentence?",
+      "zh": "哪一种不确定性可以通过一句精准的话变得更可应对？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/hold-the-center-while-the-map-changes/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/hold-the-center-while-the-map-changes/clips/sources_0.mp3"
+    }
+  }
+}
