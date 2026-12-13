@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "wait-for-the-young-mind-to-arrive",
+  "title": {
+    "en": "Wait for the Young Mind to Arrive",
+    "zh": "等年轻的心智抵达"
+  },
+  "subtitle": {
+    "en": "An original reflection on parenting, patient attention, and helping a young voice become its own.",
+    "zh": "一篇原创美文：关于养育、耐心关注，以及帮助一个年轻的声音长成自己的声音。"
+  },
+  "tags": [
+    "Parenting",
+    "Listening",
+    "Patience",
+    "Growth",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Montessori Method",
+      "author": "Maria Montessori",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/39863",
+      "note": {
+        "en": "Public-domain inspiration on observation, independence, and respect for a child's developing agency; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于观察、独立与尊重儿童主体性发展的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with warm patience. Let each question open a door instead of pushing the listener through it.",
+    "zh": "用温暖而耐心的语气朗读。让每个问题打开一扇门，而不是把听者推过去。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Useful Pause",
+      "zh": "有用的停顿"
+    },
+    "intro": {
+      "en": "This original passage explores how adults can guide children without speaking over the minds they hope to strengthen.",
+      "zh": "这篇原创文章探讨：成年人如何在不盖过孩子思考声音的前提下给予引导。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Wait Past the First Silence",
+          "zh": "1. 等过最初的沉默"
+        },
+        "text": "A child asks why the moon seems to follow the car. The adult knows several answers and feels the pleasant tug of usefulness. Yet the quickest explanation may close the very door the question opened. Try asking, “What have you noticed?” Then wait past the first silence. A young mind often needs a few unhurried seconds to gather its scattered evidence: the moon beside the roof, the moon beyond the trees, the moon still there after the turn. Silence is not always emptiness. Sometimes it is a workshop with the lights on. When we rush to fill it, we may replace discovery with delivery. The child receives a fact, but misses the experience of building a thought and hearing it stand.",
+        "coaching": {
+          "en": "Keep the opening conversational. Slow down around the image of silence as a workshop, and make the final contrast gentle but clear.",
+          "zh": "开头读得像自然交谈。在“沉默如同亮着灯的工作间”这一意象处放慢，结尾的对比要温和而清晰。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Offer a Handrail, Not a Harness",
+          "zh": "2. 给扶手，不给束带"
+        },
+        "text": "Guidance matters. Children do not become capable because adults disappear; they become capable when help arrives in the right proportion. A handrail steadies without deciding every step. We can name the next action, demonstrate it once, and then return the work. “Hold the jug with two hands. Pour slowly. I am here if it feels heavy.” Such language carries confidence without taking control. Even a small household task can become a rehearsal for judgment: how much force, how much water, when to stop, what to do after a spill. If we rescue every imperfect attempt, we teach that competence belongs to the rescuer. If we remain nearby without hovering, effort begins to acquire dignity. The child learns not merely to finish a task, but to recover from its untidy middle.",
+        "coaching": {
+          "en": "Stress handrail and harness. Give the sample instructions a calm, practical rhythm, then land firmly on recover.",
+          "zh": "重读 handrail 和 harness。示范指令要平静、实用、有节奏；最后在 recover 上稳稳落下。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Listen for the Person Arriving",
+          "zh": "3. 倾听那个正在到来的人"
+        },
+        "text": "Parenting often asks us to hold two versions of a person at once: the child who needs protection today, and the future adult who needs practice choosing. This balance changes by the hour. A boundary can be firm while the conversation remains open. “You may be angry. You may not hit. Tell me what happened when your hands are quiet.” Here, feeling is recognized, harm is limited, and language is invited back into the room. The goal is not a perfectly obedient afternoon. It is a growing capacity to notice, decide, repair, and speak. Years later, the child may forget the spilled water and the moonlit car. But the shape of those exchanges can remain: someone trusted my mind enough to wait; someone kept me safe without making me small. That is how a voice learns to belong to itself.",
+        "coaching": {
+          "en": "Hold the two versions of the child in a balanced tone. Read the boundary with quiet firmness, and let the final sentences feel spacious.",
+          "zh": "用均衡的语气呈现孩子的两种样子。界限句要安静而坚定，最后几句要读出空间感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "unhurried",
+      "meaning": {
+        "en": "calm and not rushed",
+        "zh": "从容的；不匆忙的"
+      },
+      "use": {
+        "en": "Give the child an unhurried moment to answer.",
+        "zh": "给孩子一个从容回答的片刻。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "the suitable amount or balance of something",
+        "zh": "适当的分量；比例"
+      },
+      "use": {
+        "en": "Offer help in the right proportion.",
+        "zh": "以恰当的分量提供帮助。"
+      }
+    },
+    {
+      "term": "handrail",
+      "meaning": {
+        "en": "support that steadies someone without carrying them",
+        "zh": "扶手；在不代替行动的情况下提供支撑"
+      },
+      "use": {
+        "en": "Good advice can be a handrail.",
+        "zh": "好的建议可以像一根扶手。"
+      }
+    },
+    {
+      "term": "hover",
+      "meaning": {
+        "en": "to stay too close while watching anxiously",
+        "zh": "在旁紧盯；焦虑地守得过近"
+      },
+      "use": {
+        "en": "Stay available, but do not hover.",
+        "zh": "保持随时能帮忙，但不要在旁紧盯。"
+      }
+    },
+    {
+      "term": "dignity",
+      "meaning": {
+        "en": "a sense of worth and self-respect",
+        "zh": "尊严；价值感与自尊"
+      },
+      "use": {
+        "en": "Independent effort gives the task dignity.",
+        "zh": "独立付出的努力赋予任务尊严。"
+      }
+    },
+    {
+      "term": "capacity",
+      "meaning": {
+        "en": "the developing ability to do or understand something",
+        "zh": "能力；逐渐形成的理解或行动能力"
+      },
+      "use": {
+        "en": "Conversation builds a capacity to repair.",
+        "zh": "对话培养了修复关系的能力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clear in quickest explanation and first silence.",
+      "zh": "清楚读出 quickest explanation 和 first silence 中的辅音组合。"
+    },
+    {
+      "en": "Use contrastive stress in a handrail, not a harness.",
+      "zh": "在 a handrail, not a harness 中使用对比重音。"
+    },
+    {
+      "en": "Let the semicolon create a thoughtful turn in someone trusted my mind; someone kept me safe.",
+      "zh": "在 someone trusted my mind; someone kept me safe 中用分号读出思绪的转折。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as an adult whose calm voice makes room for another person's mind.",
+      "zh": "跟读时，想象自己是一位用平静声音为他人思考留出空间的成年人。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: let questions sound genuinely curious, not like tests.",
+        "zh": "第一遍：让问题听起来是真诚好奇，而不是考试。"
+      },
+      {
+        "en": "Pass two: make boundaries firm without becoming cold.",
+        "zh": "第二遍：让界限坚定，但不冷硬。"
+      },
+      {
+        "en": "Pass three: give the pauses enough time to become useful.",
+        "zh": "第三遍：给停顿足够时间，让它真正发挥作用。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where could one extra pause help someone younger form an answer of their own?",
+      "zh": "在哪种情境里，多停顿一下可以帮助年幼者形成自己的答案？"
+    },
+    {
+      "en": "What support in your life feels like a handrail rather than a harness?",
+      "zh": "你生活中的哪一种支持更像扶手，而不是束带？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/wait-for-the-young-mind-to-arrive/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/wait-for-the-young-mind-to-arrive/clips/sources_0.mp3"
+    }
+  }
+}
