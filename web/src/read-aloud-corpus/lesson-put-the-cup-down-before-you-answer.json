@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "put-the-cup-down-before-you-answer",
+  "title": {
+    "en": "Put the Cup Down Before You Answer",
+    "zh": "回答之前，先把杯子放下"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm communication, accurate listening, and the small physical choices that keep a hard conversation human.",
+    "zh": "一篇原创美文：关于冷静沟通、准确倾听，以及让艰难对话保持人情味的细微身体选择。"
+  },
+  "tags": [
+    "Communication",
+    "Calm",
+    "Listening",
+    "Conflict",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Democracy and Social Ethics",
+      "author": "Jane Addams",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/15487",
+      "note": {
+        "en": "Public-domain inspiration on humane understanding across differences; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于跨越分歧、以人性化方式理解彼此的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with low, steady warmth. Let pauses show self-command, not hesitation.",
+    "zh": "用低沉、稳定而温暖的语气朗读。让停顿体现自持，而不是犹豫。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Space before the Reply",
+      "zh": "回答之前的空间"
+    },
+    "intro": {
+      "en": "This original passage explores how a brief physical pause can protect accuracy, dignity, and connection during disagreement.",
+      "zh": "这篇原创文章探讨：在分歧中，一个短暂的身体停顿如何保护准确、尊严与连接。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Give the Body One Clear Instruction",
+          "zh": "1. 给身体一个清楚的指令"
+        },
+        "text": "A difficult sentence lands, and the body answers before the mind has finished listening. Fingers tighten around the cup. Shoulders rise. The reply begins forming around one bright word—always, careless, impossible. In that moment, give the body one simple instruction: put the cup down. Feel the table receive its weight. Let your hand open. This is not a trick for appearing calm. It is a way to interrupt the speed at which alarm becomes language. A pause of two breaths cannot solve the disagreement, but it can keep the first answer from making the disagreement larger.",
+        "coaching": {
+          "en": "Begin with contained tension. Slow visibly at put the cup down, and let the two breaths be audible in your pacing.",
+          "zh": "开头要读出克制的紧张。读到 put the cup down 时明显放慢，用节奏让两次呼吸听得见。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Return the Meaning, Not the Heat",
+          "zh": "2. 复述意思，不复述火气"
+        },
+        "text": "Before defending yourself, test what you heard. “You are worried that the delay will cost us the client—is that right?” A good return is neither surrender nor imitation. It removes exaggeration and carries the central concern back in cleaner words. The other person may correct you, and that correction is useful. Accuracy changes the shape of conflict because people no longer need to shout merely to prove that the message arrived. Avoid the polished phrase that sounds like a technique. Use ordinary language, and keep it short. Understanding is not agreement. It is the honest work of placing the real disagreement on the table.",
+        "coaching": {
+          "en": "Deliver the sample question with genuine curiosity. Keep the distinctions—neither surrender nor imitation, understanding not agreement—firm and calm.",
+          "zh": "示范问题要带着真正的好奇。neither surrender nor imitation、understanding not agreement 这些区分要坚定而冷静。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Make One Honest Request",
+          "zh": "3. 提出一个诚实的请求"
+        },
+        "text": "Once the concern is clear, resist the temptation to settle the entire history of the relationship. Name the next workable request. “Can we review the timeline at three?” “Will you tell me which promise felt broken?” Specific requests give both people something they can answer. They also reveal where the conflict truly lives: in facts, expectations, values, or old hurt. If the conversation must stop, give the pause a return time. Silence without a bridge can feel like punishment. Then notice the cup on the table. Nothing dramatic has happened, yet the room has changed. You have chosen not to let urgency borrow your voice. Calm communication is not soft thinking. It is clear thought delivered without unnecessary damage.",
+        "coaching": {
+          "en": "Make the requests practical and direct. End with quiet strength, stressing clear thought and without unnecessary damage.",
+          "zh": "几个请求要读得务实、直接。结尾用安静的力量，重读 clear thought 和 without unnecessary damage。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "self-command",
+      "meaning": {
+        "en": "the ability to control one's reactions",
+        "zh": "自制力；控制自身反应的能力"
+      },
+      "use": {
+        "en": "Her pause showed self-command.",
+        "zh": "她的停顿体现了自制力。"
+      }
+    },
+    {
+      "term": "interrupt",
+      "meaning": {
+        "en": "to stop a process briefly before it continues",
+        "zh": "打断；暂时中止一个过程"
+      },
+      "use": {
+        "en": "A breath can interrupt an angry reaction.",
+        "zh": "一次呼吸可以打断愤怒的反应。"
+      }
+    },
+    {
+      "term": "exaggeration",
+      "meaning": {
+        "en": "a statement that makes something seem greater than it is",
+        "zh": "夸张；把事情说得比实际更严重"
+      },
+      "use": {
+        "en": "Remove exaggeration from your summary.",
+        "zh": "从你的复述中去掉夸张。"
+      }
+    },
+    {
+      "term": "central concern",
+      "meaning": {
+        "en": "the main worry or issue",
+        "zh": "核心关切；最主要的担忧或问题"
+      },
+      "use": {
+        "en": "Name the central concern clearly.",
+        "zh": "清楚说出核心关切。"
+      }
+    },
+    {
+      "term": "workable",
+      "meaning": {
+        "en": "practical enough to be done successfully",
+        "zh": "可行的；实际上能够完成的"
+      },
+      "use": {
+        "en": "We need one workable next step.",
+        "zh": "我们需要一个可行的下一步。"
+      }
+    },
+    {
+      "term": "urgency",
+      "meaning": {
+        "en": "a feeling that immediate action is necessary",
+        "zh": "紧迫感；必须立刻行动的感觉"
+      },
+      "use": {
+        "en": "Do not let urgency choose your words.",
+        "zh": "不要让紧迫感替你选择措辞。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Release the final consonants clearly in cup, weight, short, and thought.",
+      "zh": "清楚释放 cup、weight、short 和 thought 的词尾辅音。"
+    },
+    {
+      "en": "Use a falling tone for the instruction put the cup down, then a rising tone for is that right.",
+      "zh": "指令 put the cup down 用降调，问题 is that right 用升调。"
+    },
+    {
+      "en": "Stress the contrast in not soft thinking but clear thought.",
+      "zh": "在 not soft thinking but clear thought 中读出对比重音。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as someone who can stay exact and humane while disagreement is still alive.",
+      "zh": "跟读时，想象自己能在分歧仍然存在时，保持准确与人情味。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: let the body's tension rise, then settle it with the cup.",
+        "zh": "第一遍：让身体的紧张升起，再随着放下杯子而安定。"
+      },
+      {
+        "en": "Pass two: return the other person's concern in clean, ordinary language.",
+        "zh": "第二遍：用清楚、日常的语言复述对方的关切。"
+      },
+      {
+        "en": "Pass three: make the final request direct, calm, and possible.",
+        "zh": "第三遍：让最后的请求直接、冷静、可执行。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What physical signal tells you that your listening has become defensive?",
+      "zh": "什么身体信号会告诉你：你的倾听已经变成防御？"
+    },
+    {
+      "en": "What specific request could replace a broad complaint in one current conversation?",
+      "zh": "在你当前的一次对话中，哪个具体请求可以取代笼统的抱怨？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/put-the-cup-down-before-you-answer/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/put-the-cup-down-before-you-answer/clips/sources_0.mp3"
+    }
+  }
+}

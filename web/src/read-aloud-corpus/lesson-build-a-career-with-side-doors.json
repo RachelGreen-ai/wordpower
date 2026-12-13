@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "build-a-career-with-side-doors",
+  "title": {
+    "en": "Build a Career with Side Doors",
+    "zh": "从侧门走出一条职业路"
+  },
+  "subtitle": {
+    "en": "An original reflection on learning, useful work, and careers shaped by curiosity rather than a single perfect plan.",
+    "zh": "一篇原创美文：关于学习、有用的工作，以及如何用好奇心而非完美计划塑造职业道路。"
+  },
+  "tags": [
+    "Career",
+    "Learning",
+    "Curiosity",
+    "Craft",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Up from Slavery",
+      "author": "Booker T. Washington",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2376",
+      "note": {
+        "en": "Public-domain inspiration on education, practical skill, and dignity in useful work; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于教育、实用技能与有用劳动之尊严的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded curiosity. Let ambition sound alert and practical, never breathless.",
+    "zh": "用踏实的好奇心朗读。让抱负听起来敏锐而务实，不要急切。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Door Beside the Plan",
+      "zh": "计划旁边的那扇门"
+    },
+    "intro": {
+      "en": "This original passage explores how a durable career often grows from small experiments, adjacent skills, and work that proves useful.",
+      "zh": "这篇原创文章探讨：一条持久的职业道路，往往如何从小实验、相邻技能与确实有用的工作中生长。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin with the Work in Front of You",
+          "zh": "1. 从眼前的工作开始"
+        },
+        "text": "A career is often drawn as a staircase: choose early, climb steadily, arrive somewhere impressive. Real lives are less architectural. A temporary assignment reveals a talent for explaining. A difficult customer teaches the value of calm questions. A volunteer project introduces a tool that later becomes a profession. These are not distractions from the path; they are evidence about its possible direction. Do the present work well enough to notice what it contains. Which problems hold your attention after the meeting ends? Which part do colleagues quietly bring to you? Interest matters, but usefulness gives interest a place to stand.",
+        "coaching": {
+          "en": "Make the staircase image crisp, then let the examples unfold with conversational energy. Stress evidence, attention, and usefulness.",
+          "zh": "把“楼梯”的比喻读得清晰，随后用自然的对话感展开例子。重读 evidence、attention 和 usefulness。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Practice an Adjacent Skill",
+          "zh": "2. 练习一项相邻技能"
+        },
+        "text": "The next door rarely opens onto a completely different building. More often, it stands beside a skill you already use. The designer learns to present a decision. The analyst learns to write a clear paragraph. The teacher learns to organize a small community. Choose one adjacent skill and practice it where the stakes are low but the feedback is real. Write the summary. Lead the ten-minute review. Build the simple prototype. Small experiments are honest because they produce information. You may discover appetite, ability, or an instructive lack of both. No grand announcement is required. Let repeated work make the claim.",
+        "coaching": {
+          "en": "Keep the parallel examples balanced. Give the three discoveries—appetite, ability, or lack—distinct, thoughtful beats.",
+          "zh": "几个平行例子要读得均衡。appetite、ability、lack 这三个发现要分别读出思考感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Follow the Trail of Trust",
+          "zh": "3. 沿着信任留下的踪迹前行"
+        },
+        "text": "Opportunity is not only a vacancy with your name on it. It is also the trust that gathers when people know how you work. You return with the promised answer. You improve the document after criticism. You make a complicated thing easier for someone else to use. These acts seem ordinary, but they leave a trail. Follow that trail when deciding what to learn next. Ask not only, “What position do I want?” but, “What kind of problem do I want people to trust me with?” The answer may lead through a side door. Enter without apology. A career can be coherent without being straight, provided each turn teaches you to contribute with greater skill and a more recognizable voice.",
+        "coaching": {
+          "en": "Let the ordinary acts sound concrete and credible. End with spacious confidence on coherent without being straight.",
+          "zh": "把这些普通行动读得具体可信。结尾 coherent without being straight 要读出从容的自信。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "durable",
+      "meaning": {
+        "en": "able to last and remain useful",
+        "zh": "持久的；能够长期保持价值的"
+      },
+      "use": {
+        "en": "She built a durable set of skills.",
+        "zh": "她建立了一套持久有用的技能。"
+      }
+    },
+    {
+      "term": "adjacent",
+      "meaning": {
+        "en": "closely connected or next to something",
+        "zh": "相邻的；与某事紧密相关的"
+      },
+      "use": {
+        "en": "Writing was an adjacent skill for the analyst.",
+        "zh": "写作是这位分析师的一项相邻技能。"
+      }
+    },
+    {
+      "term": "stakes",
+      "meaning": {
+        "en": "the risks or consequences involved",
+        "zh": "利害关系；所涉及的风险或后果"
+      },
+      "use": {
+        "en": "Practice first where the stakes are low.",
+        "zh": "先在风险较低的地方练习。"
+      }
+    },
+    {
+      "term": "prototype",
+      "meaning": {
+        "en": "an early model used to test an idea",
+        "zh": "原型；用于检验想法的早期模型"
+      },
+      "use": {
+        "en": "We built a simple prototype in one afternoon.",
+        "zh": "我们一个下午就做出了简单原型。"
+      }
+    },
+    {
+      "term": "instructive",
+      "meaning": {
+        "en": "useful because it teaches something",
+        "zh": "有启发性的；能够带来教益的"
+      },
+      "use": {
+        "en": "The failed experiment was instructive.",
+        "zh": "那次失败的实验很有启发。"
+      }
+    },
+    {
+      "term": "coherent",
+      "meaning": {
+        "en": "forming a clear and connected whole",
+        "zh": "连贯的；构成清晰统一的整体"
+      },
+      "use": {
+        "en": "Her career was varied but coherent.",
+        "zh": "她的职业经历多样，却很连贯。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the /d/ endings audible in learned, promised, and improved.",
+      "zh": "清楚读出 learned、promised 和 improved 的词尾 /d/ 音。"
+    },
+    {
+      "en": "Use clear contrastive stress in not a distraction but evidence.",
+      "zh": "在 not a distraction but evidence 中使用清晰的对比重音。"
+    },
+    {
+      "en": "Group the final phrase naturally: greater skill / and a more recognizable voice.",
+      "zh": "自然分组朗读结尾：greater skill / and a more recognizable voice。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a thoughtful professional turning experience into a practical next step.",
+      "zh": "跟读时，想象自己是一位善于思考、能把经验转化为实际下一步的职场人。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the career-staircase image clear and lightly skeptical.",
+        "zh": "第一遍：清楚读出职业楼梯的画面，并带一点温和的质疑。"
+      },
+      {
+        "en": "Pass two: give the adjacent-skill examples forward motion.",
+        "zh": "第二遍：让相邻技能的例子带着向前推进的节奏。"
+      },
+      {
+        "en": "Pass three: finish as someone willing to enter the side door.",
+        "zh": "第三遍：以愿意从侧门进入的从容姿态收尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What problem do people already trust you to help solve?",
+      "zh": "人们已经信任你帮助解决哪类问题？"
+    },
+    {
+      "en": "Which adjacent skill could you test in a small, real project this month?",
+      "zh": "这个月，你可以在哪个真实的小项目里测试一项相邻技能？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/build-a-career-with-side-doors/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/build-a-career-with-side-doors/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/build-a-career-with-side-doors/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/build-a-career-with-side-doors/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/build-a-career-with-side-doors/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/build-a-career-with-side-doors/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/build-a-career-with-side-doors/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/build-a-career-with-side-doors/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/build-a-career-with-side-doors/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/build-a-career-with-side-doors/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/build-a-career-with-side-doors/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/build-a-career-with-side-doors/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/build-a-career-with-side-doors/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/build-a-career-with-side-doors/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/build-a-career-with-side-doors/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/build-a-career-with-side-doors/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/build-a-career-with-side-doors/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/build-a-career-with-side-doors/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/build-a-career-with-side-doors/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/build-a-career-with-side-doors/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/build-a-career-with-side-doors/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/build-a-career-with-side-doors/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/build-a-career-with-side-doors/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/build-a-career-with-side-doors/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/build-a-career-with-side-doors/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/build-a-career-with-side-doors/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/build-a-career-with-side-doors/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/build-a-career-with-side-doors/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/build-a-career-with-side-doors/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/build-a-career-with-side-doors/clips/sources_0.mp3"
+    }
+  }
+}
