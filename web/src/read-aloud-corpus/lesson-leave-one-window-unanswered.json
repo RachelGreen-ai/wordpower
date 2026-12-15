@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "leave-one-window-unanswered",
+  "title": {
+    "en": "Leave One Window Unanswered",
+    "zh": "留一扇窗，不急着回答"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, uncertainty, and the living world beyond our labels.",
+    "zh": "一篇原创美文：关于专注、不确定性，以及标签之外鲜活的世界。"
+  },
+  "tags": [
+    "Attention",
+    "Nature",
+    "Wonder",
+    "Patience",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "note": {
+        "en": "Public-domain inspiration on deliberate observation and life outdoors; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中对有意识观察与户外生活的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as if you are noticing the morning in real time. Keep the pace spacious, but let each image remain precise.",
+    "zh": "像正在此刻发现清晨一样朗读。节奏要舒展，但每个意象都要清晰准确。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Discipline of Not Naming Too Soon",
+      "zh": "不急于命名的练习"
+    },
+    "intro": {
+      "en": "This original passage invites us to delay easy conclusions and recover the alert, generous attention that wonder requires.",
+      "zh": "这篇原创文章邀请我们暂缓轻易下结论，找回惊奇所需要的警觉而宽厚的专注。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Before the Name Arrives",
+          "zh": "1. 在名字抵达之前"
+        },
+        "text": "At the edge of the day, a small bird lands on the wet railing. Your mind reaches for a label: sparrow, ordinary, seen before. But the bird has not arrived as a category. It has arrived with rain beaded on its back, one foot curled around the wood, and a quick black eye measuring the kitchen window. If you delay the name by three breaths, the familiar scene begins to move again. The bird tilts its head toward a sound you cannot hear. Its chest works like a tiny bellows. Then it lifts, leaving the railing lighter than it was. Attention begins here—not in knowing nothing, but in allowing what you know to stand slightly behind what is present.",
+        "coaching": {
+          "en": "Let the quick labels sound clipped. Slow down for the physical details, and make the final sentence feel discovered rather than announced.",
+          "zh": "快速的标签要读得短促。描写身体细节时放慢，最后一句要像发现，而不是宣告。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Keep the Question Open",
+          "zh": "2. 让问题保持敞开"
+        },
+        "text": "We often treat uncertainty as an empty room that must be furnished at once. We fill it with an explanation, an opinion, a confident little story. Yet some questions improve when they are given air. Why has the creek fallen silent beneath the bridge? Why does one tree release its leaves while its neighbor still holds green? You can investigate without forcing a verdict. Return at another hour. Notice the wind, the recent heat, the work of insects along the bank. Ask someone who has watched this place for years. An open question is not a failure of intelligence. It is a form of hospitality: it gives reality time to disclose a shape more intricate than your first guess.",
+        "coaching": {
+          "en": "Use genuine curiosity in the two questions. Build calm momentum through the sequence of actions, then warm the word hospitality.",
+          "zh": "两个问题要读出真正的好奇。行动序列要平静地推进，并温暖地重读 hospitality。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Bring the Practice Home",
+          "zh": "3. 把练习带回生活"
+        },
+        "text": "The habit belongs indoors as well. A colleague pauses before answering, and you decide she disapproves. A child goes quiet after school, and you rush to solve a sadness that has not yet found words. Try leaving one window unanswered. Describe before you interpret: her hands are still; the child is looking toward the floor; the room has become careful. Then offer a question with room inside it. “What are you considering?” “Would you like company, or a little time?” Such attention does not make us passive. It makes our response better fitted to the life before us. The world is not asking us to admire it vaguely. It asks us to look closely enough that our care becomes accurate. Wonder, at its most mature, is not escape. It is the courage to meet what is here before replacing it with what we expected.",
+        "coaching": {
+          "en": "Make the assumptions sound swift, then open the quoted questions gently. Close with clear conviction and no rush.",
+          "zh": "假设部分要读得迅速，引用的问题则要温柔地打开。结尾要坚定清晰，不要匆忙。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "beaded",
+      "meaning": {
+        "en": "covered with small rounded drops",
+        "zh": "布满珠状小水滴的"
+      },
+      "use": {
+        "en": "Rain beaded on the window.",
+        "zh": "雨水在窗上凝成珠滴。"
+      }
+    },
+    {
+      "term": "disclose",
+      "meaning": {
+        "en": "to reveal something gradually or clearly",
+        "zh": "揭示；逐渐显露"
+      },
+      "use": {
+        "en": "Time may disclose a more complex answer.",
+        "zh": "时间也许会揭示一个更复杂的答案。"
+      }
+    },
+    {
+      "term": "intricate",
+      "meaning": {
+        "en": "containing many connected details",
+        "zh": "错综精细的"
+      },
+      "use": {
+        "en": "The forest has an intricate rhythm.",
+        "zh": "森林有着精细复杂的节奏。"
+      }
+    },
+    {
+      "term": "hospitality",
+      "meaning": {
+        "en": "a generous willingness to make room for another",
+        "zh": "好客；为他者留出空间的宽厚态度"
+      },
+      "use": {
+        "en": "Listen with intellectual hospitality.",
+        "zh": "以思想上的宽厚来倾听。"
+      }
+    },
+    {
+      "term": "interpret",
+      "meaning": {
+        "en": "to decide or explain what something means",
+        "zh": "解释；理解其含义"
+      },
+      "use": {
+        "en": "Describe what happened before you interpret it.",
+        "zh": "先描述发生了什么，再作解释。"
+      }
+    },
+    {
+      "term": "fitted",
+      "meaning": {
+        "en": "well suited to a particular purpose or situation",
+        "zh": "适合特定目的或情境的"
+      },
+      "use": {
+        "en": "Choose a response fitted to the moment.",
+        "zh": "选择适合当下的回应。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clear in first guess and wet railing.",
+      "zh": "清楚读出 first guess 与 wet railing 中的辅音群。"
+    },
+    {
+      "en": "Use a light rise in the open questions, without making them sound doubtful.",
+      "zh": "开放式问题使用轻微升调，但不要读得犹疑。"
+    },
+    {
+      "en": "Contrast describe with interpret, and here with expected.",
+      "zh": "对比重读 describe 与 interpret、here 与 expected。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with the alert calm of someone who notices before judging.",
+      "zh": "跟读时，用一种先观察、后判断的警觉与从容。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep every concrete image crisp.",
+        "zh": "第一遍：把每个具体意象读清楚。"
+      },
+      {
+        "en": "Pass two: give the unanswered questions genuine space.",
+        "zh": "第二遍：给未回答的问题真正的空间。"
+      },
+      {
+        "en": "Pass three: let the final conviction grow from observation.",
+        "zh": "第三遍：让结尾的确信从观察中自然生长。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What familiar thing could you observe for three breaths before naming it?",
+      "zh": "哪一件熟悉的事物，你可以先观察三次呼吸，再给它命名？"
+    },
+    {
+      "en": "Where might a more accurate description improve your response?",
+      "zh": "在哪种情境中，更准确的描述能改善你的回应？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/leave-one-window-unanswered/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/leave-one-window-unanswered/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/leave-one-window-unanswered/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/leave-one-window-unanswered/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/leave-one-window-unanswered/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/leave-one-window-unanswered/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/leave-one-window-unanswered/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/leave-one-window-unanswered/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/leave-one-window-unanswered/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/leave-one-window-unanswered/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/leave-one-window-unanswered/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/leave-one-window-unanswered/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/leave-one-window-unanswered/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/leave-one-window-unanswered/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/leave-one-window-unanswered/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/leave-one-window-unanswered/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/leave-one-window-unanswered/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/leave-one-window-unanswered/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/leave-one-window-unanswered/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/leave-one-window-unanswered/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/leave-one-window-unanswered/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/leave-one-window-unanswered/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/leave-one-window-unanswered/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/leave-one-window-unanswered/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/leave-one-window-unanswered/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/leave-one-window-unanswered/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/leave-one-window-unanswered/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/leave-one-window-unanswered/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/leave-one-window-unanswered/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/leave-one-window-unanswered/clips/sources_0.mp3"
+    }
+  }
+}

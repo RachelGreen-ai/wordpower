@@ -120,6 +120,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Give the Child a Real Task](https://wordpower-seven.vercel.app/read-aloud/give-the-child-a-real-task): An original reflection on trust, capable hands, and the dignity of contributing to family life.
 - [Give the Day a Clean Ending](https://wordpower-seven.vercel.app/read-aloud/give-the-day-a-clean-ending): An original reflection on evening attention, honest closure, and the quiet art of beginning again.
 - [Give the Idea a Smaller Room](https://wordpower-seven.vercel.app/read-aloud/give-the-idea-a-smaller-room): An original reflection on how creative limits can turn hesitation into invention.
+- [Give the Other Story Room](https://wordpower-seven.vercel.app/read-aloud/give-the-other-story-room): An original reflection on moral imagination, disagreement, and the strength to revise a judgment.
 - [Give the Question a Workbench](https://wordpower-seven.vercel.app/read-aloud/give-the-question-a-workbench): An original reflection on scientific curiosity, patient testing, and the dignity of changing your mind.
 - [Give the Room a Center](https://wordpower-seven.vercel.app/read-aloud/give-the-room-a-center): An original reflection on leadership, steady speech, and restoring purpose when a group loses its way.
 - [Give the Stranger an Inner Life](https://wordpower-seven.vercel.app/read-aloud/give-the-stranger-an-inner-life): An original reflection on moral imagination, incomplete stories, and humane attention.
@@ -179,6 +180,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Leave One Edge Unfinished](https://wordpower-seven.vercel.app/read-aloud/leave-one-edge-unfinished): An original reflection on art, restraint, and the creative power of deliberate incompleteness.
 - [Leave One Stroke Unfinished](https://wordpower-seven.vercel.app/read-aloud/leave-one-stroke-unfinished): An original reflection on drawing, attention, and the courage to keep looking.
 - [Leave One Window Open](https://wordpower-seven.vercel.app/read-aloud/leave-one-window-open): An original reflection on science, uncertainty, and the discipline of staying curious.
+- [Leave One Window Unanswered](https://wordpower-seven.vercel.app/read-aloud/leave-one-window-unanswered): An original reflection on attention, uncertainty, and the living world beyond our labels.
 - [Leave Room for Another Story](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-another-story): An original reflection on moral imagination, careful judgment, and the stories we cannot see.
 - [Leave Room for Better Evidence](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-better-evidence): An original reflection on intellectual humility, revision, and speaking clearly under uncertainty.
 - [Leave Room for Growing](https://wordpower-seven.vercel.app/read-aloud/leave-room-for-growing): An original reflection on patient guidance, useful boundaries, and the courage to let a child try.
@@ -264,6 +266,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Make the Join Visible](https://wordpower-seven.vercel.app/read-aloud/make-the-join-visible): An original reflection on craftsmanship, honest repair, and the beauty of work that reveals how it was made.
 - [Make the Mistake Useful](https://wordpower-seven.vercel.app/read-aloud/make-the-mistake-useful): An original reflection on learning, intelligent practice, and turning error into better judgment.
 - [Make the Pause Part of the Answer](https://wordpower-seven.vercel.app/read-aloud/make-the-pause-part-of-the-answer): An original reflection on calm communication, honest timing, and replies that do not abandon the truth.
+- [Make the Question Touch the World](https://wordpower-seven.vercel.app/read-aloud/make-the-question-touch-the-world): An original reflection on experiment, useful failure, and the craft of learning from reality.
 - [Make the Work Worthy of Hands](https://wordpower-seven.vercel.app/read-aloud/make-the-work-worthy-of-hands): An original reflection on craft, useful beauty, and the dignity hidden in careful work.
 - [Make Your Work a Better Teacher](https://wordpower-seven.vercel.app/read-aloud/make-your-work-a-better-teacher): An original reflection on useful work, apprenticeship, and turning ordinary tasks into durable learning.
 - [Mend the Small Tear](https://wordpower-seven.vercel.app/read-aloud/mend-the-small-tear): An original reflection on friendship, repair, and the courage to return before distance hardens.

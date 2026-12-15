@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-the-other-story-room",
+  "title": {
+    "en": "Give the Other Story Room",
+    "zh": "给另一种故事留出空间"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, disagreement, and the strength to revise a judgment.",
+    "zh": "一篇原创美文：关于道德想象、分歧，以及修正判断的力量。"
+  },
+  "tags": [
+    "Moral imagination",
+    "Communication",
+    "Empathy",
+    "Judgment",
+    "Courage"
+  ],
+  "sources": [
+    {
+      "title": "The Meditations of the Emperor Marcus Aurelius Antoninus",
+      "author": "Marcus Aurelius; translated by George Long",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2680",
+      "note": {
+        "en": "Public-domain inspiration on examining impressions and meeting others with fairness; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中对审视印象与公平待人的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with moral steadiness, not sentimentality. Let fairness sound like a practiced strength.",
+    "zh": "用道德上的沉稳来朗读，不要流于感伤。让公平听起来像一种经过练习的力量。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Story Beside Your Own",
+      "zh": "你自己的故事旁边"
+    },
+    "intro": {
+      "en": "This original passage explores how generous interpretation can improve difficult conversations without asking us to abandon truth or boundaries.",
+      "zh": "这篇原创文章探讨：宽厚的理解如何改善艰难对话，同时不要求我们放弃事实或边界。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Fastest Story",
+          "zh": "1. 最快出现的故事"
+        },
+        "text": "A message arrives without a greeting. A promise is missed. Someone interrupts before your sentence reaches its point. Almost instantly, the mind produces a story: careless, selfish, disrespectful. The speed is useful; it helps us detect danger and protect what matters. But speed is not the same as accuracy. The missing greeting may come from a crowded train. The broken promise may conceal a family crisis. The interruption may be nervous enthusiasm rather than contempt. None of these possibilities excuses harm. They simply remind us that an action and our first account of the action are not identical. Between them lies a narrow but important space where judgment can breathe.",
+        "coaching": {
+          "en": "Make the first three incidents brisk and concrete. Give the labels a hard edge, then slow into the alternative explanations.",
+          "zh": "前三件事要读得利落具体。标签要带一点锋利感，随后在其他解释处放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Add, Do Not Erase",
+          "zh": "2. 添加，而不是抹去"
+        },
+        "text": "Moral imagination does not erase your own experience. If a remark wounded you, generosity does not require you to call it harmless. Instead, place another possible story beside yours. “I felt dismissed, and perhaps she was defending herself against something I could not see.” The word and matters. It keeps two realities in the room. From there, a better question becomes possible: “When you answered before I finished, what was happening for you?” This question is neither an accusation disguised by a question mark nor an invitation to rewrite the event. It is a request for missing evidence. Sometimes the answer will soften your judgment. Sometimes it will confirm that a boundary is needed. In either case, you will respond to more of the truth.",
+        "coaching": {
+          "en": "Stress and in the paired sentence. Keep the quoted question open and direct, then read the two possible outcomes with equal weight.",
+          "zh": "在并列句中重读 and。引用的问题要开放而直接，两个可能结果要读得同样有分量。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Revise Without Shrinking",
+          "zh": "3. 修正，但不缩小自己"
+        },
+        "text": "Many of us fear revision because we confuse it with surrender. We imagine that changing our mind makes the earlier self look foolish. Yet a judgment corrected by evidence is not weakened; it has become more responsible. Say, “I understood your silence as indifference. I see now that you were trying not to speak in anger.” Or say, “I understand the pressure you were under, and the way you spoke to me was still unacceptable.” Both sentences have a backbone. One releases a mistaken charge; the other combines understanding with a limit. This is the voice worth building: spacious enough to admit another person's interior life, sturdy enough to name what happened, and humble enough to improve its account. We do not honor truth by gripping our first version. We honor it by giving reality the final word.",
+        "coaching": {
+          "en": "Let the two model sentences sound usable in real life. Build the three-part description steadily, and land firmly on final word.",
+          "zh": "两句示范要读得像现实中真正能说出口的话。三部分描述要稳步推进，并坚定落在 final word 上。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "contempt",
+      "meaning": {
+        "en": "the feeling that someone is unworthy of respect",
+        "zh": "轻蔑；认为某人不值得尊重"
+      },
+      "use": {
+        "en": "Do not mistake nervousness for contempt.",
+        "zh": "不要把紧张误认为轻蔑。"
+      }
+    },
+    {
+      "term": "conceal",
+      "meaning": {
+        "en": "to keep something hidden",
+        "zh": "隐藏；掩盖"
+      },
+      "use": {
+        "en": "A calm face can conceal real pressure.",
+        "zh": "平静的表情可能隐藏着真实压力。"
+      }
+    },
+    {
+      "term": "identical",
+      "meaning": {
+        "en": "exactly the same",
+        "zh": "完全相同的"
+      },
+      "use": {
+        "en": "An event and its explanation are not identical.",
+        "zh": "事件与对它的解释并不完全相同。"
+      }
+    },
+    {
+      "term": "dismissed",
+      "meaning": {
+        "en": "treated as unimportant or not worth attention",
+        "zh": "被轻视的；被当作不重要的"
+      },
+      "use": {
+        "en": "I felt dismissed when the topic changed.",
+        "zh": "话题被转开时，我感到自己被轻视了。"
+      }
+    },
+    {
+      "term": "revision",
+      "meaning": {
+        "en": "a change made after reconsidering something",
+        "zh": "修正；重新考虑后的改动"
+      },
+      "use": {
+        "en": "Good judgment remains open to revision.",
+        "zh": "良好的判断始终对修正保持开放。"
+      }
+    },
+    {
+      "term": "sturdy",
+      "meaning": {
+        "en": "strong and dependable",
+        "zh": "坚实可靠的"
+      },
+      "use": {
+        "en": "Set a boundary in sturdy, calm language.",
+        "zh": "用坚定平静的语言设立边界。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the endings audible in missed, dismissed, and corrected.",
+      "zh": "清楚读出 missed、dismissed 与 corrected 的词尾。"
+    },
+    {
+      "en": "Use contrastive stress in speed and accuracy, understanding and limit.",
+      "zh": "在 speed 与 accuracy、understanding 与 limit 中使用对比重音。"
+    },
+    {
+      "en": "Pause lightly around and perhaps so both ideas remain clear.",
+      "zh": "在 and perhaps 前后轻停顿，让两个观点都保持清晰。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with a voice that can be fair without becoming vague or small.",
+      "zh": "跟读时，用一种既公平、又不含糊或退缩的声音。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: distinguish facts from the fast story about them.",
+        "zh": "第一遍：区分事实与关于事实的快速故事。"
+      },
+      {
+        "en": "Pass two: hold both sides of each and sentence.",
+        "zh": "第二遍：稳稳托住每个 and 句子的两面。"
+      },
+      {
+        "en": "Pass three: make understanding and boundaries equally credible.",
+        "zh": "第三遍：让理解与边界同样可信。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What recent judgment might benefit from one additional possible story?",
+      "zh": "最近的哪一个判断，可能会因增加另一种可能的故事而变得更准确？"
+    },
+    {
+      "en": "How could you combine understanding with a clear boundary?",
+      "zh": "你怎样把理解与清晰的边界结合起来？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-the-other-story-room/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-the-other-story-room/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-the-other-story-room/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-the-other-story-room/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-the-other-story-room/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/give-the-other-story-room/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/give-the-other-story-room/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-the-other-story-room/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-the-other-story-room/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-the-other-story-room/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-the-other-story-room/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-the-other-story-room/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-the-other-story-room/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-the-other-story-room/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-the-other-story-room/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-the-other-story-room/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-the-other-story-room/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-the-other-story-room/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-the-other-story-room/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-the-other-story-room/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-the-other-story-room/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-the-other-story-room/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-the-other-story-room/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-the-other-story-room/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-the-other-story-room/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-the-other-story-room/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-the-other-story-room/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-the-other-story-room/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-the-other-story-room/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-the-other-story-room/clips/sources_0.mp3"
+    }
+  }
+}
