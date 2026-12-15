@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-the-question-a-workbench",
+  "title": {
+    "en": "Give the Question a Workbench",
+    "zh": "给问题一张工作台"
+  },
+  "subtitle": {
+    "en": "An original reflection on scientific curiosity, patient testing, and the dignity of changing your mind.",
+    "zh": "一篇原创美文：关于科学好奇心、耐心检验，以及改变想法的尊严。"
+  },
+  "tags": [
+    "Science",
+    "Curiosity",
+    "Evidence",
+    "Learning",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "Public-domain inspiration on experimental wonder and clear explanation; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中对实验之奇与清晰讲解的重视；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with bright precision. Let wonder sound active, observant, and willing to be corrected.",
+    "zh": "用明亮而精确的语气朗读。让惊奇听起来主动、善于观察，也愿意接受纠正。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Place Where Ideas Can Be Tested",
+      "zh": "让想法接受检验的地方"
+    },
+    "intro": {
+      "en": "This original passage considers how good questions become knowledge through observation, experiment, and honest revision.",
+      "zh": "这篇原创文章思考：好问题如何通过观察、实验与诚实修正，逐渐成为知识。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Notice What Resists the Story",
+          "zh": "1. 留意不肯配合故事的细节"
+        },
+        "text": "A question often arrives as a small resistance. The window fogs on the inside, although the morning is dry. One plant leans away from the lamp while the others reach toward it. A familiar recipe fails on a day when every step seemed correct. We are tempted to smooth these details into the story we already know. The scientific habit does the opposite: it gives the awkward fact a chair. Describe what happened before explaining why. Measure if you can. Repeat the observation. A mystery becomes workable when it is specific. Wonder is not a cloud around the mind; it is attention sharpened by the willingness to be surprised.",
+        "coaching": {
+          "en": "Let the concrete examples feel freshly noticed. Pause after Describe what happened, and brighten the final definition of wonder.",
+          "zh": "把具体例子读出刚刚发现的鲜活感。在 Describe what happened 后停顿，结尾对 wonder 的定义要明亮。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Build the Smallest Honest Test",
+          "zh": "2. 设计最小而诚实的检验"
+        },
+        "text": "An idea needs a workbench, not a throne. Ask what would be different if the idea were true. Change one condition rather than five. Keep a note of what you did, including the clumsy parts. The purpose of a test is not to make its maker look clever; it is to let reality answer clearly. Sometimes the answer is untidy. The result may be too small, the instrument too crude, or the question badly shaped. That is still information. Improve the tool, narrow the claim, and try again. Patient testing turns embarrassment into method.",
+        "coaching": {
+          "en": "Use clean, practical rhythm in the instructions. Contrast workbench with throne, then land firmly on embarrassment into method.",
+          "zh": "指令部分要读得清楚务实。突出 workbench 与 throne 的对比，结尾 embarrassment into method 要坚定。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Revision Show Strength",
+          "zh": "3. 让修正体现力量"
+        },
+        "text": "We sometimes speak as if changing the mind were a crack in character. In careful inquiry, revision is evidence of contact with the world. Say, “I expected this, but I observed that.” The sentence is not a confession of weakness. It is a record of learning. A trustworthy thinker does not cling to every first explanation; nor does she drift with every new opinion. She adjusts in proportion to the evidence. This balance creates a particular kind of voice: confident enough to propose, humble enough to test, and clear enough to show where uncertainty remains. Give your next question a workbench. What you build there may be knowledge, but it will also be intellectual character.",
+        "coaching": {
+          "en": "Make the quoted sentence simple and candid. Build steady emphasis through confident, humble, and clear.",
+          "zh": "引语要读得简单坦诚。confident、humble、clear 三处逐步加强重音。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "resistance",
+      "meaning": {
+        "en": "something that does not fit or agree easily",
+        "zh": "阻力；不轻易吻合的现象"
+      },
+      "use": {
+        "en": "The odd result offered useful resistance.",
+        "zh": "那个异常结果提供了有用的阻力。"
+      }
+    },
+    {
+      "term": "awkward",
+      "meaning": {
+        "en": "difficult to explain or handle neatly",
+        "zh": "棘手的；难以顺畅解释的"
+      },
+      "use": {
+        "en": "Do not hide the awkward fact.",
+        "zh": "不要掩盖那个难解释的事实。"
+      }
+    },
+    {
+      "term": "condition",
+      "meaning": {
+        "en": "a circumstance that affects a result",
+        "zh": "条件；会影响结果的情况"
+      },
+      "use": {
+        "en": "Change only one condition at a time.",
+        "zh": "每次只改变一个条件。"
+      }
+    },
+    {
+      "term": "crude",
+      "meaning": {
+        "en": "simple and not yet precise",
+        "zh": "粗糙的；尚不精确的"
+      },
+      "use": {
+        "en": "Our first measuring tool was crude.",
+        "zh": "我们最初的测量工具很粗糙。"
+      }
+    },
+    {
+      "term": "revision",
+      "meaning": {
+        "en": "a change made after reconsidering",
+        "zh": "修正；重新考虑后作出的改变"
+      },
+      "use": {
+        "en": "The new evidence required a revision.",
+        "zh": "新证据要求我们作出修正。"
+      }
+    },
+    {
+      "term": "in proportion to",
+      "meaning": {
+        "en": "according to the size or importance of something",
+        "zh": "与……相称；根据……的程度"
+      },
+      "use": {
+        "en": "Adjust your confidence in proportion to the evidence.",
+        "zh": "让你的信心程度与证据相称。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the /t/ endings clear in fact, test, and contact.",
+      "zh": "清楚读出 fact、test 和 contact 的词尾 /t/。"
+    },
+    {
+      "en": "Use a falling tone for the practical instructions: Measure. Repeat. Improve.",
+      "zh": "在实用指令 Measure、Repeat、Improve 上使用降调。"
+    },
+    {
+      "en": "Group the contrast naturally: confident enough to propose / humble enough to test.",
+      "zh": "自然分组朗读对比：confident enough to propose / humble enough to test。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a curious experimenter explaining each choice with clarity and delight.",
+      "zh": "跟读时，想象自己是一位好奇的实验者，清晰而愉快地解释每个选择。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each strange observation vivid and exact.",
+        "zh": "第一遍：把每个奇怪的观察读得生动而准确。"
+      },
+      {
+        "en": "Pass two: give the testing instructions a steady working rhythm.",
+        "zh": "第二遍：让检验步骤带着稳定的工作节奏。"
+      },
+      {
+        "en": "Pass three: make revision sound like disciplined strength.",
+        "zh": "第三遍：把修正读成一种有纪律的力量。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What small observation currently resists your favorite explanation?",
+      "zh": "眼下有什么小观察，正与您偏爱的解释不相吻合？"
+    },
+    {
+      "en": "How could you give one question a small, honest test this week?",
+      "zh": "本周你可以怎样为一个问题设计一次小而诚实的检验？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-the-question-a-workbench/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-the-question-a-workbench/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-the-question-a-workbench/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-the-question-a-workbench/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-the-question-a-workbench/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/give-the-question-a-workbench/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/give-the-question-a-workbench/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-the-question-a-workbench/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-the-question-a-workbench/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-the-question-a-workbench/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-the-question-a-workbench/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-the-question-a-workbench/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-the-question-a-workbench/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-the-question-a-workbench/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-the-question-a-workbench/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-the-question-a-workbench/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-the-question-a-workbench/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-the-question-a-workbench/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-the-question-a-workbench/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-the-question-a-workbench/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-the-question-a-workbench/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-the-question-a-workbench/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-the-question-a-workbench/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-the-question-a-workbench/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-the-question-a-workbench/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-the-question-a-workbench/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-the-question-a-workbench/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-the-question-a-workbench/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-the-question-a-workbench/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-the-question-a-workbench/clips/sources_0.mp3"
+    }
+  }
+}

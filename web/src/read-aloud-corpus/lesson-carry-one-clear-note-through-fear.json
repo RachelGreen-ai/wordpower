@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "carry-one-clear-note-through-fear",
+  "title": {
+    "en": "Carry One Clear Note Through Fear",
+    "zh": "带着一个清晰的音符穿过恐惧"
+  },
+  "subtitle": {
+    "en": "An original reflection on quiet courage, truthful speech, and acting before confidence feels complete.",
+    "zh": "一篇原创美文：关于安静的勇气、诚实表达，以及在信心尚未完整时依然行动。"
+  },
+  "tags": [
+    "Courage",
+    "Communication",
+    "Integrity",
+    "Action",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Souls of Black Folk",
+      "author": "W. E. B. Du Bois",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/408",
+      "note": {
+        "en": "Public-domain inspiration on voice, dignity, and courageous witness; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于声音、尊严与勇敢见证的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with quiet resolve. Courage here should sound steady and truthful, never theatrical.",
+    "zh": "用安静的决心朗读。这里的勇气应当坚定而诚实，不要戏剧化。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Note You Can Still Sing",
+      "zh": "你依然能够唱出的音符"
+    },
+    "intro": {
+      "en": "This original passage explores how courage becomes speakable when we choose one honest action instead of waiting to feel fearless.",
+      "zh": "这篇原创文章探讨：当我们不再等待无所畏惧，而是选择一个诚实行动时，勇气如何变得可表达。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Fear Is Not a Final Instruction",
+          "zh": "1. 恐惧不是最终指令"
+        },
+        "text": "Fear speaks quickly and in complete sentences. Do not raise the question. Do not enter the room. Do not admit what you want. Because the voice is urgent, we mistake it for authority. Yet fear is often a messenger, not a commander. It may be reporting risk, memory, or the possibility of embarrassment. Listen for the useful information, then decide what deserves to lead. Courage does not require silencing the body. The hands may shake; the breath may shorten. Your task is smaller and more practical: find the next honest action that can travel with the shaking.",
+        "coaching": {
+          "en": "Give fear’s commands a clipped rhythm. Slow down at messenger, not a commander, and make the final sentence practical.",
+          "zh": "恐惧的命令要读得短促。到 messenger, not a commander 时放慢，结尾要读得务实。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Choose One Clear Note",
+          "zh": "2. 选择一个清晰的音符"
+        },
+        "text": "In a difficult conversation, bravery may be one sentence spoken without decoration: “I disagree with this decision.” “I need more time.” “That joke made the room less safe.” A clear note does not contain the whole symphony, but it gives others something true to hear. Prepare the sentence. Remove the accusation that is not needed. Keep the detail that makes the meaning concrete. Then say it at a pace your breath can support. You are not performing fearlessness. You are placing one accurate piece of reality into the room.",
+        "coaching": {
+          "en": "Let each quoted sentence stand alone. Stress clear note, true, and accurate piece of reality.",
+          "zh": "让每个引语独立成句。重读 clear note、true 和 accurate piece of reality。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Action Educate the Voice",
+          "zh": "3. 让行动教会你的声音"
+        },
+        "text": "Confidence is often described as the cause of courageous action. Just as often, it is the result. You ask the question and discover that the room does not collapse. You name a boundary and hear your own voice remain calm. You begin the unfamiliar task and learn which part is truly difficult. Action returns evidence to the imagination. The next brave step may still feel uncomfortable, but it is no longer entirely unknown. Over time, the clear notes form a voice you recognize—not loud in every room, not certain about everything, but available when truth asks for company. Carry that voice forward. It does not need to defeat fear. It needs only to remain audible beside it.",
+        "coaching": {
+          "en": "Build gentle momentum through the three actions. End quietly, keeping audible beside it clear and unhurried.",
+          "zh": "三个行动要逐渐积累温和的动力。结尾放轻，audible beside it 要清晰从容。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "resolve",
+      "meaning": {
+        "en": "firm determination to do something",
+        "zh": "决心；坚定的意志"
+      },
+      "use": {
+        "en": "She spoke with quiet resolve.",
+        "zh": "她带着安静的决心开口。"
+      }
+    },
+    {
+      "term": "authority",
+      "meaning": {
+        "en": "the power or right to direct action",
+        "zh": "权威；指挥行动的力量"
+      },
+      "use": {
+        "en": "Urgency does not always equal authority.",
+        "zh": "紧迫感并不总等于权威。"
+      }
+    },
+    {
+      "term": "decoration",
+      "meaning": {
+        "en": "extra detail added for effect",
+        "zh": "修饰；为效果添加的额外内容"
+      },
+      "use": {
+        "en": "State the need without decoration.",
+        "zh": "不加修饰地说出你的需要。"
+      }
+    },
+    {
+      "term": "accusation",
+      "meaning": {
+        "en": "a claim that someone has done wrong",
+        "zh": "指责；声称某人做错了事"
+      },
+      "use": {
+        "en": "Remove the accusation and keep the fact.",
+        "zh": "去掉指责，保留事实。"
+      }
+    },
+    {
+      "term": "boundary",
+      "meaning": {
+        "en": "a limit that protects what is acceptable",
+        "zh": "界限；保护可接受范围的边界"
+      },
+      "use": {
+        "en": "He named the boundary calmly.",
+        "zh": "他平静地说清了界限。"
+      }
+    },
+    {
+      "term": "audible",
+      "meaning": {
+        "en": "loud or clear enough to be heard",
+        "zh": "听得见的；足够清晰可闻的"
+      },
+      "use": {
+        "en": "Her answer remained audible despite the noise.",
+        "zh": "尽管嘈杂，她的回答依然清晰可闻。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clear in asks, risks, and tasks.",
+      "zh": "清楚读出 asks、risks 和 tasks 中的辅音连缀。"
+    },
+    {
+      "en": "Use firm falling tones for the three quoted boundary sentences.",
+      "zh": "三个表达界限的引语都使用坚定的降调。"
+    },
+    {
+      "en": "Contrast not loud, not certain, but available with measured stress.",
+      "zh": "用有分寸的重音读出 not loud、not certain、but available 的对比。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as someone who feels fear and still chooses one truthful sentence.",
+      "zh": "跟读时，想象自己虽感到恐惧，仍选择说出一句真实的话。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make fear’s commands urgent but not all-powerful.",
+        "zh": "第一遍：把恐惧的命令读得急迫，但并非无所不能。"
+      },
+      {
+        "en": "Pass two: speak each clear note with calm, concrete force.",
+        "zh": "第二遍：用平静而具体的力量说出每个清晰音符。"
+      },
+      {
+        "en": "Pass three: let the ending sound quietly earned.",
+        "zh": "第三遍：让结尾听起来是一份安静赢得的力量。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What truthful sentence have you been waiting to feel fearless enough to say?",
+      "zh": "哪一句真实的话，你一直等到自己不再害怕才想说出口？"
+    },
+    {
+      "en": "What is the smallest honest action that can travel with your fear today?",
+      "zh": "今天，哪一个最小的诚实行动可以与你的恐惧同行？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/carry-one-clear-note-through-fear/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/carry-one-clear-note-through-fear/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/carry-one-clear-note-through-fear/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/carry-one-clear-note-through-fear/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/carry-one-clear-note-through-fear/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/carry-one-clear-note-through-fear/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/carry-one-clear-note-through-fear/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/carry-one-clear-note-through-fear/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/carry-one-clear-note-through-fear/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/carry-one-clear-note-through-fear/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/carry-one-clear-note-through-fear/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/carry-one-clear-note-through-fear/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/carry-one-clear-note-through-fear/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/carry-one-clear-note-through-fear/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/carry-one-clear-note-through-fear/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/carry-one-clear-note-through-fear/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/carry-one-clear-note-through-fear/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/carry-one-clear-note-through-fear/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/carry-one-clear-note-through-fear/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/carry-one-clear-note-through-fear/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/carry-one-clear-note-through-fear/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/carry-one-clear-note-through-fear/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/carry-one-clear-note-through-fear/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/carry-one-clear-note-through-fear/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/carry-one-clear-note-through-fear/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/carry-one-clear-note-through-fear/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/carry-one-clear-note-through-fear/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/carry-one-clear-note-through-fear/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/carry-one-clear-note-through-fear/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/carry-one-clear-note-through-fear/clips/sources_0.mp3"
+    }
+  }
+}

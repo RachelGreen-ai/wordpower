@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "leave-room-for-the-unseen-life",
+  "title": {
+    "en": "Leave Room for the Unseen Life",
+    "zh": "为未曾看见的人生留出空间"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, careful judgment, and the private histories carried by strangers.",
+    "zh": "一篇原创美文：关于道德想象、审慎判断，以及陌生人各自背负的隐秘经历。"
+  },
+  "tags": [
+    "Empathy",
+    "Judgment",
+    "Imagination",
+    "Community",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/145",
+      "note": {
+        "en": "Public-domain inspiration on sympathy and the complexity of ordinary lives; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中对同理心与普通人生复杂性的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with humane curiosity. Let each sentence widen the listener’s view without becoming sentimental.",
+    "zh": "用有人情味的好奇心朗读。让每句话拓宽听者的视野，但不要流于煽情。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Story Outside the Frame",
+      "zh": "画框之外的故事"
+    },
+    "intro": {
+      "en": "This original passage explores how restraint and imagination can make our judgments more accurate and our communities more humane.",
+      "zh": "这篇原创文章探讨：克制与想象力如何让判断更准确，也让共同生活更有人情味。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Quick Portrait",
+          "zh": "1. 匆忙画下的肖像"
+        },
+        "text": "We make portraits of strangers with astonishing speed. The colleague who misses a deadline becomes careless. The neighbor who avoids conversation becomes unfriendly. The driver who hesitates at a green light becomes an obstacle placed personally in our way. A single action fills the whole frame. Yet a life is never contained by the moment in which we happen to meet it. Behind the late reply may be a hospital corridor, a sleepless child, or simply a mind carrying more than it can arrange. We do not need to invent a tragic excuse for everyone. We need only remember that visible behavior is evidence, not the entire case.",
+        "coaching": {
+          "en": "Keep the opening examples brisk, then slow down at Yet a life. Stress evidence and entire case.",
+          "zh": "开头的例子读得利落；到 Yet a life 时放慢。重读 evidence 和 entire case。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Practice the Generous Question",
+          "zh": "2. 练习善意的提问"
+        },
+        "text": "Moral imagination begins with a question small enough to use: What might I not be seeing? The question does not erase standards or make every choice harmless. It interrupts the pleasure of instant certainty. Before correcting a teammate, ask what instruction was unclear. Before calling a child lazy, ask what part of the task feels impossible. Before dismissing an opponent, ask what fear gives the argument its force. Curiosity can be firm. It can name damage, protect a boundary, and still refuse to reduce a person to the damage done. This is not softness. It is accuracy with a wider lens.",
+        "coaching": {
+          "en": "Give each Before phrase equal weight. Make firm and wider lens sound grounded, not defensive.",
+          "zh": "每个 Before 句式都要读得均衡。firm 与 wider lens 要沉稳，不要带辩解感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Return Complexity to the Room",
+          "zh": "3. 把复杂性带回房间"
+        },
+        "text": "A community changes when people leave one another room to be more than their worst minute. Apology becomes possible because failure is not a permanent name. Disagreement becomes useful because an idea can be challenged without erasing its speaker. Even praise becomes more honest: we can admire courage without pretending the courageous person never trembles. The unseen life remains unseen; imagination is not mind-reading. It is a disciplined pause before the verdict, a refusal to make the world smaller for the convenience of our story. Carry that pause into the next crowded room. Someone there may need justice, someone may need patience, and nearly everyone will need to be seen in more than one light.",
+        "coaching": {
+          "en": "Let the parallel sentences build calmly. Pause before the verdict, then end with warm, spacious emphasis on more than one light.",
+          "zh": "让平行句平静地逐层推进。在 verdict 前停顿，结尾 more than one light 要温暖、开阔。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "portrait",
+      "meaning": {
+        "en": "a description or impression of a person",
+        "zh": "对一个人的描绘或印象"
+      },
+      "use": {
+        "en": "One mistake is not a complete portrait of her.",
+        "zh": "一次错误并不是她完整的写照。"
+      }
+    },
+    {
+      "term": "contained",
+      "meaning": {
+        "en": "fully held or expressed within something",
+        "zh": "被完全包含或表达在其中的"
+      },
+      "use": {
+        "en": "His life cannot be contained in one headline.",
+        "zh": "他的一生无法被一条标题概括。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "careful control of words or actions",
+        "zh": "克制；对言行的审慎控制"
+      },
+      "use": {
+        "en": "She answered the accusation with restraint.",
+        "zh": "她克制地回应了指责。"
+      }
+    },
+    {
+      "term": "interrupt",
+      "meaning": {
+        "en": "to stop a process briefly",
+        "zh": "打断；暂时中止某个过程"
+      },
+      "use": {
+        "en": "A good question can interrupt quick judgment.",
+        "zh": "一个好问题能打断仓促的判断。"
+      }
+    },
+    {
+      "term": "reduce",
+      "meaning": {
+        "en": "to treat something complex as if it were simple",
+        "zh": "把复杂事物简化看待"
+      },
+      "use": {
+        "en": "Do not reduce him to his worst decision.",
+        "zh": "不要用他最糟的一次决定来定义他。"
+      }
+    },
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "a firm judgment or decision",
+        "zh": "定论；明确的判断"
+      },
+      "use": {
+        "en": "Wait for more evidence before reaching a verdict.",
+        "zh": "在下定论前多等一些证据。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link the final consonant in might I and what instruction so the questions flow naturally.",
+      "zh": "在 might I 和 what instruction 中自然连读词尾辅音。"
+    },
+    {
+      "en": "Use contrastive stress in evidence, not the entire case.",
+      "zh": "在 evidence, not the entire case 中使用对比重音。"
+    },
+    {
+      "en": "Let the three-part ending breathe: justice / patience / more than one light.",
+      "zh": "让三段式结尾自然呼吸：justice / patience / more than one light。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a thoughtful neighbor choosing accuracy before certainty.",
+      "zh": "跟读时，想象自己是一位先求准确、后下定论的善意邻人。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the quick judgments sound familiar, not cruel.",
+        "zh": "第一遍：让仓促判断听起来熟悉，而非刻薄。"
+      },
+      {
+        "en": "Pass two: give the generous questions calm practical force.",
+        "zh": "第二遍：把善意的提问读出平静而实际的力量。"
+      },
+      {
+        "en": "Pass three: widen the final paragraph with warmth and restraint.",
+        "zh": "第三遍：用温暖与克制读出末段开阔的视野。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where have you formed a complete portrait from one visible moment?",
+      "zh": "你曾在哪里因为一个可见的瞬间，就勾勒出对某人的完整判断？"
+    },
+    {
+      "en": "What generous question could make one current judgment more accurate?",
+      "zh": "哪一个善意的问题，可以让你眼下的一项判断更准确？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/leave-room-for-the-unseen-life/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/leave-room-for-the-unseen-life/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/leave-room-for-the-unseen-life/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/leave-room-for-the-unseen-life/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/leave-room-for-the-unseen-life/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/leave-room-for-the-unseen-life/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/leave-room-for-the-unseen-life/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/leave-room-for-the-unseen-life/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/leave-room-for-the-unseen-life/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/leave-room-for-the-unseen-life/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/leave-room-for-the-unseen-life/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/leave-room-for-the-unseen-life/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/leave-room-for-the-unseen-life/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/leave-room-for-the-unseen-life/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/leave-room-for-the-unseen-life/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/leave-room-for-the-unseen-life/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/leave-room-for-the-unseen-life/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/leave-room-for-the-unseen-life/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/leave-room-for-the-unseen-life/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/leave-room-for-the-unseen-life/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/leave-room-for-the-unseen-life/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/leave-room-for-the-unseen-life/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/leave-room-for-the-unseen-life/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/leave-room-for-the-unseen-life/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/leave-room-for-the-unseen-life/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/leave-room-for-the-unseen-life/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/leave-room-for-the-unseen-life/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/leave-room-for-the-unseen-life/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/leave-room-for-the-unseen-life/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/leave-room-for-the-unseen-life/clips/sources_0.mp3"
+    }
+  }
+}
