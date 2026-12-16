@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "mend-the-seam-before-it-widens",
+  "title": {
+    "en": "Mend the Seam Before It Widens",
+    "zh": "趁裂缝尚小，及时缝补"
+  },
+  "subtitle": {
+    "en": "An original reflection on repair, apology, and the quiet courage of returning early.",
+    "zh": "一篇原创美文：关于修复、道歉，以及及时回头的安静勇气。"
+  },
+  "tags": [
+    "Repair",
+    "Communication",
+    "Courage",
+    "Trust",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Practice of the Presence of God",
+      "author": "Brother Lawrence",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/5657",
+      "note": {
+        "en": "Public-domain inspiration on faithful attention to small acts; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对日常小事与专注的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with steady warmth. Let the practical images stay simple, and allow the emotional turns to arrive without drama.",
+    "zh": "用稳定而温暖的语气朗读。让实际意象保持朴素，让情感转折自然抵达，不必夸张。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Skill of Early Repair",
+      "zh": "及时修复的能力"
+    },
+    "intro": {
+      "en": "This original passage considers why small repairs—of cloth, tools, and trust—deserve our best attention before damage becomes a story about permanence.",
+      "zh": "这篇原创文章思考：为何布料、工具与信任的小修补，都值得我们在损伤被误认为无法改变之前认真对待。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Loose Thread",
+          "zh": "1. 松开的线头"
+        },
+        "text": "A loose thread at the cuff seems too small to deserve the lamp, the needle, and five quiet minutes. We promise to mend it later. By evening it has caught on a door handle; by Friday the seam has opened enough to show the pale cloth beneath. Many forms of damage begin this way—not with catastrophe, but with a modest signal that arrives while we are busy. A hinge starts to complain. A friend answers more briefly than usual. A useful routine grows difficult for no clear reason. Care begins when we resist calling these signals trivial. We do not need to panic over every change. We need only become willing to look while the repair is still small, specific, and within reach.",
+        "coaching": {
+          "en": "Keep the opening domestic and unhurried. Gather energy through the short examples, then soften into the final sentence.",
+          "zh": "开头要有居家感，节奏从容。短例句逐步蓄力，最后一句则放柔。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Return Without a Speech",
+          "zh": "2. 不必长篇大论地回头"
+        },
+        "text": "Human seams are harder to see. Perhaps your joke landed badly, or impatience sharpened your voice. Pride may suggest two unhelpful choices: defend yourself at once, or wait until you can deliver a flawless apology. There is a third path. Return early and speak plainly. “That sounded harsher than I intended.” “I interrupted you. Please finish.” “I have been avoiding this conversation, and I would like to begin again.” Such sentences do not solve everything, but they reopen the room. They show that your dignity does not depend on pretending you never misstep. An early repair also protects the other person from carrying the entire burden of naming what went wrong. It is a small act of shared housekeeping: we notice the broken thing, bring it into the light, and decide together what it needs.",
+        "coaching": {
+          "en": "Give each quoted repair its own calm breath. Stress early and plainly, not flawless, and keep the housekeeping image warm.",
+          "zh": "每句修复关系的话都要独立、平静地呼吸。重读 early 与 plainly，而不是 flawless；读出 housekeeping 意象的温度。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Leave the Stitch Visible",
+          "zh": "3. 让针脚可见"
+        },
+        "text": "A good repair may leave a mark. The cup shows a fine line where it cracked; the coat carries a row of new stitches in slightly different blue. Trust, too, may return with a seam. This is not evidence that the repair failed. It is evidence that two people chose usefulness and truth over the fantasy of an untouched past. Of course, some breaks require distance, expertise, or an ending. Repair is not a command to remain where harm continues. But when goodwill is present, a visible stitch can become part of the object's strength. It reminds us to handle one another with greater accuracy. The mature promise is not “Nothing will ever tear.” It is quieter and more believable: “When I notice the thread loosening, I will not look away. I will bring patience, honest hands, and enough humility to begin.”",
+        "coaching": {
+          "en": "Slow down for the cracked cup and blue stitches. Make the boundary sentence firm, then close the final promise with grounded conviction.",
+          "zh": "描写裂杯与蓝色针脚时放慢。界限那一句要坚定，最后的承诺要沉稳有力。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "small or limited rather than dramatic",
+        "zh": "不大却值得注意的；适度的"
+      },
+      "use": {
+        "en": "The problem began with a modest warning.",
+        "zh": "问题始于一个并不起眼的警讯。"
+      }
+    },
+    {
+      "term": "trivial",
+      "meaning": {
+        "en": "too unimportant to deserve attention",
+        "zh": "微不足道的"
+      },
+      "use": {
+        "en": "Do not dismiss a repeated concern as trivial.",
+        "zh": "不要把反复出现的担忧视为微不足道。"
+      }
+    },
+    {
+      "term": "misstep",
+      "meaning": {
+        "en": "a mistake in judgment or behavior",
+        "zh": "失误；言行上的差错"
+      },
+      "use": {
+        "en": "She acknowledged the misstep quickly.",
+        "zh": "她很快承认了这次失误。"
+      }
+    },
+    {
+      "term": "reopen",
+      "meaning": {
+        "en": "to make possible again after a pause or closure",
+        "zh": "重新开启"
+      },
+      "use": {
+        "en": "A sincere question can reopen the conversation.",
+        "zh": "真诚的问题能重新开启对话。"
+      }
+    },
+    {
+      "term": "goodwill",
+      "meaning": {
+        "en": "a friendly intention to cooperate or help",
+        "zh": "善意；合作意愿"
+      },
+      "use": {
+        "en": "Repair is possible when goodwill remains.",
+        "zh": "善意尚存时，修复就有可能。"
+      }
+    },
+    {
+      "term": "grounded",
+      "meaning": {
+        "en": "calm, realistic, and emotionally steady",
+        "zh": "踏实沉稳的"
+      },
+      "use": {
+        "en": "Her response was compassionate and grounded.",
+        "zh": "她的回应既有同理心，又沉稳务实。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in loose thread, shared housekeeping, and honest hands.",
+      "zh": "清楚读出 loose thread、shared housekeeping 与 honest hands 的词尾辅音。"
+    },
+    {
+      "en": "Use a gentle fall for the three quoted repairs so they sound sincere, not defensive.",
+      "zh": "三句修复关系的话使用轻柔降调，听起来真诚而不防御。"
+    },
+    {
+      "en": "Contrast untouched past with visible stitch and look away with begin.",
+      "zh": "对比重读 untouched past 与 visible stitch、look away 与 begin。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with the composed honesty of someone willing to repair without performing remorse.",
+      "zh": "跟读时，带着一种愿意修复却不表演悔意的沉着诚实。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the practical images crisp and conversational.",
+        "zh": "第一遍：把实际意象读得清楚自然。"
+      },
+      {
+        "en": "Pass two: make every repair sentence direct but gentle.",
+        "zh": "第二遍：每句修复关系的话都要直接而温和。"
+      },
+      {
+        "en": "Pass three: build toward the final promise without rushing.",
+        "zh": "第三遍：不慌不忙地推进到最后的承诺。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What small signal in a relationship deserves your attention now?",
+      "zh": "一段关系中，哪个细微信号此刻值得你留意？"
+    },
+    {
+      "en": "What plain sentence could begin a repair without demanding an immediate result?",
+      "zh": "哪一句朴实的话，能开启修复而不强求立刻见效？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/mend-the-seam-before-it-widens/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/mend-the-seam-before-it-widens/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/mend-the-seam-before-it-widens/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/mend-the-seam-before-it-widens/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/mend-the-seam-before-it-widens/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/mend-the-seam-before-it-widens/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/mend-the-seam-before-it-widens/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/mend-the-seam-before-it-widens/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/mend-the-seam-before-it-widens/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/mend-the-seam-before-it-widens/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/mend-the-seam-before-it-widens/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/mend-the-seam-before-it-widens/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/mend-the-seam-before-it-widens/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/mend-the-seam-before-it-widens/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/mend-the-seam-before-it-widens/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/mend-the-seam-before-it-widens/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/mend-the-seam-before-it-widens/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/mend-the-seam-before-it-widens/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/mend-the-seam-before-it-widens/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/mend-the-seam-before-it-widens/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/mend-the-seam-before-it-widens/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/mend-the-seam-before-it-widens/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/mend-the-seam-before-it-widens/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/mend-the-seam-before-it-widens/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/mend-the-seam-before-it-widens/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/mend-the-seam-before-it-widens/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/mend-the-seam-before-it-widens/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/mend-the-seam-before-it-widens/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/mend-the-seam-before-it-widens/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/mend-the-seam-before-it-widens/clips/sources_0.mp3"
+    }
+  }
+}

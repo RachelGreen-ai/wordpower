@@ -119,6 +119,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Give Courage a Small Job](https://wordpower-seven.vercel.app/read-aloud/give-courage-a-small-job): An original reflection on practical courage, useful leadership, and beginning before confidence arrives.
 - [Give the Child a Real Task](https://wordpower-seven.vercel.app/read-aloud/give-the-child-a-real-task): An original reflection on trust, capable hands, and the dignity of contributing to family life.
 - [Give the Day a Clean Ending](https://wordpower-seven.vercel.app/read-aloud/give-the-day-a-clean-ending): An original reflection on evening attention, honest closure, and the quiet art of beginning again.
+- [Give the Experiment Another Morning](https://wordpower-seven.vercel.app/read-aloud/give-the-experiment-another-morning): An original reflection on patient inquiry, useful failure, and learning to notice what the result is actually saying.
 - [Give the Idea a Smaller Room](https://wordpower-seven.vercel.app/read-aloud/give-the-idea-a-smaller-room): An original reflection on how creative limits can turn hesitation into invention.
 - [Give the Other Story Room](https://wordpower-seven.vercel.app/read-aloud/give-the-other-story-room): An original reflection on moral imagination, disagreement, and the strength to revise a judgment.
 - [Give the Question a Workbench](https://wordpower-seven.vercel.app/read-aloud/give-the-question-a-workbench): An original reflection on scientific curiosity, patient testing, and the dignity of changing your mind.
@@ -164,6 +165,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Keep the Point, Lower the Heat](https://wordpower-seven.vercel.app/read-aloud/keep-the-point-lower-the-heat): An original reflection on calm communication, useful boundaries, and language that stays clear under pressure.
 - [Keep the Promise You Can Hear](https://wordpower-seven.vercel.app/read-aloud/keep-the-promise-you-can-hear): An original reflection on self-trust, quiet commitments, and becoming credible to yourself.
 - [Keep the Question Warm](https://wordpower-seven.vercel.app/read-aloud/keep-the-question-warm): An original reflection on parenting, patient attention, and a child's living curiosity.
+- [Keep Your Own Small Compass](https://wordpower-seven.vercel.app/read-aloud/keep-your-own-small-compass): An original reflection on self-trust, borrowed certainty, and choosing a direction you can honestly inhabit.
 - [Lead from the Work](https://wordpower-seven.vercel.app/read-aloud/lead-from-the-work): An original reflection on credibility, shared labor, and leadership close to the ground.
 - [Learn at the Speed of Roots](https://wordpower-seven.vercel.app/read-aloud/learn-at-the-speed-of-roots): An original reflection on patient study, durable skill, and the quiet work beneath visible progress.
 - [Learn the Grain of the Work](https://wordpower-seven.vercel.app/read-aloud/learn-the-grain-of-the-work): An original reflection on apprenticeship, useful ambition, and knowledge earned through the hands.
@@ -269,6 +271,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Make the Question Touch the World](https://wordpower-seven.vercel.app/read-aloud/make-the-question-touch-the-world): An original reflection on experiment, useful failure, and the craft of learning from reality.
 - [Make the Work Worthy of Hands](https://wordpower-seven.vercel.app/read-aloud/make-the-work-worthy-of-hands): An original reflection on craft, useful beauty, and the dignity hidden in careful work.
 - [Make Your Work a Better Teacher](https://wordpower-seven.vercel.app/read-aloud/make-your-work-a-better-teacher): An original reflection on useful work, apprenticeship, and turning ordinary tasks into durable learning.
+- [Mend the Seam Before It Widens](https://wordpower-seven.vercel.app/read-aloud/mend-the-seam-before-it-widens): An original reflection on repair, apology, and the quiet courage of returning early.
 - [Mend the Small Tear](https://wordpower-seven.vercel.app/read-aloud/mend-the-small-tear): An original reflection on friendship, repair, and the courage to return before distance hardens.
 - [A Strong Mind Can Return.](https://wordpower-seven.vercel.app/read-aloud/mind-that-can-return): A Stoic-inspired passage for practicing composure, judgment, and the voice of quiet self-command.
 - [Name the Next True Thing](https://wordpower-seven.vercel.app/read-aloud/name-the-next-true-thing): An original reflection on calm communication, uncertainty, and the discipline of speaking clearly under pressure.

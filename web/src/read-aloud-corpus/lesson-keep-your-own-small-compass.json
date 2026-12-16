@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "keep-your-own-small-compass",
+  "title": {
+    "en": "Keep Your Own Small Compass",
+    "zh": "守住你自己的小小罗盘"
+  },
+  "subtitle": {
+    "en": "An original reflection on self-trust, borrowed certainty, and choosing a direction you can honestly inhabit.",
+    "zh": "一篇原创美文：关于自我信任、借来的确定感，以及选择一条自己能真诚生活其中的方向。"
+  },
+  "tags": [
+    "Self-trust",
+    "Choice",
+    "Integrity",
+    "Growth",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Conduct of Life",
+      "author": "Ralph Waldo Emerson",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/39827",
+      "note": {
+        "en": "Public-domain inspiration on character and independent judgment; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对品格与独立判断的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read in a reflective, grounded voice. Let questions open naturally, and give the decisive sentences a calm downward finish.",
+    "zh": "用沉思而踏实的声音朗读。问题要自然打开，表达决定的句子则以平静的降调收束。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Direction You Can Inhabit",
+      "zh": "一条你能够安住其中的方向"
+    },
+    "intro": {
+      "en": "This original passage explores how self-trust grows—not from ignoring advice, but from learning which guidance can become honestly our own.",
+      "zh": "这篇原创文章探讨自我信任如何生长：不是拒绝建议，而是辨认哪些指引能够诚实地成为自己的选择。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Loud Map",
+          "zh": "1. 喧闹的地图"
+        },
+        "text": "At certain crossroads, everyone seems to carry a map for you. One person points toward security, another toward prestige, a third toward the road she regrets not taking. Their advice may be generous and intelligent. It may also be shaped by weather you have never lived through. If you collect enough opinions, the page becomes dark with arrows. Movement feels impossible, not because no path exists, but because too many borrowed directions are speaking at once. Self-trust does not require you to throw the maps away. Lay them on the table. Ask what each person can see from where they stand, and what remains invisible to them. Gratitude and discernment can share the same chair. You can receive another person's wisdom without handing over the authorship of your life.",
+        "coaching": {
+          "en": "Let the competing directions sound lively, then slow down at Lay them on the table. Warm the final sentence without making it rebellious.",
+          "zh": "读出各种方向彼此竞争的活力，到 Lay them on the table 时放慢。最后一句要温暖，不要读成反叛。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Read the Small Needle",
+          "zh": "2. 读懂那根小小的指针"
+        },
+        "text": "Your own compass rarely shouts. It may appear as energy that returns when you discuss a difficult project, or as a quiet resistance when praise asks you to become someone narrower. It may be the sentence you keep writing in the margin: I want more time with people, more work with my hands, more room to think deeply. These signals are not commands. They are evidence. Test them against reality. What sacrifices would the direction require? Which daily tasks belong to it, after the attractive title is removed? Can you respect the person you become while doing them? A trustworthy choice can survive this questioning. Indeed, examination gives intuition a stronger spine. The needle becomes useful when we pair its faint movement with facts, practice, and honest conversation.",
+        "coaching": {
+          "en": "Use a softer tone for the compass signals. Make the practical questions clean and direct, then give stronger spine a little weight.",
+          "zh": "罗盘信号部分用更柔和的语气。实际问题要清楚直接，并稍稍重读 stronger spine。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Walk Far Enough to Learn",
+          "zh": "3. 走得足够远，才能学会"
+        },
+        "text": "No compass removes uncertainty. You may choose thoughtfully and still discover that the work empties you, the city does not fit, or the role belongs to an earlier version of yourself. This discovery is not proof that you should never have trusted yourself. Judgment matures through contact with consequence. Make the best choice available, walk it with attention, and remain willing to revise. The crucial distinction is between changing direction because experience has taught you and abandoning direction because someone else's confidence has made you ashamed. One is learning; the other is surrender. Over time, self-trust becomes less like a triumphant feeling and more like a relationship you maintain. You listen, test, decide, and return. The small compass does not promise a painless road. It promises that the steps, including the necessary turns, can still belong to you.",
+        "coaching": {
+          "en": "Keep the opening sober but not regretful. Mark the distinction between learning and surrender, then finish with quiet ownership.",
+          "zh": "开头要清醒但不懊悔。清楚区分 learning 与 surrender，结尾读出安静的自主感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "prestige",
+      "meaning": {
+        "en": "respect and status gained from success or reputation",
+        "zh": "声望；社会地位"
+      },
+      "use": {
+        "en": "Prestige alone cannot choose a meaningful career.",
+        "zh": "声望本身无法替你选择有意义的事业。"
+      }
+    },
+    {
+      "term": "discernment",
+      "meaning": {
+        "en": "the ability to judge what is true or appropriate",
+        "zh": "辨别力；判断力"
+      },
+      "use": {
+        "en": "Good advice still requires discernment.",
+        "zh": "再好的建议也需要辨别力。"
+      }
+    },
+    {
+      "term": "authorship",
+      "meaning": {
+        "en": "responsibility for creating or directing something",
+        "zh": "主导权；创作责任"
+      },
+      "use": {
+        "en": "Keep the authorship of your own decision.",
+        "zh": "保留对自己决定的主导权。"
+      }
+    },
+    {
+      "term": "intuition",
+      "meaning": {
+        "en": "understanding felt before it is fully explained",
+        "zh": "直觉"
+      },
+      "use": {
+        "en": "Test intuition with evidence and experience.",
+        "zh": "用证据与经验检验直觉。"
+      }
+    },
+    {
+      "term": "consequence",
+      "meaning": {
+        "en": "a result produced by an action or choice",
+        "zh": "后果；结果"
+      },
+      "use": {
+        "en": "Judgment grows through contact with consequence.",
+        "zh": "判断力在面对后果的过程中成长。"
+      }
+    },
+    {
+      "term": "revise",
+      "meaning": {
+        "en": "to reconsider and change in light of new information",
+        "zh": "修正；重新调整"
+      },
+      "use": {
+        "en": "A wise person remains willing to revise.",
+        "zh": "明智的人始终愿意修正判断。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the stress clear in prestige, discernment, intuition, and consequence.",
+      "zh": "清楚掌握 prestige、discernment、intuition 与 consequence 的重音。"
+    },
+    {
+      "en": "Link smoothly in authorship of your life and version of yourself.",
+      "zh": "自然连读 authorship of your life 与 version of yourself。"
+    },
+    {
+      "en": "Contrast borrowed directions with your own compass, and learning with surrender.",
+      "zh": "对比重读 borrowed directions 与 your own compass、learning 与 surrender。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with thoughtful independence: receptive to wisdom, but responsible for the final direction.",
+      "zh": "跟读时保持审慎的独立：愿意吸收智慧，也愿意为最终方向负责。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the map and compass imagery vivid.",
+        "zh": "第一遍：把地图与罗盘的意象读鲜明。"
+      },
+      {
+        "en": "Pass two: open the practical questions with genuine inquiry.",
+        "zh": "第二遍：用真正的探究感读出实际问题。"
+      },
+      {
+        "en": "Pass three: make the final ownership calm rather than triumphant.",
+        "zh": "第三遍：让结尾的自主感平静，而非高调胜利。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which borrowed direction is currently louder than your own evidence?",
+      "zh": "眼下，哪一个借来的方向比你自己的证据更响亮？"
+    },
+    {
+      "en": "What small real-world test could help you read your compass more accurately?",
+      "zh": "哪一个小型现实测试，能帮助你更准确地读懂自己的罗盘？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/keep-your-own-small-compass/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/keep-your-own-small-compass/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/keep-your-own-small-compass/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/keep-your-own-small-compass/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/keep-your-own-small-compass/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/keep-your-own-small-compass/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/keep-your-own-small-compass/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/keep-your-own-small-compass/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/keep-your-own-small-compass/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/keep-your-own-small-compass/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/keep-your-own-small-compass/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/keep-your-own-small-compass/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/keep-your-own-small-compass/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/keep-your-own-small-compass/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/keep-your-own-small-compass/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/keep-your-own-small-compass/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/keep-your-own-small-compass/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/keep-your-own-small-compass/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/keep-your-own-small-compass/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/keep-your-own-small-compass/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/keep-your-own-small-compass/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/keep-your-own-small-compass/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/keep-your-own-small-compass/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/keep-your-own-small-compass/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/keep-your-own-small-compass/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/keep-your-own-small-compass/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/keep-your-own-small-compass/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/keep-your-own-small-compass/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/keep-your-own-small-compass/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/keep-your-own-small-compass/clips/sources_0.mp3"
+    }
+  }
+}

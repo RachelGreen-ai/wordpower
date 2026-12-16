@@ -1,0 +1,231 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-the-experiment-another-morning",
+  "title": {
+    "en": "Give the Experiment Another Morning",
+    "zh": "再给实验一个清晨"
+  },
+  "subtitle": {
+    "en": "An original reflection on patient inquiry, useful failure, and learning to notice what the result is actually saying.",
+    "zh": "一篇原创美文：关于耐心探究、有价值的失败，以及听懂结果真正表达的内容。"
+  },
+  "tags": [
+    "Science",
+    "Patience",
+    "Learning",
+    "Craft",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Experimental Researches in Electricity, Volume 1",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14986",
+      "note": {
+        "en": "Public-domain inspiration on disciplined experiment and observation; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对严谨实验与观察的记录；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert patience. Keep technical images concrete, and let curiosity—not certainty—carry the sentences forward.",
+    "zh": "带着警觉的耐心朗读。让技术意象具体清楚，让好奇而非确定感推动句子向前。"
+  },
+  "passage": {
+    "title": {
+      "en": "What the Failed Trial Knows",
+      "zh": "失败的试验知道什么"
+    },
+    "intro": {
+      "en": "This original passage enters a quiet workshop where an unwanted result becomes useful once the observer stops arguing with it.",
+      "zh": "这篇原创文章走进一间安静的工作室：当观察者不再与结果争辩，意外结果便开始显出价值。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Empty Line",
+          "zh": "1. 空白的刻度线"
+        },
+        "text": "The apparatus is ready before sunrise: glass tube, copper wire, a shallow dish, and a page ruled into careful columns. You expect the needle to move. It does not. You tighten one connection, warm the glass between your palms, and try again. Still nothing. The empty line on the page feels almost personal, as if the experiment has refused your invitation. Yet a blank result is not an empty event. The room had a temperature. The wire had a length. Your hand introduced a small vibration when you closed the switch. If the expected motion did not appear, something about the arrangement prevented it—or the expectation was wrong. Science begins to deepen at precisely this uncomfortable point, when disappointment stops being a verdict and becomes a description that can be made more exact.",
+        "coaching": {
+          "en": "Make the first images clean and measured. Let Still nothing land fully, then warm into curiosity through the final sentence.",
+          "zh": "开头的意象要干净、节制。让 Still nothing 充分落下，再在最后一句转入温暖的好奇。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Change One Thing",
+          "zh": "2. 一次只改一件事"
+        },
+        "text": "Impatience loves a crowded correction. Replace the wire, brighten the lamp, move the table, alter the timing—and if the needle finally jumps, you have gained a result but lost the reason. Patient inquiry makes a smaller move. Change one condition and keep the others steady. Record what happened without flattering your theory. Repeat the trial when the room is cooler. Invite another pair of hands to follow the same steps. This discipline can feel slow because it refuses the excitement of a lucky answer. In return, it gives something more durable: a path that another person can walk. The aim is not to make nature agree with us. It is to arrange our attention so carefully that nature has a fair chance to disagree.",
+        "coaching": {
+          "en": "Accelerate the crowded list, then become deliberate at Change one condition. Give the closing contrast quiet authority.",
+          "zh": "混乱的修改清单要加速，读到 Change one condition 时转为审慎。结尾的对比要有安静的权威感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Return With Better Eyes",
+          "zh": "3. 带着更好的眼光回来"
+        },
+        "text": "By late afternoon, the page may still contain more questions than answers. Leave the apparatus safe, write down the exact uncertainty, and go home. Rest is not abandonment. During the night, the mind loosens its grip on the result it wanted. In the morning you may notice a faint stain near the contact point, or realize that the scale measures too coarsely for the change you seek. You begin again, not from zero, but from a more honest map of the problem. This rhythm belongs beyond the laboratory. A lesson plan, a new habit, a difficult design, even a conversation can fail to produce the response we imagined. Before declaring the attempt useless, ask what remained constant, what changed, and what you can test with greater care. Progress often enters quietly, disguised as the second morning we almost did not grant ourselves.",
+        "coaching": {
+          "en": "Let the night-to-morning transition breathe. Keep the broader examples conversational, and finish with a sense of earned discovery.",
+          "zh": "让夜晚到清晨的转换充分呼吸。后面的生活例子要自然口语化，结尾读出经过努力才获得的发现感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "apparatus",
+      "meaning": {
+        "en": "a set of equipment used for a particular task",
+        "zh": "仪器；一套设备"
+      },
+      "use": {
+        "en": "Check the apparatus before beginning the trial.",
+        "zh": "开始试验前先检查仪器。"
+      }
+    },
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "a final judgment or decision",
+        "zh": "最终判断；结论"
+      },
+      "use": {
+        "en": "Treat the setback as information, not a verdict.",
+        "zh": "把挫折当作信息，而不是最终判决。"
+      }
+    },
+    {
+      "term": "condition",
+      "meaning": {
+        "en": "a factor that affects how something happens",
+        "zh": "条件；影响因素"
+      },
+      "use": {
+        "en": "We changed one condition at a time.",
+        "zh": "我们每次只改变一个条件。"
+      }
+    },
+    {
+      "term": "durable",
+      "meaning": {
+        "en": "able to remain useful or reliable for a long time",
+        "zh": "持久可靠的"
+      },
+      "use": {
+        "en": "Careful methods produce durable knowledge.",
+        "zh": "严谨的方法会产生持久可靠的知识。"
+      }
+    },
+    {
+      "term": "coarsely",
+      "meaning": {
+        "en": "in a way that lacks fine detail or precision",
+        "zh": "粗略地；精度不足地"
+      },
+      "use": {
+        "en": "The old scale measures too coarsely.",
+        "zh": "这把旧刻度尺测量得过于粗略。"
+      }
+    },
+    {
+      "term": "constant",
+      "meaning": {
+        "en": "something kept unchanged during a process",
+        "zh": "保持不变的因素；常量"
+      },
+      "use": {
+        "en": "Keep the temperature constant during the test.",
+        "zh": "测试过程中保持温度不变。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the stress clear in apparatus, experiment, and uncertainty.",
+      "zh": "清楚掌握 apparatus、experiment 与 uncertainty 的重音。"
+    },
+    {
+      "en": "Link naturally in change one condition and another pair of hands.",
+      "zh": "自然连读 change one condition 与 another pair of hands。"
+    },
+    {
+      "en": "Contrast expected with appeared, and lucky answer with durable path.",
+      "zh": "对比重读 expected 与 appeared、lucky answer 与 durable path。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with the precise calm of a patient investigator.",
+      "zh": "跟读时，带着耐心研究者的精准与从容。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: articulate every object and action clearly.",
+        "zh": "第一遍：清楚读出每件物品与每个动作。"
+      },
+      {
+        "en": "Pass two: make the contrasts in method easy to hear.",
+        "zh": "第二遍：让方法上的对比清晰可辨。"
+      },
+      {
+        "en": "Pass three: let the final discovery sound earned, not announced.",
+        "zh": "第三遍：让最后的发现听起来是努力所得，而非凭空宣告。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What recent failure could become more useful if you described it precisely?",
+      "zh": "最近哪次失败，若被更准确地描述，会变得更有价值？"
+    },
+    {
+      "en": "What is one condition you could change while keeping the rest steady?",
+      "zh": "你可以只改变哪个条件，同时保持其他因素稳定？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-the-experiment-another-morning/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-the-experiment-another-morning/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-the-experiment-another-morning/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-the-experiment-another-morning/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-the-experiment-another-morning/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/give-the-experiment-another-morning/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/give-the-experiment-another-morning/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-the-experiment-another-morning/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-the-experiment-another-morning/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-the-experiment-another-morning/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-the-experiment-another-morning/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-the-experiment-another-morning/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-the-experiment-another-morning/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-the-experiment-another-morning/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-the-experiment-another-morning/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-the-experiment-another-morning/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-the-experiment-another-morning/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-the-experiment-another-morning/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-the-experiment-another-morning/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-the-experiment-another-morning/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-the-experiment-another-morning/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-the-experiment-another-morning/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-the-experiment-another-morning/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-the-experiment-another-morning/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-the-experiment-another-morning/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-the-experiment-another-morning/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-the-experiment-another-morning/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-the-experiment-another-morning/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-the-experiment-another-morning/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-the-experiment-another-morning/clips/sources_0.mp3"
+    }
+  }
+}
