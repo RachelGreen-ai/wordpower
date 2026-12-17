@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "put-the-facts-on-a-clear-table",
+  "title": {
+    "en": "Put the Facts on a Clear Table",
+    "zh": "把事实放在一张清楚的桌上"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm disagreement, exact language, and the courage to seek clarity without humiliation.",
+    "zh": "一篇原创美文：关于冷静分歧、准确语言，以及不羞辱他人而追求清晰的勇气。"
+  },
+  "tags": [
+    "Communication",
+    "Courage",
+    "Clarity",
+    "Leadership"
+  ],
+  "sources": [
+    {
+      "title": "On Liberty",
+      "author": "John Stuart Mill",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "note": {
+        "en": "Public-domain inspiration on open disagreement and the correction of judgment; this passage is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于开放分歧与修正判断的思考；本文为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with calm authority. Keep each distinction exact, and never let firmness harden into contempt.",
+    "zh": "用沉静而有分量的声音朗读。每个区分都要准确，但坚定不要变成轻蔑。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Conversation Strong Enough for Truth",
+      "zh": "一场足以承受真相的对话"
+    },
+    "intro": {
+      "en": "This original passage explores how to make disagreement more truthful by lowering heat, narrowing claims, and protecting dignity.",
+      "zh": "这篇原创文章探讨：如何通过降低温度、缩小断言并保护尊严，让分歧更接近事实。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Clear the Table",
+          "zh": "1. 清理桌面"
+        },
+        "text": "A difficult conversation often arrives carrying too much. Yesterday’s disappointment sits beside today’s mistake. A rumor leans against a fact. The fear of what might happen is spoken as though it has already happened. Before solving anything, clear the table. Name the decision in front of you. Separate what you observed from what you inferred. Ask which part the other person disputes. This is not a retreat from seriousness. It is how seriousness becomes usable. When every grievance enters at once, even an honest listener can only defend. A clear table gives the truth somewhere to stand.",
+        "coaching": {
+          "en": "Make the opening objects visible but restrained. Slow the three practical instructions, then land firmly on somewhere to stand.",
+          "zh": "开头的物件要清晰但克制。三个实用指令要放慢，最后 somewhere to stand 要稳稳落下。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Use a Sentence Small Enough to Test",
+          "zh": "2. 使用小到可以检验的句子"
+        },
+        "text": "Anger prefers enormous sentences: You never listen. Everyone knows. Nothing will change. Their size gives them force but removes their accuracy. Try a sentence small enough to test: During the last two meetings, you answered before I finished. Now the conversation has dates, actions, and room for correction. Perhaps the memory is incomplete. Perhaps the pattern is real. Either way, both people can examine the same object. Precision does not weaken feeling. It prevents feeling from hiring facts it has not earned. Exact language is one form of respect because it limits the accusation to what can be honestly carried.",
+        "coaching": {
+          "en": "Contrast the three enormous sentences with the measured example. Emphasize dates, actions, and room for correction.",
+          "zh": "鲜明对比三个巨大的断言与克制的例句。强调 dates、actions、room for correction。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Refuse the Cheap Victory",
+          "zh": "3. 拒绝廉价的胜利"
+        },
+        "text": "It is possible to win the room and lose the truth. A clever interruption earns laughter. A private weakness, exposed at the right moment, makes the opponent retreat. The audience may reward us, yet the actual question has gone unanswered. Humiliation is a poor instrument for learning because it teaches people to hide evidence that threatens them. If your case is strong, it does not need another person to become small. Ask the hard question without sharpening it into a weapon. Leave a path for revision that does not require public surrender. The goal is not comfort. The goal is candor that can survive tomorrow.",
+        "coaching": {
+          "en": "Keep the examples cool and unsensational. Give the final distinction between comfort and candor quiet force.",
+          "zh": "例子要冷静，不要煽动。结尾 comfort 与 candor 的区分要有安静的力量。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. End With the Next Honest Move",
+          "zh": "4. 以诚实的下一步收尾"
+        },
+        "text": "Not every disagreement ends in agreement. Sometimes the responsible result is a boundary, a delayed decision, or a written record of what remains disputed. Say what changed in your understanding and what did not. Name the evidence that would change your mind. Choose the next action and the time to revisit it. These sentences keep conflict from dissolving into mood. They also reveal whether we came to discover something or merely to be declared right. Courage in conversation is not a louder voice. It is the ability to place the facts on a clear table, keep dignity in the room, and return when more truth is available.",
+        "coaching": {
+          "en": "Read the practical outcomes evenly. Build through the final three-part sentence and end on available, not on triumph.",
+          "zh": "几个实际结果要读得平衡。最后三部分逐步推进，落在 available 上，而不是胜利感上。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "infer",
+      "meaning": {
+        "en": "Reach a conclusion from evidence rather than direct observation.",
+        "zh": "推断；根据证据而非直接观察得出结论。"
+      },
+      "use": {
+        "en": "We inferred concern from her silence.",
+        "zh": "我们从她的沉默中推断出担忧。"
+      }
+    },
+    {
+      "term": "grievance",
+      "meaning": {
+        "en": "A complaint about unfair or harmful treatment.",
+        "zh": "不满；对不公或伤害性对待的抱怨。"
+      },
+      "use": {
+        "en": "He explained the grievance without exaggeration.",
+        "zh": "他没有夸张地说明了自己的不满。"
+      }
+    },
+    {
+      "term": "precision",
+      "meaning": {
+        "en": "The quality of being exact and accurate.",
+        "zh": "精确；准确无误的品质。"
+      },
+      "use": {
+        "en": "Precision made the criticism easier to answer.",
+        "zh": "准确的表达让这项批评更容易回应。"
+      }
+    },
+    {
+      "term": "humiliation",
+      "meaning": {
+        "en": "The painful feeling of being made to appear foolish or small.",
+        "zh": "羞辱；被迫显得愚蠢或渺小的痛苦感受。"
+      },
+      "use": {
+        "en": "Correction does not require humiliation.",
+        "zh": "纠正不需要羞辱。"
+      }
+    },
+    {
+      "term": "candor",
+      "meaning": {
+        "en": "Honest, direct expression without deception.",
+        "zh": "坦诚；不欺瞒的直接表达。"
+      },
+      "use": {
+        "en": "Her candor improved the difficult meeting.",
+        "zh": "她的坦诚改善了那场艰难会议。"
+      }
+    },
+    {
+      "term": "revisit",
+      "meaning": {
+        "en": "Return to a subject for further thought or discussion.",
+        "zh": "重新讨论；回到某个话题继续思考。"
+      },
+      "use": {
+        "en": "We will revisit the decision on Friday.",
+        "zh": "我们周五会重新讨论这个决定。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use clean contrastive stress in observed and inferred.",
+      "zh": "在 observed 与 inferred 中使用清晰的对比重音。"
+    },
+    {
+      "en": "Keep the repeated endings crisp in dates, actions, and facts.",
+      "zh": "清楚读出 dates、actions、facts 的词尾。"
+    },
+    {
+      "en": "Lower your pitch, not your clarity, through the final sentence.",
+      "zh": "最后一句降低音高，但不要降低清晰度。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are leading a tense meeting where both truth and dignity must remain in the room.",
+      "zh": "跟读时，想象你在主持一场紧张会议，事实与尊严都必须留在场内。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the distinctions exact and unhurried.",
+        "zh": "第一遍：把每个区分读得准确而从容。"
+      },
+      {
+        "en": "Pass two: make firm sentences sound testable, not punishing.",
+        "zh": "第二遍：让坚定的句子听起来可以检验，而不是惩罚。"
+      },
+      {
+        "en": "Pass three: carry quiet courage through the unresolved ending.",
+        "zh": "第三遍：在尚未完全解决的结尾中保持安静的勇气。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which large accusation could you replace with one testable sentence?",
+      "zh": "你可以把哪一句巨大的指责，换成一句可检验的话？"
+    },
+    {
+      "en": "What evidence would genuinely change your mind in a current disagreement?",
+      "zh": "在当下的一场分歧中，什么证据会真正改变你的看法？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/put-the-facts-on-a-clear-table/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/put-the-facts-on-a-clear-table/clips/sources_0.mp3"
+    }
+  }
+}
