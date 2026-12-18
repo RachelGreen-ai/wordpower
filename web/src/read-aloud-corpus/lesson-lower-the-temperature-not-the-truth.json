@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "lower-the-temperature-not-the-truth",
+  "title": {
+    "en": "Lower the Temperature, Not the Truth",
+    "zh": "降低温度，不降低真实"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm speech, honest disagreement, and the strength of a voice that does not need to strike.",
+    "zh": "一篇原创美文：关于平静表达、诚实分歧，以及无需伤人的声音所拥有的力量。"
+  },
+  "tags": [
+    "Communication",
+    "Courage",
+    "Self-command",
+    "Leadership"
+  ],
+  "sources": [
+    {
+      "title": "The Enchiridion",
+      "author": "Epictetus",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/45109",
+      "note": {
+        "en": "Public-domain inspiration on self-command and separating our choices from what lies beyond them; the passage is wholly original.",
+        "zh": "灵感来自这部公开领域作品中关于自我掌控与区分可控之事的思考；本文为全新原创。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with quiet authority. Keep the consonants clear, the pace unhurried, and the emotional temperature low without sounding cold.",
+    "zh": "用安静而有分量的声音朗读。辅音清楚、节奏从容；情绪温度要低，但不要冷漠。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Voice That Leaves Room",
+      "zh": "给彼此留出空间的声音"
+    },
+    "intro": {
+      "en": "This original passage explores how calm communication can protect both candor and connection.",
+      "zh": "这篇原创文章探讨平静沟通如何同时守住坦诚与关系。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Heat Arrives Before Meaning",
+          "zh": "1. 热度常常先于意义到达"
+        },
+        "text": "A disagreement rarely begins at full volume. It begins with a small tightening: the jaw sets, the breath climbs, and a sentence is prepared less to clarify than to win. The body has already entered the room before the best words can arrive. This is why calm speech starts below language. Put both feet on the floor. Let one breath finish. Notice the difference between danger and discomfort. A difficult truth does not become less true when spoken slowly. In fact, a steady voice can carry more weight because the listener is not forced to defend against its force.",
+        "coaching": {
+          "en": "Let the opening tighten slightly, then release the pace after Put both feet on the floor. Make the last sentence firm and generous.",
+          "zh": "开头略带紧张；读到 Put both feet on the floor 后放松节奏。最后一句要坚定而宽厚。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Name the Matter, Spare the Person",
+          "zh": "2. 指出问题，不伤害人格"
+        },
+        "text": "Precision is a form of kindness. There is a wide distance between saying, You are careless, and saying, Two promises were missed, and I need to understand what happened. The first sentence seals a person inside a verdict. The second places observable facts on the table and invites an answer. This does not mean making every criticism soft or vague. It means refusing the lazy power of contempt. We can describe impact, state a boundary, and ask for repair without pretending to know another person’s entire character. Clear language narrows the conflict to a size that two people can actually hold.",
+        "coaching": {
+          "en": "Contrast the two example sentences distinctly. Stress observable facts, impact, boundary, and repair without turning the list into a lecture.",
+          "zh": "两句示例要形成清晰对比。重读 observable facts、impact、boundary、repair，但不要读成训话。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Ask One Question You Do Not Control",
+          "zh": "3. 提一个你无法控制答案的问题"
+        },
+        "text": "Many conversations fail because both speakers are waiting for their turn to deliver a conclusion. A real question changes the architecture. What am I missing? Which part felt unfair to you? What would repair look like from where you stand? Such questions are not decorations placed around a fixed decision. They carry risk, because the answer may revise our story. Listening is not surrender; it is the discipline of gathering enough reality before choosing the next move. Sometimes we remain unconvinced. Even then, understanding the other map helps us disagree with accuracy rather than imagination.",
+        "coaching": {
+          "en": "Give each question genuine openness. Slow down on Listening is not surrender and allow a thoughtful pause afterward.",
+          "zh": "每个问题都要读出真诚开放。读到 Listening is not surrender 时放慢，之后留一个思考停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave the Door Usable",
+          "zh": "4. 离开时，让门仍然可用"
+        },
+        "text": "The aim of a hard conversation is not always agreement. It may be a clean no, a revised plan, an apology, or simply a boundary understood by both sides. Yet even a firm ending can leave the door usable. Summarize what you heard. Say what will happen next. Refuse the final little wound that pride wants to add on the way out. A voice becomes trustworthy not because it never trembles, but because it can tremble without turning cruel. Lowering the temperature is not retreat. It is how we keep enough light in the room to see the truth together.",
+        "coaching": {
+          "en": "Build through the list of possible endings. Finish with warmth and conviction, giving light and truth the final emphasis.",
+          "zh": "在各种可能结局的排比中逐步推进。结尾温暖而笃定，最后强调 light 与 truth。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "candor",
+      "meaning": {
+        "en": "Honest, direct expression.",
+        "zh": "坦率；诚实直接的表达。"
+      },
+      "use": {
+        "en": "She spoke with candor but without contempt.",
+        "zh": "她坦率地表达，却没有轻蔑。"
+      }
+    },
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "A firm judgment or decision.",
+        "zh": "裁决；定论。"
+      },
+      "use": {
+        "en": "A single mistake should not become a verdict on someone’s character.",
+        "zh": "一次错误不该变成对一个人品格的定论。"
+      }
+    },
+    {
+      "term": "contempt",
+      "meaning": {
+        "en": "The feeling that someone is beneath respect.",
+        "zh": "轻蔑；认为某人不值得尊重。"
+      },
+      "use": {
+        "en": "Contempt closes a conversation faster than anger.",
+        "zh": "轻蔑比愤怒更快地关闭对话。"
+      }
+    },
+    {
+      "term": "architecture",
+      "meaning": {
+        "en": "The underlying structure of something.",
+        "zh": "结构；事物的内在构造。"
+      },
+      "use": {
+        "en": "One sincere question changed the architecture of the meeting.",
+        "zh": "一个真诚的问题改变了会议的结构。"
+      }
+    },
+    {
+      "term": "revise",
+      "meaning": {
+        "en": "To change an idea after reconsidering it.",
+        "zh": "修正；重新思考后改变观点。"
+      },
+      "use": {
+        "en": "New facts may require us to revise our story.",
+        "zh": "新事实可能要求我们修正自己的叙事。"
+      }
+    },
+    {
+      "term": "retreat",
+      "meaning": {
+        "en": "A withdrawal from a difficult position.",
+        "zh": "退却；从困难处境中撤回。"
+      },
+      "use": {
+        "en": "A calm pause is not necessarily a retreat.",
+        "zh": "平静的暂停不一定是退却。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants crisp in truth, weight, and conflict.",
+      "zh": "清楚读出 truth、weight、conflict 的词尾辅音。"
+    },
+    {
+      "en": "Use contrastive stress in Name the matter, spare the person.",
+      "zh": "在 Name the matter, spare the person 中用对比重音。"
+    },
+    {
+      "en": "Let the three questions rise naturally without sounding uncertain.",
+      "zh": "三个问题自然升调，但不要显得没有把握。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are guiding a difficult meeting toward clarity without taking anyone’s dignity away.",
+      "zh": "跟读时，想象你正在引导一场艰难会议走向清晰，同时不夺走任何人的尊严。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep every statement precise and grounded.",
+        "zh": "第一遍：让每个陈述都准确、落地。"
+      },
+      {
+        "en": "Pass two: soften the pace around questions and pauses.",
+        "zh": "第二遍：在问题与停顿处放柔节奏。"
+      },
+      {
+        "en": "Pass three: combine warmth with unmistakable boundaries.",
+        "zh": "第三遍：把温度与清晰边界结合起来。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which sentence could you make more precise before your next hard conversation?",
+      "zh": "下次艰难对话前，你可以把哪句话说得更准确？"
+    },
+    {
+      "en": "What question might reveal a part of the story you do not yet control?",
+      "zh": "哪个问题可能揭示故事中尚不由你掌控的部分？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/lower-the-temperature-not-the-truth/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/lower-the-temperature-not-the-truth/clips/sources_0.mp3"
+    }
+  }
+}

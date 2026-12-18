@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "ask-the-window-why-it-clouds",
+  "title": {
+    "en": "Ask the Window Why It Clouds",
+    "zh": "问问窗户为何起雾"
+  },
+  "subtitle": {
+    "en": "An original reflection on curiosity, experiment, and the humility of letting reality answer back.",
+    "zh": "一篇原创美文：关于好奇、实验，以及让现实回应我们的谦逊。"
+  },
+  "tags": [
+    "Science",
+    "Curiosity",
+    "Learning",
+    "Attention"
+  ],
+  "sources": [
+    {
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "Public-domain inspiration on learning from ordinary phenomena through experiment; the passage is wholly original.",
+        "zh": "灵感来自这部公开领域作品中通过实验研究日常现象的精神；本文为全新原创。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert curiosity. Let each concrete image feel freshly observed, and give the questions room to remain open.",
+    "zh": "带着敏锐的好奇心朗读。让每个具体意象都像刚被看见，并给问题保留开放空间。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Question with Dust on Its Shoes",
+      "zh": "鞋上沾着尘土的问题"
+    },
+    "intro": {
+      "en": "This original passage celebrates questions that leave the desk, meet evidence, and return changed.",
+      "zh": "这篇原创文章赞美那些离开书桌、遇见证据、带着改变归来的问题。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin with the Ordinary",
+          "zh": "1. 从寻常之物开始"
+        },
+        "text": "A spoon cools in tea. A window clouds when soup is lifted nearby. Dust turns in a bar of afternoon light. The ordinary world is crowded with events that familiarity has made invisible. Curiosity begins by giving one of them its full dignity. Not, What grand mystery shall I solve? but, Why does the clear glass become misty here and not there? A useful question often arrives wearing work clothes. It points to a place, a moment, a difference that can be noticed again. Before knowledge becomes a theory, it is frequently a patient refusal to walk past the small surprise.",
+        "coaching": {
+          "en": "Keep the opening images light and exact. Warm the contrast between the grand mystery and the useful, work-clothed question.",
+          "zh": "开头的意象要轻巧准确。读出宏大谜题与朴素实用问题之间的温暖对比。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Idea Risk an Answer",
+          "zh": "2. 让想法承担被回答的风险"
+        },
+        "text": "An explanation that never meets resistance can become too comfortable. So give the idea a task. Change one condition. Cover one cup and leave another open. Move the candle, mark the shadow, count the minutes. An experiment is a question arranged so the world can disagree with us. That possibility is not an insult to intelligence; it is the source of progress. If the result surprises us, the surprise has done useful work. It has found the weak joint in our reasoning. We do not lose face when evidence corrects us. We gain a more reliable relationship with what is real.",
+        "coaching": {
+          "en": "Use a practical rhythm for the instructions. Stress disagree, progress, and reliable relationship without sounding triumphant.",
+          "zh": "实验指令要读出务实节奏。强调 disagree、progress、reliable relationship，但不要显得自满。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Record What Actually Happened",
+          "zh": "3. 记录真正发生的事"
+        },
+        "text": "Memory is an enthusiastic editor. It smooths the awkward trial, enlarges the expected result, and quietly removes the detail that does not fit. A notebook is less charming and more faithful. Write the time. Describe the color before naming its cause. Record the failed attempt beside the successful one. Exact notes protect discovery from our desire to have been right all along. They also allow another person to follow the path, test the claim, and notice what we missed. Knowledge becomes communal when the trail is clear enough for other feet.",
+        "coaching": {
+          "en": "Give Memory is an enthusiastic editor a playful edge. Then shift into a clean, careful cadence for the notebook instructions.",
+          "zh": "Memory is an enthusiastic editor 可带一点幽默；随后用清晰谨慎的节奏读记录指令。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Return with Better Wonder",
+          "zh": "4. 带着更好的惊奇回来"
+        },
+        "text": "The purpose of inquiry is not to drain wonder from the world. It is to give wonder stronger roots. After we learn why the window clouds, the drop of water is not diminished. It now belongs to weather, breath, heat, and the long circulation of oceans. Explanation can enlarge an object by revealing its relations. The trained mind does not say, I know, therefore I am finished. It says, I know enough to ask more precisely. Let the question touch the world. Let the world alter the question. Then bring it home with dust on its shoes and a brighter, more disciplined kind of astonishment.",
+        "coaching": {
+          "en": "Open the scale from window to oceans. End with a rising sense of discovery, landing clearly on disciplined astonishment.",
+          "zh": "把尺度从窗户逐渐展开到海洋。结尾读出不断上升的发现感，清楚落在 disciplined astonishment。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "phenomenon",
+      "meaning": {
+        "en": "An observable event or fact.",
+        "zh": "现象；可以观察到的事件或事实。"
+      },
+      "use": {
+        "en": "Condensation is a familiar phenomenon.",
+        "zh": "凝结是一种熟悉的现象。"
+      }
+    },
+    {
+      "term": "resistance",
+      "meaning": {
+        "en": "Opposition or a force that tests an idea.",
+        "zh": "阻力；检验想法的反作用。"
+      },
+      "use": {
+        "en": "A strong proposal should survive resistance.",
+        "zh": "有力的方案应当经得起阻力。"
+      }
+    },
+    {
+      "term": "condition",
+      "meaning": {
+        "en": "One factor affecting an experiment or situation.",
+        "zh": "条件；影响实验或情境的一个因素。"
+      },
+      "use": {
+        "en": "We changed one condition at a time.",
+        "zh": "我们每次只改变一个条件。"
+      }
+    },
+    {
+      "term": "faithful",
+      "meaning": {
+        "en": "Accurate and true to what happened.",
+        "zh": "忠实准确的。"
+      },
+      "use": {
+        "en": "Her notes gave a faithful account of the trial.",
+        "zh": "她的笔记忠实记录了试验。"
+      }
+    },
+    {
+      "term": "communal",
+      "meaning": {
+        "en": "Shared by a community.",
+        "zh": "共同的；由群体共享的。"
+      },
+      "use": {
+        "en": "Clear methods make knowledge communal.",
+        "zh": "清晰的方法让知识成为共同财富。"
+      }
+    },
+    {
+      "term": "inquiry",
+      "meaning": {
+        "en": "The process of asking questions and investigating.",
+        "zh": "探究；提问与调查的过程。"
+      },
+      "use": {
+        "en": "Good inquiry begins with close observation.",
+        "zh": "好的探究始于细致观察。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link the consonants smoothly in dust turns and glass become.",
+      "zh": "流畅连读 dust turns 与 glass become 中相邻的辅音。"
+    },
+    {
+      "en": "Stress the changing verbs in cover, move, mark, and count.",
+      "zh": "重读 cover、move、mark、count 这些动作动词。"
+    },
+    {
+      "en": "Keep the rhythm balanced in Let the world alter the question.",
+      "zh": "在 Let the world alter the question 中保持均衡节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are inviting a listener into a small experiment at a kitchen table.",
+      "zh": "跟读时，想象你在邀请听众参加餐桌边的小实验。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every object and action visible.",
+        "zh": "第一遍：让每个物体与动作都清晰可见。"
+      },
+      {
+        "en": "Pass two: keep the questions open and genuinely curious.",
+        "zh": "第二遍：让问题保持开放与真实好奇。"
+      },
+      {
+        "en": "Pass three: build from a small observation toward disciplined wonder.",
+        "zh": "第三遍：从微小观察逐步走向有纪律的惊奇。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What ordinary event near you deserves one precise question?",
+      "zh": "你身边哪个日常现象值得一个准确的问题？"
+    },
+    {
+      "en": "How could you let reality disagree with your first explanation?",
+      "zh": "你可以怎样让现实反驳自己的第一个解释？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/ask-the-window-why-it-clouds/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/ask-the-window-why-it-clouds/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/ask-the-window-why-it-clouds/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/ask-the-window-why-it-clouds/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/ask-the-window-why-it-clouds/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/ask-the-window-why-it-clouds/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/ask-the-window-why-it-clouds/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/ask-the-window-why-it-clouds/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/ask-the-window-why-it-clouds/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/ask-the-window-why-it-clouds/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/ask-the-window-why-it-clouds/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/ask-the-window-why-it-clouds/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/ask-the-window-why-it-clouds/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/ask-the-window-why-it-clouds/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/ask-the-window-why-it-clouds/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/ask-the-window-why-it-clouds/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/ask-the-window-why-it-clouds/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/ask-the-window-why-it-clouds/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/ask-the-window-why-it-clouds/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/ask-the-window-why-it-clouds/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/ask-the-window-why-it-clouds/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/ask-the-window-why-it-clouds/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/ask-the-window-why-it-clouds/clips/sources_0.mp3"
+    }
+  }
+}

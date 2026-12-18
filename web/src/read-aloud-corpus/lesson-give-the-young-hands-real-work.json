@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-the-young-hands-real-work",
+  "title": {
+    "en": "Give the Young Hands Real Work",
+    "zh": "把真正的工作交给年轻的手"
+  },
+  "subtitle": {
+    "en": "An original reflection on teaching responsibility through useful work, patient guidance, and earned belonging.",
+    "zh": "一篇原创美文：关于通过有用的工作、耐心引导与亲手赢得的归属感来培养责任。"
+  },
+  "tags": [
+    "Parenting",
+    "Learning",
+    "Responsibility",
+    "Care"
+  ],
+  "sources": [
+    {
+      "title": "The Montessori Method",
+      "author": "Maria Montessori",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/39863",
+      "note": {
+        "en": "Public-domain inspiration on independence, purposeful activity, and respectful observation; the passage is wholly original.",
+        "zh": "灵感来自这部公开领域作品中关于独立、有目的的活动与尊重式观察的思考；本文为全新原创。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with affectionate respect rather than a childish tone. Keep the practical details lively and the guidance patient.",
+    "zh": "用充满关爱的尊重语气朗读，不要幼稚化。生活细节要鲜活，引导语气要有耐心。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Towel Within Reach",
+      "zh": "伸手可及的毛巾"
+    },
+    "intro": {
+      "en": "This original passage considers how children grow into a household when useful tools and real trust are placed within reach.",
+      "zh": "这篇原创文章思考：当有用的工具与真正的信任触手可及时，孩子如何逐渐成为家庭的一员。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. A Spill Is Also an Invitation",
+          "zh": "1. 打翻东西也是一次邀请"
+        },
+        "text": "Milk crosses the table in a sudden white river. The adult hand moves quickly; it knows where the cloth is, how much pressure to use, how to finish before the liquid reaches the floor. Efficiency is tempting. Yet the spill contains another possibility. Place a small towel within reach. Show the first slow stroke, then let the young hands continue. The work will not be perfect. The table may remain damp. But a child who helps restore the room learns something larger than wiping: accidents can be answered with useful action, and belonging includes the power to repair.",
+        "coaching": {
+          "en": "Make the opening spill vivid but not dramatic. Slow down for the demonstration, and warm the final phrase the power to repair.",
+          "zh": "开头的打翻场景要鲜明但不夸张。示范动作处放慢，最后温暖地强调 the power to repair。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Task the Right Size",
+          "zh": "2. 把任务调整到合适大小"
+        },
+        "text": "Responsibility grows poorly inside work designed to produce failure. A heavy jug, a high hook, or an instruction with six hidden steps turns willingness into dependence. Preparation is not indulgence. Use the smaller pitcher. Put the brush where it can be returned. Break the task into a visible beginning, middle, and end. Then resist the urge to improve every movement. When adults arrange the environment thoughtfully, help becomes less like rescue and more like good architecture. The child still exerts effort, but the effort has somewhere to land.",
+        "coaching": {
+          "en": "Use clean stress on heavy jug, high hook, and six hidden steps. Let the final sentence land simply and confidently.",
+          "zh": "清楚重读 heavy jug、high hook、six hidden steps。最后一句简洁、自信地落下。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Time Do Some Teaching",
+          "zh": "3. 让时间也参与教学"
+        },
+        "text": "Young hands move at the speed of discovery. A button may require three attempts. A broom may chase one crumb in widening circles. If we enter too soon, our speed becomes the lesson: competent people finish; beginners watch. Patience offers a different message. You may take time here. I trust you to remain with the difficulty. This does not mean abandoning a frustrated child. We can name the next step, steady the object, or ask whether help is wanted. The art lies in giving exactly enough support for effort to continue without stealing the moment when ability becomes one’s own.",
+        "coaching": {
+          "en": "Let the button and broom images carry gentle humor. Read the two short messages slowly, as sincere assurances.",
+          "zh": "纽扣与扫帚的画面可以带一点温柔幽默。两句简短信息要放慢，读出真诚信任。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Notice the Quiet Pride",
+          "zh": "4. 看见安静的自豪"
+        },
+        "text": "Useful work often ends without applause. The napkins are folded unevenly. The plant receives slightly too much water. A shoe is placed beside its partner, toes pointing in opposite directions. Still, the room has changed through the child’s action. Say what is true: You carried the plates carefully. You noticed the dry soil. You stayed until the shelf was clear. Specific recognition returns attention to the work instead of making approval the prize. Over time, the child does not merely live in a cared-for home. The child becomes one of its caretakers, with young hands already learning the shape of contribution.",
+        "coaching": {
+          "en": "Give the imperfect results tenderness. Keep the three acknowledgments specific, then end with quiet, earned pride.",
+          "zh": "温柔地读出那些不完美的结果。三句肯定要具体，结尾读出安静而踏实的自豪。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "restore",
+      "meaning": {
+        "en": "To return something to a good condition.",
+        "zh": "修复；使恢复良好状态。"
+      },
+      "use": {
+        "en": "Together we restored order after the spill.",
+        "zh": "我们一起在打翻之后恢复了秩序。"
+      }
+    },
+    {
+      "term": "belonging",
+      "meaning": {
+        "en": "The feeling of being an accepted, meaningful part of a group.",
+        "zh": "归属感；成为群体中有意义一员的感受。"
+      },
+      "use": {
+        "en": "Useful work can deepen a child’s sense of belonging.",
+        "zh": "有用的工作能加深孩子的归属感。"
+      }
+    },
+    {
+      "term": "indulgence",
+      "meaning": {
+        "en": "Overly generous treatment that avoids necessary effort.",
+        "zh": "溺爱；让人逃避必要努力的过度照顾。"
+      },
+      "use": {
+        "en": "Careful preparation is not indulgence.",
+        "zh": "细致准备并不等于溺爱。"
+      }
+    },
+    {
+      "term": "exert",
+      "meaning": {
+        "en": "To apply effort or strength.",
+        "zh": "付出；施加努力或力量。"
+      },
+      "use": {
+        "en": "The task allowed her to exert real effort.",
+        "zh": "这项任务让她付出了真正的努力。"
+      }
+    },
+    {
+      "term": "frustrated",
+      "meaning": {
+        "en": "Upset because progress is difficult.",
+        "zh": "受挫的；因进展困难而沮丧的。"
+      },
+      "use": {
+        "en": "He felt frustrated but stayed with the task.",
+        "zh": "他感到受挫，却仍坚持完成任务。"
+      }
+    },
+    {
+      "term": "recognition",
+      "meaning": {
+        "en": "Clear acknowledgment of what someone has done.",
+        "zh": "认可；对某人所做之事的明确肯定。"
+      },
+      "use": {
+        "en": "Specific recognition helps children notice their own progress.",
+        "zh": "具体的认可帮助孩子看见自己的进步。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the clusters clear in small stroke and young hands.",
+      "zh": "清楚读出 small stroke 与 young hands 中的辅音组合。"
+    },
+    {
+      "en": "Use gentle contrast in competent people finish; beginners watch.",
+      "zh": "在 competent people finish; beginners watch 中使用柔和的对比重音。"
+    },
+    {
+      "en": "Give the three recognition sentences the same calm rhythm.",
+      "zh": "三句具体肯定使用同样平静的节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are speaking to a thoughtful parent who wants to help without taking over.",
+      "zh": "跟读时，想象你在对一位希望帮助却不包办的家长说话。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each household action concrete.",
+        "zh": "第一遍：让每个家务动作具体可见。"
+      },
+      {
+        "en": "Pass two: slow down wherever trust replaces speed.",
+        "zh": "第二遍：每当信任取代速度时放慢。"
+      },
+      {
+        "en": "Pass three: end with respect for contribution, not praise for perfection.",
+        "zh": "第三遍：以对贡献的尊重收尾，而非对完美的夸奖。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What useful tool could be placed within a child’s reach?",
+      "zh": "哪件有用的工具可以放到孩子触手可及之处？"
+    },
+    {
+      "en": "Where might one extra minute allow ability to become their own?",
+      "zh": "在哪件事上多给一分钟，能让能力真正属于孩子自己？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-the-young-hands-real-work/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-the-young-hands-real-work/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-the-young-hands-real-work/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-the-young-hands-real-work/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-the-young-hands-real-work/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/give-the-young-hands-real-work/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/give-the-young-hands-real-work/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-the-young-hands-real-work/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-the-young-hands-real-work/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-the-young-hands-real-work/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-the-young-hands-real-work/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-the-young-hands-real-work/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-the-young-hands-real-work/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-the-young-hands-real-work/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-the-young-hands-real-work/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-the-young-hands-real-work/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-the-young-hands-real-work/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-the-young-hands-real-work/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-the-young-hands-real-work/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-the-young-hands-real-work/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-the-young-hands-real-work/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-the-young-hands-real-work/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-the-young-hands-real-work/clips/sources_0.mp3"
+    }
+  }
+}
