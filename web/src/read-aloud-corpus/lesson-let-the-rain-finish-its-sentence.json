@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-rain-finish-its-sentence",
+  "title": {
+    "en": "Let the Rain Finish Its Sentence",
+    "zh": "让雨把话说完"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, weather, and recovering a patient way of seeing.",
+    "zh": "一篇原创美文：关于专注、天气，以及重新学会耐心观看。"
+  },
+  "tags": [
+    "Attention",
+    "Nature",
+    "Patience",
+    "Observation",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Travels in Alaska",
+      "author": "John Muir",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/7345",
+      "note": {
+        "en": "Public-domain inspiration for close, delighted attention to weather and landscape; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对天气与风景细致而欣喜的观察；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert calm. Let the concrete sounds arrive before you explain what they mean.",
+    "zh": "带着清醒的平静朗读。先让具体声音出现，再解释它们的意义。"
+  },
+  "passage": {
+    "title": {
+      "en": "Weather Is Not an Interruption",
+      "zh": "天气不是打扰"
+    },
+    "intro": {
+      "en": "This original passage treats a rainy morning as practice in attention rather than an obstacle to the day.",
+      "zh": "这篇原创文章把一个雨天早晨视为专注练习，而不是一天的障碍。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Before the Forecast",
+          "zh": "1. 在预报之前"
+        },
+        "text": "Before opening the weather app, stand by the window for one minute. The rain is not a single sound. It ticks on the metal railing, whispers through the cedar, and lands with a soft, hollow note on the recycling bin. Water gathers at the curb, carrying a yellow leaf in a slow circle. The sky may be gray, but gray is not empty. It contains distance, temperature, and the faint brightness of a day still deciding how to appear. A forecast gives useful information. Attention gives the morning back its texture.",
+        "coaching": {
+          "en": "Separate the three rain sounds. Keep the final contrast between information and texture gentle but clear.",
+          "zh": "清楚区分三种雨声。最后 information 与 texture 的对比要轻柔而明确。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Resist the Quick Label",
+          "zh": "2. 别急着贴标签"
+        },
+        "text": "We often meet weather with a verdict: miserable, perfect, wasted. The label arrives so quickly that the actual day disappears beneath it. Yet inconvenience and beauty can occupy the same hour. Wet shoes are annoying; the dark bark of the trees is magnificent. A delayed train tests our patience; droplets on the carriage window briefly turn every streetlight into a small comet. Mature attention does not deny discomfort. It simply refuses to let one fact confiscate the whole scene.",
+        "coaching": {
+          "en": "Make the paired truths sound equally honest. Give confiscate a firm, clean ending.",
+          "zh": "让成对的两种事实听起来同样真实。confiscate 的结尾要坚定清晰。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Stay for the Change",
+          "zh": "3. 留下来，看它变化"
+        },
+        "text": "Observation deepens when we remain longer than our first impression. After ten minutes, the rain thins. A gutter that was muttering begins to sing. Sparrows return to the hedge and shake themselves with comic seriousness. Nothing dramatic has happened, yet the world has revised itself several times. This is why patient looking matters beyond nature. A difficult colleague, an unfamiliar idea, even our own bad mood can seem permanent when encountered in a single frame. Time adds verbs to what judgment had frozen into nouns.",
+        "coaching": {
+          "en": "Let the scene brighten. Slow down for time adds verbs and judgment had frozen into nouns.",
+          "zh": "让画面逐渐明亮。在 time adds verbs 和 judgment had frozen into nouns 处放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Carry One Detail",
+          "zh": "4. 带走一个细节"
+        },
+        "text": "When you leave the window, take one accurate detail with you: the copper color of a wet branch, the rhythm of tires on the road, the clean smell near the open door. Precision is a quiet form of gratitude. It says that this morning was not interchangeable with every other morning, and that you were present enough to receive it. The rain will stop without your permission. Let it finish its sentence first. Then enter the day with a mind rinsed of hurry and a voice made steadier by having truly listened.",
+        "coaching": {
+          "en": "Read the detail list with spacious rhythm. End steadily, without turning the last sentence into a slogan.",
+          "zh": "细节清单要读得舒展。结尾保持沉稳，不要把最后一句读成口号。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "texture",
+      "meaning": {
+        "en": "The detailed quality or character of an experience.",
+        "zh": "质感；一段经历具体而丰富的特征。"
+      },
+      "use": {
+        "en": "Small details give a story texture.",
+        "zh": "细小的细节让故事更有质感。"
+      }
+    },
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "A firm judgment or conclusion.",
+        "zh": "定论；明确的判断或结论。"
+      },
+      "use": {
+        "en": "Try observing before you deliver a verdict.",
+        "zh": "下定论之前，先试着观察。"
+      }
+    },
+    {
+      "term": "occupy",
+      "meaning": {
+        "en": "To fill or exist within a place or period.",
+        "zh": "占据；存在于某个空间或时段中。"
+      },
+      "use": {
+        "en": "Relief and worry can occupy the same afternoon.",
+        "zh": "轻松与担忧可以同时存在于一个下午。"
+      }
+    },
+    {
+      "term": "confiscate",
+      "meaning": {
+        "en": "To take something away by authority; here, to dominate unfairly.",
+        "zh": "没收；此处指不合理地占据全部。"
+      },
+      "use": {
+        "en": "Do not let one mistake confiscate the entire memory.",
+        "zh": "别让一个错误吞没整段记忆。"
+      }
+    },
+    {
+      "term": "interchangeable",
+      "meaning": {
+        "en": "So similar that one can replace another.",
+        "zh": "可互换的；相似到可以彼此替代。"
+      },
+      "use": {
+        "en": "No two conversations are truly interchangeable.",
+        "zh": "没有两次谈话是真正可以互换的。"
+      }
+    },
+    {
+      "term": "precision",
+      "meaning": {
+        "en": "The quality of being exact and accurate.",
+        "zh": "精确；准确而细致的品质。"
+      },
+      "use": {
+        "en": "Precision makes praise more believable.",
+        "zh": "具体准确会让赞美更可信。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonants light but precise in ticks, whispers, and lands.",
+      "zh": "读 ticks、whispers 和 lands 时，辅音轻巧但准确。"
+    },
+    {
+      "en": "Use balanced stress in inconvenience and beauty can occupy the same hour.",
+      "zh": "在 inconvenience and beauty can occupy the same hour 中使用平衡重音。"
+    },
+    {
+      "en": "Link smoothly through a mind rinsed of hurry and a voice made steadier.",
+      "zh": "流畅连读 a mind rinsed of hurry and a voice made steadier。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are noticing the rain in real time, not remembering it later.",
+      "zh": "跟读时，想象你正在当下观察雨，而不是事后回忆。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each sound and object physically clear.",
+        "zh": "第一遍：让每种声音和物件都清晰可感。"
+      },
+      {
+        "en": "Pass two: hold both discomfort and beauty in the same tone.",
+        "zh": "第二遍：用同一种诚实语气容纳不便与美。"
+      },
+      {
+        "en": "Pass three: finish with quiet attention, not grand emotion.",
+        "zh": "第三遍：以安静的专注收尾，不要夸张抒情。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What ordinary sound have you stopped noticing?",
+      "zh": "你已经不再留意哪一种日常声音？"
+    },
+    {
+      "en": "Where might staying for ten more minutes change your judgment?",
+      "zh": "在哪件事上，多停留十分钟可能会改变你的判断？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-rain-finish-its-sentence/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-rain-finish-its-sentence/clips/sources_0.mp3"
+    }
+  }
+}

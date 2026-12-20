@@ -107,6 +107,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Cross the Bridge Before You Judge](https://wordpower-seven.vercel.app/read-aloud/cross-the-bridge-before-you-judge): An original reflection on moral imagination, incomplete stories, and the discipline of seeing from another shore.
 - [Cross the Street Before Judging](https://wordpower-seven.vercel.app/read-aloud/cross-the-street-before-judging): An original reflection on moral imagination, neighborhood knowledge, and the discipline of seeing from nearby.
 - [Do Some Work No One Sees](https://wordpower-seven.vercel.app/read-aloud/do-some-work-no-one-sees): An original reflection on private standards, self-trust, and the freedom of practicing beyond applause.
+- [Draw the Cup Before You Name It](https://wordpower-seven.vercel.app/read-aloud/draw-the-cup-before-you-name-it): An original reflection on art, observation, and learning to see beyond familiar labels.
 - [Draw the Light, Not the Object](https://wordpower-seven.vercel.app/read-aloud/draw-the-light-not-the-object): An original reflection on art, attention, and learning to see before we name.
 - [Draw the Line with a Steady Hand](https://wordpower-seven.vercel.app/read-aloud/draw-the-line-with-a-steady-hand): An original reflection on boundaries, calm communication, and the dignity of a clear no.
 - [Draw What the Light Is Doing](https://wordpower-seven.vercel.app/read-aloud/draw-what-light-is-doing): An original reflection on art, patient seeing, and the courage to notice before naming.
@@ -177,6 +178,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Learn the Shape of Useful Work](https://wordpower-seven.vercel.app/read-aloud/learn-the-shape-of-useful-work): An original reflection on apprenticeship, invisible standards, and becoming trustworthy through practice.
 - [Leave a Chair for Another Story](https://wordpower-seven.vercel.app/read-aloud/leave-a-chair-for-another-story): An original reflection on judgment, moral imagination, and the stories we do not yet know.
 - [Leave an Honest Edge](https://wordpower-seven.vercel.app/read-aloud/leave-a-honest-edge): An original reflection on craft, revision, and making work that still bears the warmth of a human hand.
+- [Leave a Margin for Mercy](https://wordpower-seven.vercel.app/read-aloud/leave-a-margin-for-mercy): An original reflection on fair judgment, hidden burdens, and the strength to revise a first impression.
 - [Leave a Margin in the Day](https://wordpower-seven.vercel.app/read-aloud/leave-a-margin-in-the-day): An original reflection on rest, attention, and the small spaces that return us to ourselves.
 - [Leave a Place for the Unseen](https://wordpower-seven.vercel.app/read-aloud/leave-a-place-for-the-unseen): An original reflection on moral imagination, incomplete stories, and the discipline of generous judgment.
 - [Leave a Window in the Plan](https://wordpower-seven.vercel.app/read-aloud/leave-a-window-in-the-plan): An original reflection on parenting, guidance, and making room for a child’s own attention.
@@ -218,7 +220,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Child Pack the Small Bag](https://wordpower-seven.vercel.app/read-aloud/let-the-child-pack-the-small-bag): An original reflection on parenting, useful responsibility, and the confidence that grows through real participation.
 - [Let the Detail Change You](https://wordpower-seven.vercel.app/read-aloud/let-the-detail-change-you): An original reflection on patient observation, honest revision, and the courage to notice what does not fit.
 - [Let the Draft Breathe](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-breathe): An original reflection on art, revision, and the courage to leave honest traces in finished work.
-- [Let the Draft Disagree with You](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-disagree-with-you): An original reflection on revision, useful resistance, and the working courage to change one’s mind.
+- [Let the Draft Disagree with You](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-disagree-with-you): An original reflection on learning, revision, and the courage to be corrected by your own work.
 - [Let the Draft Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-draft-teach-you): An original reflection on learning by making, useful mistakes, and the intelligence that appears during revision.
 - [Let the Evidence Surprise You](https://wordpower-seven.vercel.app/read-aloud/let-the-evidence-surprise-you): An original reflection on scientific curiosity, careful observation, and the freedom to revise a cherished idea.
 - [Let the Eye Arrive Late](https://wordpower-seven.vercel.app/read-aloud/let-the-eye-arrive-late): An original reflection on drawing, patient observation, and learning to see beyond the name of a thing.
@@ -233,6 +235,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Question Breathe](https://wordpower-seven.vercel.app/read-aloud/let-the-question-breathe): An original reflection on reflective thinking, useful pauses, and answers that improve under attention.
 - [Let the Question Ripen](https://wordpower-seven.vercel.app/read-aloud/let-the-question-ripen): An original reflection on inquiry, patient learning, and the courage to remain unfinished.
 - [Let the Question Touch the World](https://wordpower-seven.vercel.app/read-aloud/let-the-question-touch-the-world): An original reflection on observation, experiment, and the disciplined wonder behind good science.
+- [Let the Rain Finish Its Sentence](https://wordpower-seven.vercel.app/read-aloud/let-the-rain-finish-its-sentence): An original reflection on attention, weather, and recovering a patient way of seeing.
 - [Let the River Set the Pace](https://wordpower-seven.vercel.app/read-aloud/let-the-river-set-the-pace): An original reflection on attention, recovery, and finding a pace that can carry a whole life.
 - [Let the Small Proof Change the Plan](https://wordpower-seven.vercel.app/read-aloud/let-the-small-proof-change-the-plan): An original reflection on experiments, useful doubt, and learning before scaling.
 - [Let the Small World Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-small-world-teach-you): An original reflection on patient observation, nature, and the discipline of noticing.
@@ -244,6 +247,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let Them Carry One Corner](https://wordpower-seven.vercel.app/read-aloud/let-them-carry-one-corner): An original reflection on children, useful responsibility, and the patient art of helping without taking over.
 - [Let Usefulness Teach the Hands](https://wordpower-seven.vercel.app/read-aloud/let-usefulness-teach-the-hands): An original reflection on learning through service, visible work, and the dignity of becoming useful.
 - [Listen Before You Mend](https://wordpower-seven.vercel.app/read-aloud/listen-before-you-mend): An original reflection on craftsmanship, attentive listening, and repairs that respect a thing's history.
+- [Listen for the Life Beneath the Answer](https://wordpower-seven.vercel.app/read-aloud/listen-for-the-life-beneath-the-answer): An original reflection on moral imagination, patient questions, and the stories hidden inside ordinary replies.
 - [Listen for the River Under the Road](https://wordpower-seven.vercel.app/read-aloud/listen-for-the-river-under-the-road): An original reflection on attention, urban nature, and recovering a more patient way of seeing.
 - [Listen for the Small Weather](https://wordpower-seven.vercel.app/read-aloud/listen-for-the-small-weather): An original reflection on attention, nature, and the quiet intelligence of noticing change.
 - [Listen for the Unfinished Sentence](https://wordpower-seven.vercel.app/read-aloud/listen-for-the-unfinished-sentence): An original reflection on civic listening, hidden experience, and the patience required to understand across difference.
@@ -301,6 +305,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Read the Weather in the Trees](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-in-the-trees): An original reflection on patient observation, local knowledge, and the intelligence of paying attention.
 - [Rehearse Courage in Small Rooms](https://wordpower-seven.vercel.app/read-aloud/rehearse-courage-in-small-rooms): An original reflection on moral courage as a practice built before the decisive moment arrives.
 - [Repair Before You Explain](https://wordpower-seven.vercel.app/read-aloud/repair-before-you-explain): An original reflection on calm accountability, apology, and restoring trust after harm.
+- [Say the Difficult Thing at Human Volume](https://wordpower-seven.vercel.app/read-aloud/say-the-difficult-thing-at-human-volume): An original reflection on courage, leadership, and truth spoken without theater.
 - [Say the Name Again](https://wordpower-seven.vercel.app/read-aloud/say-the-name-again): An original reflection on names, attentive pronunciation, and the everyday dignity of trying again.
 - [See the Person Before the Story](https://wordpower-seven.vercel.app/read-aloud/see-the-person-before-the-story): An original reflection on moral imagination, quiet community, and the stories we assign to strangers.
 - [Self-Trust Is an Inner Compass.](https://wordpower-seven.vercel.app/read-aloud/self-trust-inner-compass): A reflective passage for practicing thoughtful pacing, self-reliance vocabulary, and a more mature speaking presence.

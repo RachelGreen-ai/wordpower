@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "say-the-difficult-thing-at-human-volume",
+  "title": {
+    "en": "Say the Difficult Thing at Human Volume",
+    "zh": "用有人情味的音量，说出难说的话"
+  },
+  "subtitle": {
+    "en": "An original reflection on courage, leadership, and truth spoken without theater.",
+    "zh": "一篇原创美文：关于勇气、领导力，以及不靠表演的坦诚。"
+  },
+  "tags": [
+    "Courage",
+    "Leadership",
+    "Candor",
+    "Responsibility",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Narrative of the Life of Frederick Douglass",
+      "author": "Frederick Douglass",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/23",
+      "note": {
+        "en": "Public-domain inspiration for moral courage and disciplined truth-telling; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品展现的道德勇气与克制的真话表达；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Use a grounded, conversational voice. Courage here should sound deliberate, not loud.",
+    "zh": "使用沉稳、像交谈一样的声音。这里的勇气应当听起来深思熟虑，而不是响亮。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Meeting After the Meeting",
+      "zh": "会后的那场谈话"
+    },
+    "intro": {
+      "en": "This original passage explores the moment when a responsible person chooses useful candor over safe silence.",
+      "zh": "这篇原创文章探讨一个负责的人如何在关键时刻选择有用的坦诚，而不是安全的沉默。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Sentence You Carry Out",
+          "zh": "1. 被你带出会议室的那句话"
+        },
+        "text": "The meeting ends with polite agreement, but one sentence follows you into the hallway. Everyone knows the deadline is impossible. The newest colleague will absorb the blame. The confident plan rests on a number no one has checked. You had noticed the problem while there was still time to name it, yet the room moved quickly and your courage arrived late. This is common. Bravery is not a permanent possession; sometimes it reaches the door just after we have closed it. The question is whether we reopen the door.",
+        "coaching": {
+          "en": "Keep the examples factual and unhurried. Let the final question carry resolve rather than shame.",
+          "zh": "几个例子要读得客观从容。最后的问题要带着决心，而不是羞耻。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Remove the Performance",
+          "zh": "2. 去掉表演感"
+        },
+        "text": "We make difficult speech harder by imagining it as a scene: the perfect declaration, the stunned room, the speaker standing alone beneath a moral spotlight. Most useful courage is less cinematic. It sounds like, I may be missing something, but this assumption needs checking. It asks for ten minutes with the person in charge. It brings evidence, names the likely consequence, and leaves space for correction. The aim is not to look fearless. The aim is to make reality easier for the group to face.",
+        "coaching": {
+          "en": "Quote the sample sentence naturally. Stress evidence, consequence, and reality.",
+          "zh": "示例句要读得自然。重读 evidence、consequence 和 reality。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Protect the Person, Name the Problem",
+          "zh": "3. 保护人，指出问题"
+        },
+        "text": "Candor becomes cruelty when it uses truth as a weapon or an audience as leverage. Speak to the right person, at the right level of detail, for a purpose that can survive examination. Describe the behavior before assigning a motive. Say what the decision may cost before announcing what kind of person made it. This discipline is not cowardice. It keeps the conversation repairable. Strong leadership does not confuse humiliation with accountability; it creates conditions in which responsibility can be accepted without dignity being destroyed.",
+        "coaching": {
+          "en": "Use clear contrast on behavior and motive, humiliation and accountability. Keep the tone humane.",
+          "zh": "清晰对比 behavior 与 motive、humiliation 与 accountability。语气要有人情味。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Return While It Still Matters",
+          "zh": "4. 趁还来得及，回去说"
+        },
+        "text": "You may not speak at the ideal moment. Return anyway. Send the note that begins, I have reconsidered my silence. Ask to add one concern before the plan becomes expensive. Admit your part without making the apology another demand on the listener. A culture of courage is built less by flawless heroes than by ordinary people who come back, clarify, and remain present for the consequences. Say the difficult thing at human volume. Then listen at the same volume. Truth becomes trustworthy when it is willing to stay in the room.",
+        "coaching": {
+          "en": "Let return anyway land firmly. End with warmth and steadiness, leaving space after stay in the room.",
+          "zh": "坚定地读出 return anyway。结尾温暖沉稳，在 stay in the room 之后留出空间。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "absorb the blame",
+      "meaning": {
+        "en": "To receive responsibility or criticism, often unfairly.",
+        "zh": "承担责备；往往不公平地接下责任或批评。"
+      },
+      "use": {
+        "en": "Junior staff should not absorb the blame for a broken process.",
+        "zh": "基层员工不该为有问题的流程承担责备。"
+      }
+    },
+    {
+      "term": "deliberate",
+      "meaning": {
+        "en": "Careful, intentional, and considered.",
+        "zh": "审慎的；有意而经过思考的。"
+      },
+      "use": {
+        "en": "Her answer was slow and deliberate.",
+        "zh": "她的回答缓慢而审慎。"
+      }
+    },
+    {
+      "term": "cinematic",
+      "meaning": {
+        "en": "Dramatic in a way that resembles a movie.",
+        "zh": "电影化的；像电影场面一样戏剧化的。"
+      },
+      "use": {
+        "en": "Real change is rarely cinematic.",
+        "zh": "真正的改变很少像电影那样戏剧化。"
+      }
+    },
+    {
+      "term": "candor",
+      "meaning": {
+        "en": "Honest, direct expression without deception.",
+        "zh": "坦诚；不隐瞒的直接表达。"
+      },
+      "use": {
+        "en": "The team needs candor as well as kindness.",
+        "zh": "团队既需要善意，也需要坦诚。"
+      }
+    },
+    {
+      "term": "leverage",
+      "meaning": {
+        "en": "Power or advantage used to influence an outcome.",
+        "zh": "影响力；用来改变结果的力量或优势。"
+      },
+      "use": {
+        "en": "Do not use private information as leverage.",
+        "zh": "不要把私人信息当作施压筹码。"
+      }
+    },
+    {
+      "term": "repairable",
+      "meaning": {
+        "en": "Able to be fixed or restored.",
+        "zh": "可修复的；能够被修补或恢复的。"
+      },
+      "use": {
+        "en": "A careful apology can keep trust repairable.",
+        "zh": "慎重的道歉能让信任仍有修复的可能。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep late and reopen crisp in courage arrived late and reopen the door.",
+      "zh": "在 courage arrived late 和 reopen the door 中清晰读出 late 与 reopen。"
+    },
+    {
+      "en": "Use firm parallel stress for evidence, consequence, and correction.",
+      "zh": "在 evidence、consequence 与 correction 的排比中使用坚定重音。"
+    },
+    {
+      "en": "Lower your pitch slightly through say the difficult thing at human volume.",
+      "zh": "读 say the difficult thing at human volume 时，音高略微下降。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a trusted colleague speaking plainly after careful thought.",
+      "zh": "跟读时，想象你是一位深思熟虑后坦率开口的可靠同事。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep every example conversational and specific.",
+        "zh": "第一遍：让每个例子都像真实交谈一样具体。"
+      },
+      {
+        "en": "Pass two: sharpen the contrasts without sounding accusatory.",
+        "zh": "第二遍：强化对比，但不要显得指责。"
+      },
+      {
+        "en": "Pass three: pair a steady statement with an equally steady invitation to listen.",
+        "zh": "第三遍：坚定表达，同时也坚定地邀请倾听。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What difficult sentence are you still carrying after a meeting?",
+      "zh": "哪一句难说的话，在会议结束后仍被你带在心里？"
+    },
+    {
+      "en": "How could you make that sentence more factual, humane, and useful?",
+      "zh": "你怎样能让那句话更基于事实、更有人情味，也更有用？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/say-the-difficult-thing-at-human-volume/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/say-the-difficult-thing-at-human-volume/clips/sources_0.mp3"
+    }
+  }
+}
