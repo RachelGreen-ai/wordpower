@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "listen-for-the-life-beneath-the-answer",
+  "title": {
+    "en": "Listen for the Life Beneath the Answer",
+    "zh": "倾听答案背后的生活"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, patient questions, and the stories hidden inside ordinary replies.",
+    "zh": "一篇原创美文：关于道德想象、耐心提问，以及藏在寻常回答里的故事。"
+  },
+  "tags": [
+    "Moral Imagination",
+    "Listening",
+    "Communication",
+    "Empathy",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Souls of Black Folk",
+      "author": "W. E. B. Du Bois",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/408",
+      "note": {
+        "en": "Public-domain inspiration for attending to the inward life behind social labels; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对社会标签背后内在生活的关注；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with patient curiosity. Let each question open space instead of demanding an answer.",
+    "zh": "带着耐心的好奇朗读。让每个问题打开空间，而不是逼迫回答。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Second Question",
+      "zh": "第二个问题"
+    },
+    "intro": {
+      "en": "This original passage explores how careful listening turns a brief reply into a doorway toward another person’s fuller reality.",
+      "zh": "这篇原创文章探讨：细致的倾听如何把简短回答变成通往他人完整现实的一扇门。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Efficient Answer",
+          "zh": "1. 高效的回答"
+        },
+        "text": "We ask, How are you settling in? and hear, Fine. We ask why a customer missed the appointment and write, Unreliable. We ask a child what happened at school and accept, Nothing. These answers are efficient. They let the day continue without asking much of anyone. Yet an efficient answer may be only the front room of a larger house. Behind fine may be the fatigue of translating every joke. Behind unreliable may be a bus route that failed twice. Behind nothing may be an embarrassment still searching for safe words.",
+        "coaching": {
+          "en": "Keep the repeated questions natural. Slow down as each short answer reveals a larger room behind it.",
+          "zh": "重复的问题要读得自然。随着每个简短回答显露出背后的更大空间，逐渐放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Ask Without Cornering",
+          "zh": "2. 提问，但别把人逼到角落"
+        },
+        "text": "A second question can invite truth, or it can corner it. The difference often lives in tone. Tell me what really happened carries suspicion; Is there anything about the morning that made this harder? offers a place to begin. Good questions are specific enough to be useful and spacious enough to permit surprise. They do not announce the answer in advance. They also respect refusal. Curiosity without respect becomes inspection. Moral imagination begins when we want to understand another life without claiming the right to enter every locked room.",
+        "coaching": {
+          "en": "Contrast the two sample questions without acting them out. Give curiosity without respect a measured warning.",
+          "zh": "对比两个示例问题，但不要表演化。读 curiosity without respect 时要带着克制的警醒。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Revise the Label",
+          "zh": "3. 修改那个标签"
+        },
+        "text": "Labels help the mind sort quickly: difficult, gifted, careless, shy. But a label can turn a moving person into a fixed object. The difficult colleague may be protecting a standard no one explained to the team. The gifted student may have learned to avoid any task that threatens the title. The shy neighbor may speak freely in the language she grew up with. Context does not erase responsibility, and empathy does not require agreement. It does, however, make our judgment more precise. We can name the harm while remaining curious about the road that led to it.",
+        "coaching": {
+          "en": "Make each label sound provisional. Balance responsibility, empathy, and precision with equal weight.",
+          "zh": "让每个标签听起来都只是暂时判断。均衡重读 responsibility、empathy 与 precision。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave with a Larger Map",
+          "zh": "4. 带着一张更大的地图离开"
+        },
+        "text": "After a real conversation, the problem may remain. The deadline is still late. The apology is still needed. The boundary may still have to hold. But the map has changed. Where we saw laziness, we may now see confusion, fear, or an impossible set of choices. A larger map does not choose the road for us; it helps us travel without inventing a simpler country than the one we inhabit. Listen for the life beneath the answer. Then speak as someone who remembers that every clear sentence enters a world already in progress.",
+        "coaching": {
+          "en": "Keep the practical limits firm. End with quiet humility on a world already in progress.",
+          "zh": "现实界限要读得坚定。结尾 a world already in progress 要带着安静的谦逊。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "settle in",
+      "meaning": {
+        "en": "To become comfortable in a new place or situation.",
+        "zh": "适应；在新地方或新处境中逐渐安顿下来。"
+      },
+      "use": {
+        "en": "It took her several weeks to settle in.",
+        "zh": "她花了几周才逐渐适应。"
+      }
+    },
+    {
+      "term": "corner",
+      "meaning": {
+        "en": "To put someone under pressure with little room to respond.",
+        "zh": "逼入困境；让某人几乎没有回应余地。"
+      },
+      "use": {
+        "en": "The question made him feel cornered.",
+        "zh": "那个问题让他觉得被逼到了角落。"
+      }
+    },
+    {
+      "term": "spacious",
+      "meaning": {
+        "en": "Open and generous; here, allowing room for an unexpected answer.",
+        "zh": "宽阔从容的；此处指给意外回答留有空间。"
+      },
+      "use": {
+        "en": "Her spacious question changed the conversation.",
+        "zh": "她从容开放的提问改变了谈话。"
+      }
+    },
+    {
+      "term": "provisional",
+      "meaning": {
+        "en": "Temporary and open to change when more is known.",
+        "zh": "暂定的；了解更多后仍可改变的。"
+      },
+      "use": {
+        "en": "Treat your first judgment as provisional.",
+        "zh": "把你的第一判断当作暂定结论。"
+      }
+    },
+    {
+      "term": "context",
+      "meaning": {
+        "en": "The circumstances that help explain an event or action.",
+        "zh": "背景；有助于解释事件或行为的相关处境。"
+      },
+      "use": {
+        "en": "The message sounds different when you know the context.",
+        "zh": "了解背景后，这条信息听起来就不同了。"
+      }
+    },
+    {
+      "term": "inhabit",
+      "meaning": {
+        "en": "To live in or occupy a place or world.",
+        "zh": "居住于；生活在某个地方或世界中。"
+      },
+      "use": {
+        "en": "We inhabit a world more complex than our labels.",
+        "zh": "我们生活的世界比标签更复杂。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in missed, asked, and locked.",
+      "zh": "清楚读出 missed、asked 与 locked 的词尾辅音。"
+    },
+    {
+      "en": "Use open, rising intonation for genuine questions and a flatter tone for suspicious ones.",
+      "zh": "真诚提问使用开放的升调，带怀疑的问题则使用较平的语调。"
+    },
+    {
+      "en": "Link smoothly through a world already in progress.",
+      "zh": "流畅连读 a world already in progress。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a careful listener whose curiosity makes room for dignity.",
+      "zh": "跟读时，想象你是一位细心的倾听者，好奇心始终为尊严留出空间。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the everyday examples light and believable.",
+        "zh": "第一遍：把日常例子读得轻松可信。"
+      },
+      {
+        "en": "Pass two: let each second question sound like an invitation.",
+        "zh": "第二遍：让每个后续问题都像一种邀请。"
+      },
+      {
+        "en": "Pass three: hold clarity and humility in the same voice.",
+        "zh": "第三遍：用同一种声音同时容纳清晰与谦逊。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which label have you recently mistaken for a complete explanation?",
+      "zh": "最近，你把哪个标签误当成了完整解释？"
+    },
+    {
+      "en": "What respectful second question could give someone more room to answer?",
+      "zh": "哪一个尊重人的后续问题，能给对方更多回答空间？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/listen-for-the-life-beneath-the-answer/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/listen-for-the-life-beneath-the-answer/clips/sources_0.mp3"
+    }
+  }
+}
