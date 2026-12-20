@@ -667,7 +667,19 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://wordpower-seven.vercel.app/read-aloud/cross-the-city-with-borrowed-eyes</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://wordpower-seven.vercel.app/read-aloud/cross-the-street-before-judging</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://wordpower-seven.vercel.app/read-aloud/cut-the-sentence-until-it-can-walk</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
@@ -734,6 +746,12 @@
   </url>
   <url>
     <loc>https://wordpower-seven.vercel.app/read-aloud/freedom-needs-inner-home</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://wordpower-seven.vercel.app/read-aloud/give-attention-a-single-chair</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>

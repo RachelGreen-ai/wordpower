@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-attention-a-single-chair",
+  "title": {
+    "en": "Give Attention a Single Chair",
+    "zh": "给注意力留一把椅子"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, useful effort, and the quiet dignity of doing one thing fully.",
+    "zh": "一篇原创美文：关于专注、有效努力，以及全心做好一件事的安静尊严。"
+  },
+  "tags": [
+    "Attention",
+    "Learning",
+    "Habits",
+    "Self-command"
+  ],
+  "sources": [
+    {
+      "title": "Talks to Teachers on Psychology; and to Students on Some of Life's Ideals",
+      "author": "William James",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16287",
+      "note": {
+        "en": "Public-domain inspiration on attention, habit, and effort; the passage is wholly original.",
+        "zh": "灵感来自这部公开领域作品中关于注意力、习惯与努力的思考；本文为全新原创。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with clean focus. Let short sentences land, and keep longer sentences moving on one steady current of breath.",
+    "zh": "用清晰专注的声音朗读。短句要落稳，长句则用一股平稳的气息向前推进。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Room Where One Thing Happens",
+      "zh": "只做一件事的房间"
+    },
+    "intro": {
+      "en": "This original passage considers attention not as a talent we possess, but as a place we prepare.",
+      "zh": "这篇原创文章把注意力视为一种需要布置的空间，而非与生俱来的天赋。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Clear the Extra Chairs",
+          "zh": "1. 收起多余的椅子"
+        },
+        "text": "At the beginning of difficult work, the mind behaves like a host who has invited too many guests. A message waits by the door. An old mistake settles near the window. Tomorrow's errands arrive early and begin moving the furniture. We call this lack of discipline, then add self-criticism to the crowd. A kinder response is also more practical: clear the room. Close what does not belong to the next twenty minutes. Write the stray obligation on paper so it need not keep speaking. Give the present task one chair, a clean table, and enough silence to show its actual shape.",
+        "coaching": {
+          "en": "Make the opening scene lightly crowded, then slow down after clear the room. Give the final list a calm, spacious rhythm.",
+          "zh": "开头要读出轻微的拥挤感；在 clear the room 后放慢。最后的排比要平静、舒展。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Return Without Drama",
+          "zh": "2. 不带戏剧性地回来"
+        },
+        "text": "Attention does not prove itself by never wandering. It proves itself in the return. You notice that the eyes have crossed the same sentence three times, or that the hand has reached for the phone without permission. Nothing noble is gained by turning this small departure into a trial of character. Name it, return, continue. Each return lays down a narrow path, and repeated paths become easier to find. The skill is almost modest: not iron concentration, but a willingness to begin again before distraction has written the rest of the afternoon. A mind can be trainable without being treated as an enemy.",
+        "coaching": {
+          "en": "Stress the three verbs in Name it, return, continue. Keep the tone forgiving but exact, never sleepy.",
+          "zh": "重读 Name it, return, continue 三个动词。语气要宽容但准确，不要松散。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Difficulty Become Specific",
+          "zh": "3. 让困难变得具体"
+        },
+        "text": "Vague difficulty is exhausting. It fills the horizon and gives the hands nowhere to begin. Attention changes the scale. Instead of asking how to master a subject, ask which paragraph you cannot yet explain. Instead of wondering whether the project will succeed, find the next decision that evidence can improve. Specificity gives effort a handle. It also protects us from the false comfort of busy movement: highlighting everything, opening six documents, polishing the title before the argument exists. Real progress may look smaller. One definition becomes clear. One awkward sentence tells the truth. One useful question survives the meeting.",
+        "coaching": {
+          "en": "Contrast the broad questions with the specific ones. Let the final three sentences grow quieter and more assured.",
+          "zh": "宽泛问题与具体问题要形成对比。最后三个短句逐渐放轻，却更笃定。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Finish With a Visible Thread",
+          "zh": "4. 留下一根看得见的线"
+        },
+        "text": "When the work period ends, do not simply abandon the room. Leave a thread for your future self. Mark the page. Write one sentence about what changed and one about what comes next. This small courtesy shortens tomorrow's distance from the work. Then stop. Rest is not attention's opposite; it is part of attention's rhythm. We do not need to live forever in the single chair. We need to sit there honestly, rise at the promised time, and carry into the rest of the day the particular confidence that comes from having been wholly present somewhere.",
+        "coaching": {
+          "en": "Use a practical tone for the instructions, then warm the voice from Rest is not attention's opposite through the ending.",
+          "zh": "前面的指令用务实语气；从 Rest is not attention's opposite 开始，让声音逐渐温暖。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "stray",
+      "meaning": {
+        "en": "Out of place or separated from the main group.",
+        "zh": "零散的；偏离主要事物的。"
+      },
+      "use": {
+        "en": "Write down each stray thought and return to the page.",
+        "zh": "写下每个飘来的念头，然后回到页面。"
+      }
+    },
+    {
+      "term": "obligation",
+      "meaning": {
+        "en": "Something one is responsible for doing.",
+        "zh": "义务；有责任完成的事情。"
+      },
+      "use": {
+        "en": "A written list kept the obligation from interrupting her work.",
+        "zh": "写下来的清单让那项义务不再打断她的工作。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "Limited in scale and not showy.",
+        "zh": "适度的；朴实不张扬的。"
+      },
+      "use": {
+        "en": "We began with the modest goal of one clear paragraph.",
+        "zh": "我们从写清楚一个段落这个朴实目标开始。"
+      }
+    },
+    {
+      "term": "specificity",
+      "meaning": {
+        "en": "The quality of being exact and particular.",
+        "zh": "具体性；准确明确的程度。"
+      },
+      "use": {
+        "en": "Specificity turned a vague concern into a useful question.",
+        "zh": "具体化把模糊的担忧变成了有用的问题。"
+      }
+    },
+    {
+      "term": "courtesy",
+      "meaning": {
+        "en": "A considerate act that makes things easier for another person.",
+        "zh": "体贴之举；为他人提供方便的礼貌行为。"
+      },
+      "use": {
+        "en": "Leave a note as a courtesy to your future self.",
+        "zh": "留一张便条，体贴一下未来的自己。"
+      }
+    },
+    {
+      "term": "wholly",
+      "meaning": {
+        "en": "Completely and without division.",
+        "zh": "完全地；全心全意地。"
+      },
+      "use": {
+        "en": "For ten minutes, she was wholly present.",
+        "zh": "那十分钟里，她全然专注于当下。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in task, next, and rest.",
+      "zh": "清楚读出 task、next、rest 的词尾辅音。"
+    },
+    {
+      "en": "Use crisp parallel stress in Name it, return, continue.",
+      "zh": "在 Name it, return, continue 中使用清晰的并列重音。"
+    },
+    {
+      "en": "Link smoothly through wholly present somewhere without losing the final sounds.",
+      "zh": "流畅连读 wholly present somewhere，同时保留词尾音。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are helping a busy friend rediscover the pleasure of undivided attention.",
+      "zh": "跟读时，想象你在帮助一位忙碌的朋友重新发现专心投入的愉悦。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: land the short instructions with precision.",
+        "zh": "第一遍：准确落稳每个简短指令。"
+      },
+      {
+        "en": "Pass two: keep the longer images flowing in one breath line.",
+        "zh": "第二遍：让较长的画面沿一条气息线流动。"
+      },
+      {
+        "en": "Pass three: sound focused, humane, and quietly confident.",
+        "zh": "第三遍：读出专注、人情味与安静的自信。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What extra chair could you remove before your next period of focused work?",
+      "zh": "下次专注工作前，你可以收起哪一把“多余的椅子”？"
+    },
+    {
+      "en": "What visible thread could you leave for your future self?",
+      "zh": "你可以为未来的自己留下哪一根看得见的线索？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-attention-a-single-chair/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-attention-a-single-chair/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-attention-a-single-chair/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-attention-a-single-chair/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-attention-a-single-chair/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/give-attention-a-single-chair/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-attention-a-single-chair/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/give-attention-a-single-chair/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-attention-a-single-chair/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-attention-a-single-chair/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-attention-a-single-chair/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-attention-a-single-chair/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-attention-a-single-chair/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/give-attention-a-single-chair/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-attention-a-single-chair/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-attention-a-single-chair/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-attention-a-single-chair/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-attention-a-single-chair/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-attention-a-single-chair/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-attention-a-single-chair/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-attention-a-single-chair/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-attention-a-single-chair/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-attention-a-single-chair/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-attention-a-single-chair/clips/sources_0.mp3"
+    }
+  }
+}

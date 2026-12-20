@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "cross-the-city-with-borrowed-eyes",
+  "title": {
+    "en": "Cross the City With Borrowed Eyes",
+    "zh": "借一双眼睛走过城市"
+  },
+  "subtitle": {
+    "en": "An original reflection on civic imagination, unseen labor, and learning to notice who a place welcomes.",
+    "zh": "一篇原创美文：关于公共想象、隐形劳动，以及看见一座城市真正欢迎谁。"
+  },
+  "tags": [
+    "Moral imagination",
+    "Community",
+    "Leadership",
+    "Observation"
+  ],
+  "sources": [
+    {
+      "title": "Twenty Years at Hull-House",
+      "author": "Jane Addams",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1325",
+      "note": {
+        "en": "Public-domain inspiration on neighborhood life, social responsibility, and learning through close contact; the passage is wholly original.",
+        "zh": "灵感来自这部公开领域作品中关于社区生活、社会责任与贴近现实的学习；本文为全新原创。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as an observant guide. Keep the concrete details bright, and let the questions open outward rather than press for an answer.",
+    "zh": "像一位善于观察的向导那样朗读。具体细节要鲜明，问题要向外打开，而不是逼迫答案。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Map Made of Other Lives",
+      "zh": "由他人生活绘成的地图"
+    },
+    "intro": {
+      "en": "This original passage explores how a familiar city changes when we imagine moving through it in another person's day.",
+      "zh": "这篇原创文章探讨：当我们想象自己走进另一个人的一天，熟悉的城市会如何改变。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin Before the Shops Open",
+          "zh": "1. 从商店开门前开始"
+        },
+        "text": "A city looks effortless at noon. Coffee appears, floors shine, trains arrive, and packages wait beneath the correct names. To understand the place, begin earlier. Walk beside the baker lifting a metal door in the dark, the cleaner changing buses while streetlights are still on, the nurse carrying breakfast home after a night shift. The ordinary day rests on hours that most of us never witness. Once this becomes visible, convenience loses its innocence. It is not magic. It is somebody's tired back, practiced hand, missed alarm, and decision to come anyway.",
+        "coaching": {
+          "en": "Keep the first list brisk and polished, then slow at begin earlier. Give the final sentence gravity without making it sentimental.",
+          "zh": "第一组排比轻快利落；在 begin earlier 处放慢。最后一句要有分量，但不要煽情。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Test the Welcome",
+          "zh": "2. 检验“欢迎”是否真实"
+        },
+        "text": "Every public place makes a promise, even when no words are posted. The wide entrance says come in; the only staircase quietly adds, if you can. A bench offers rest until its dividers explain whose sleep is unwelcome. A form asks for an address and assumes that everyone has one. Good intentions are not enough to read these messages. Borrow the eyes of a parent with a stroller, a newcomer translating each sign, an older neighbor who needs time before the light changes. Design reveals whom our imagination remembered and whom it left standing at the edge.",
+        "coaching": {
+          "en": "Voice the contrast in each object: invitation first, hidden condition second. Read the final sentence with clear moral weight.",
+          "zh": "每件事物都要读出对比：先是邀请，再是隐藏条件。最后一句要读出清晰的道德分量。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Contact Correct the Map",
+          "zh": "3. 让真实接触修正地图"
+        },
+        "text": "Imagination matters, but imagination alone can make elegant mistakes. We may picture another life and still place ourselves at its center. The correction is contact: ask, listen, return. Sit in the meeting long enough to hear which problem arrives every month. Learn the name of the person who knows why the official solution failed last winter. Notice who speaks with fluency and who carries knowledge in pauses, examples, and memory. A neighborhood is not a puzzle awaiting a clever visitor. It is an archive of lived experiments, and respect begins by reading before proposing revisions.",
+        "coaching": {
+          "en": "Make ask, listen, return deliberate and equal. Warm the voice around lived knowledge, then finish with restraint.",
+          "zh": "ask, listen, return 三个词要从容且分量相等。读到生活经验时声音转暖，结尾保持克制。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Carry One Corner Differently",
+          "zh": "4. 从一个街角开始改变"
+        },
+        "text": "No one can hold an entire city in mind. The scale would become an excuse. Choose one corner of common life and know it better. Learn when the bus actually comes, where the shade ends in August, why the library line forms before opening. Then join attention to action. Move the meeting time. Add the missing chair. Translate the sentence that keeps becoming a wall. Civic imagination is not a grand feeling about humanity. It is the habit of allowing another person's reality to alter our arrangement of the world—and then staying long enough to see whether the alteration helped.",
+        "coaching": {
+          "en": "Keep the practical actions concrete and energetic. Expand the final definition slowly, emphasizing alter and staying long enough.",
+          "zh": "具体行动要读得清楚有力。最后的定义缓缓展开，强调 alter 与 staying long enough。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "witness",
+      "meaning": {
+        "en": "To see or experience something directly.",
+        "zh": "亲眼看见；亲历。"
+      },
+      "use": {
+        "en": "Few customers witness the work done before sunrise.",
+        "zh": "很少有顾客亲眼看到日出前完成的工作。"
+      }
+    },
+    {
+      "term": "innocence",
+      "meaning": {
+        "en": "A state of not knowing about harm or complexity.",
+        "zh": "天真；对伤害或复杂性尚不了解的状态。"
+      },
+      "use": {
+        "en": "The new facts made convenience lose its innocence.",
+        "zh": "新的事实让便利不再显得那么理所当然。"
+      }
+    },
+    {
+      "term": "divider",
+      "meaning": {
+        "en": "Something that separates one space or group from another.",
+        "zh": "分隔物；把空间或群体分开的东西。"
+      },
+      "use": {
+        "en": "Metal dividers split the long bench into narrow seats.",
+        "zh": "金属隔断把长椅分成了狭窄的座位。"
+      }
+    },
+    {
+      "term": "fluency",
+      "meaning": {
+        "en": "The ability to speak or act smoothly and easily.",
+        "zh": "流利；熟练自如的能力。"
+      },
+      "use": {
+        "en": "Fluency is not the only form of knowledge.",
+        "zh": "流利并不是知识的唯一形式。"
+      }
+    },
+    {
+      "term": "archive",
+      "meaning": {
+        "en": "A collection that preserves records and experience.",
+        "zh": "档案；保存记录与经验的集合。"
+      },
+      "use": {
+        "en": "The neighborhood is an archive of practical memory.",
+        "zh": "这个社区是一座保存实践记忆的档案馆。"
+      }
+    },
+    {
+      "term": "alter",
+      "meaning": {
+        "en": "To change something, usually in a considered way.",
+        "zh": "改变；有意识地调整。"
+      },
+      "use": {
+        "en": "One honest conversation altered the plan.",
+        "zh": "一次坦诚的交谈改变了计划。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clear in rests, asks, and streets.",
+      "zh": "清楚读出 rests、asks、streets 中的辅音群。"
+    },
+    {
+      "en": "Use contrastive stress in invitation first, hidden condition second.",
+      "zh": "在 invitation first, hidden condition second 中使用对比重音。"
+    },
+    {
+      "en": "Let the dash before and then staying long enough create a purposeful pause.",
+      "zh": "在破折号以及 and then staying long enough 前留出有意图的停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are inviting a room of decision-makers to walk through one ordinary day with more honest eyes.",
+      "zh": "跟读时，想象你在邀请一群决策者用更诚实的眼光走过一个平凡日子。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every physical detail easy to see.",
+        "zh": "第一遍：让每个具体细节都清晰可见。"
+      },
+      {
+        "en": "Pass two: open the questions with curiosity, not accusation.",
+        "zh": "第二遍：带着好奇而非指责打开问题。"
+      },
+      {
+        "en": "Pass three: join moral seriousness with practical hope.",
+        "zh": "第三遍：把道德上的认真与务实的希望结合起来。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Whose unseen work supports one convenience in your daily life?",
+      "zh": "你的日常便利背后，有谁的劳动常常不被看见？"
+    },
+    {
+      "en": "What familiar place might look different through another person's day?",
+      "zh": "哪个熟悉的地方，若从他人的一天来看，会呈现不同面貌？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/cross-the-city-with-borrowed-eyes/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/cross-the-city-with-borrowed-eyes/clips/sources_0.mp3"
+    }
+  }
+}

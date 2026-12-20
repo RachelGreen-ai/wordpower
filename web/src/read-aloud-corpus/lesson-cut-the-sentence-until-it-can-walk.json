@@ -1,0 +1,242 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "cut-the-sentence-until-it-can-walk",
+  "title": {
+    "en": "Cut the Sentence Until It Can Walk",
+    "zh": "删到句子能够行走"
+  },
+  "subtitle": {
+    "en": "An original reflection on revision, artistic restraint, and finding a voice strong enough to travel lightly.",
+    "zh": "一篇原创美文：关于修改、艺术克制，以及找到一种轻装前行却有力量的声音。"
+  },
+  "tags": [
+    "Writing",
+    "Art",
+    "Revision",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Essays in the Art of Writing",
+      "author": "Robert Louis Stevenson",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/492",
+      "note": {
+        "en": "Public-domain inspiration on literary craft, style, and the discipline of revision; the passage is wholly original.",
+        "zh": "灵感来自这部公开领域作品中关于文学技艺、文体与修改训练的思考；本文为全新原创。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with a craftsperson's ear. Enjoy the playful images, articulate the verbs, and let the leanest sentences stand upright.",
+    "zh": "带着手艺人的耳朵朗读。享受其中灵动的意象，咬清动词，让最精炼的句子稳稳站住。"
+  },
+  "passage": {
+    "title": {
+      "en": "What the Draft Is Carrying",
+      "zh": "草稿背负着什么"
+    },
+    "intro": {
+      "en": "This original passage treats revision as the art of helping language carry meaning without unnecessary weight.",
+      "zh": "这篇原创文章把修改视为一种艺术：帮助语言承载意义，却不背负多余重量。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Hear the Overloaded Sentence",
+          "zh": "1. 听见负重过多的句子"
+        },
+        "text": "A first draft often arrives dressed for every possible weather. It carries an explanation, a second explanation, three respectable adjectives, and an umbrella of apology in case the reader objects. We should not mock it. The draft has done the brave work of appearing. But now ask it to walk across the room. Where does it stumble? Which phrase repeats a meaning already held by the verb? Which soft introduction delays the living subject? Reading aloud reveals what the eye politely overlooks. Breath is an honest editor. When a sentence cannot reach its own ending, it may be carrying more than meaning requires.",
+        "coaching": {
+          "en": "Play lightly with the opening list. Turn practical at ask it to walk, and give Breath is an honest editor a clean pause on both sides.",
+          "zh": "开头的排比读得轻巧些；到 ask it to walk 时转为务实。Breath is an honest editor 前后都要留出清楚停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Trust the Muscular Word",
+          "zh": "2. 相信有肌肉的词"
+        },
+        "text": "Weak writing is not always made of weak ideas. Sometimes the idea is hidden under language that refuses to choose. The committee proceeded to make a decision becomes the committee decided. She was able to see becomes she saw. The shorter sentence is not automatically better, but the chosen verb gives the thought a spine. Strong verbs do not shout. They move. They let nouns remain visible and spare the reader from pushing through cushions of abstraction. Revision asks a useful question: where can one exact word do the work of four approximate ones? The answer often makes the sentence both clearer and more alive.",
+        "coaching": {
+          "en": "Make each before-and-after example sharply distinct. Stress spine, move, and exact word with controlled energy.",
+          "zh": "每组修改前后的例句要形成鲜明对比。用克制的力量重读 spine、move、exact word。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep the Necessary Strangeness",
+          "zh": "3. 保留必要的陌生感"
+        },
+        "text": "Cutting is not the same as flattening. A voice disappears if every unusual turn is corrected into office language. Keep the image that opens a window. Keep the rhythm that sounds like the mind which made it. Keep the small surprise that causes a reader to look twice. The test is not whether a phrase is decorative, but whether it is alive and necessary. A bare room can be as thoughtless as a crowded one. Restraint means choosing what remains, not merely celebrating what has been removed. Good revision leaves fewer things on the page and more air around the right ones.",
+        "coaching": {
+          "en": "Build warmth through the three Keep sentences. Contrast bare room and crowded one, then open the final phrase with space.",
+          "zh": "三个 Keep 句要逐步升温。对比 bare room 与 crowded one，最后一句要读出空间感。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Let the Work Leave Your Hands",
+          "zh": "4. 让作品离开你的手"
+        },
+        "text": "There comes a point when another adjustment no longer serves the piece; it only calms the writer. We move a comma, restore it, and call our circling devotion. Craft also requires release. Read once for truth, once for sound, and once for the reader who has not lived inside your head. Repair what blocks the way. Then open the gate. A finished sentence need not display every hour spent making it. Its grace may lie in the effort it has learned to conceal. If it can carry its meaning into another mind and arrive with breath left, let it walk.",
+        "coaching": {
+          "en": "Use gentle humor in the comma sentence. Make the three readings deliberate, then finish simply and decisively on let it walk.",
+          "zh": "逗号那句带一点温和幽默。三遍检查要读得有条理，最后在 let it walk 上简洁、果断地收住。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "stumble",
+      "meaning": {
+        "en": "To lose smooth movement or make an awkward mistake.",
+        "zh": "绊住；不流畅地出错。"
+      },
+      "use": {
+        "en": "The sentence stumbled under too many explanations.",
+        "zh": "这个句子被过多解释绊住了。"
+      }
+    },
+    {
+      "term": "articulate",
+      "meaning": {
+        "en": "To pronounce or express something clearly.",
+        "zh": "清楚发音；清晰表达。"
+      },
+      "use": {
+        "en": "Articulate the main verbs when you read aloud.",
+        "zh": "朗读时把主要动词咬清楚。"
+      }
+    },
+    {
+      "term": "abstraction",
+      "meaning": {
+        "en": "A general idea separated from concrete detail.",
+        "zh": "抽象概念；脱离具体细节的笼统观念。"
+      },
+      "use": {
+        "en": "One physical detail rescued the paragraph from abstraction.",
+        "zh": "一个具体细节把段落从抽象中救了出来。"
+      }
+    },
+    {
+      "term": "flatten",
+      "meaning": {
+        "en": "To remove variety, depth, or distinct character.",
+        "zh": "使单调；抹去层次或鲜明个性。"
+      },
+      "use": {
+        "en": "Do not flatten every unusual phrase into formal language.",
+        "zh": "不要把每个独特表达都改成刻板的正式语言。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "Controlled judgment about what not to do or include.",
+        "zh": "克制；对不做什么、不加入什么的审慎判断。"
+      },
+      "use": {
+        "en": "The design gained strength through restraint.",
+        "zh": "这个设计因克制而更有力量。"
+      }
+    },
+    {
+      "term": "conceal",
+      "meaning": {
+        "en": "To keep something from being seen or noticed.",
+        "zh": "隐藏；使不被看见或注意。"
+      },
+      "use": {
+        "en": "Grace can conceal the effort behind a polished performance.",
+        "zh": "从容可以隐藏精湛表现背后的努力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Release the final consonants in draft, dressed, and objects without adding a vowel.",
+      "zh": "清楚释放 draft、dressed、objects 的词尾辅音，不要额外加元音。"
+    },
+    {
+      "en": "Use strong verb stress in decided, saw, move, and carry.",
+      "zh": "在 decided、saw、move、carry 这些动词上使用明确重音。"
+    },
+    {
+      "en": "Keep the repeated Keep sentences rhythmically parallel but emotionally growing.",
+      "zh": "三个重复的 Keep 句节奏平行，情绪逐步增强。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are teaching a thoughtful writer to revise with courage, humor, and a sensitive ear.",
+      "zh": "跟读时，想象你在教一位用心的写作者，以勇气、幽默与敏锐听觉进行修改。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make each image vivid and lightly playful.",
+        "zh": "第一遍：让每个意象鲜明而略带灵动。"
+      },
+      {
+        "en": "Pass two: give the strongest verbs a firm pulse.",
+        "zh": "第二遍：让最有力量的动词带着坚定脉搏。"
+      },
+      {
+        "en": "Pass three: balance precision with affection for the imperfect draft.",
+        "zh": "第三遍：在精准与对不完美草稿的爱惜之间取得平衡。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which sentence in your recent writing is carrying more than its meaning requires?",
+      "zh": "你最近写下的哪句话，背负了超过意义所需的重量？"
+    },
+    {
+      "en": "What necessary strangeness in your voice should revision protect?",
+      "zh": "你的声音中有哪些必要的独特之处，应该被修改过程保护下来？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/cut-the-sentence-until-it-can-walk/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/tag_3.mp3",
+      "warmup": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/cut-the-sentence-until-it-can-walk/clips/sources_0.mp3"
+    }
+  }
+}
