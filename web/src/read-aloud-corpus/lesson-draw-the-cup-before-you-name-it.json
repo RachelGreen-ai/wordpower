@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "draw-the-cup-before-you-name-it",
+  "title": {
+    "en": "Draw the Cup Before You Name It",
+    "zh": "先画杯子，再说它是什么"
+  },
+  "subtitle": {
+    "en": "An original reflection on art, observation, and learning to see beyond familiar labels.",
+    "zh": "一篇原创美文：关于艺术、观察，以及如何越过熟悉的标签，重新学会看见。"
+  },
+  "tags": [
+    "Art",
+    "Observation",
+    "Learning",
+    "Craft",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Practice and Science of Drawing",
+      "author": "Harold Speed",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14264",
+      "note": {
+        "en": "Public-domain inspiration for disciplined visual observation and drawing practice; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对视觉观察与绘画练习的讨论；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with patient curiosity. Let each physical detail become visible before you draw a conclusion.",
+    "zh": "带着耐心的好奇心朗读。先让每个具体细节显现，再得出结论。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Object You Thought You Knew",
+      "zh": "那个你以为自己熟悉的物件"
+    },
+    "intro": {
+      "en": "This original passage uses a simple drawing exercise to explore attention, humility, and the craft of seeing clearly.",
+      "zh": "这篇原创文章借一次简单的绘画练习，探索专注、谦逊与清晰观看的技艺。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Put Down the Symbol",
+          "zh": "1. 放下脑中的符号"
+        },
+        "text": "Set a plain white cup on the table and try to draw it. Almost at once, the mind offers a convenient symbol: an oval, two straight sides, a handle like an ear. The symbol is efficient, and mostly wrong. The rim is not one even curve. The side nearest the window is cooler in color. The handle hides part of its own opening. What seemed simple begins to resist you. This resistance is not the object's refusal to be understood. It is the moment your first idea makes room for sight.",
+        "coaching": {
+          "en": "Begin simply, then let the details sharpen. Pause after mostly wrong without sounding amused or severe.",
+          "zh": "开头保持简洁，随后让细节逐渐清晰。在 mostly wrong 后停顿，但不要读得嘲讽或严厉。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Follow the Edge Slowly",
+          "zh": "2. 慢慢跟随边缘"
+        },
+        "text": "Let your eye travel around the cup as slowly as a finger tracing a shoreline. The edge rises, disappears behind the handle, returns, and bends toward the saucer. Your pencil will hurry ahead because it believes it knows the destination. Bring it back to the small fact in front of you. Drawing is full of these modest returns. So is careful conversation. We stop hearing a friend when we prepare the familiar version of their answer. We begin again when we follow the living edge of what they are actually saying.",
+        "coaching": {
+          "en": "Use a continuous rhythm for the moving edge. Make the turn from drawing to conversation feel natural and unforced.",
+          "zh": "描写移动边缘时使用连贯节奏。从绘画转向谈话时，要自然，不要刻意。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep the Useful Mistake",
+          "zh": "3. 留下有用的错误"
+        },
+        "text": "The first lines may be awkward. Do not erase all of them immediately. One line records where certainty arrived too soon; another shows that you measured the handle against memory instead of space. A useful mistake preserves the path of your attention. It can teach more than a polished surface that conceals every revision. This does not mean carelessness is noble. Craft still asks us to correct proportion, pressure, and tone. But correction becomes intelligent only when we understand what the error has revealed.",
+        "coaching": {
+          "en": "Keep the tone practical rather than sentimental. Give proportion, pressure, and tone three clean beats.",
+          "zh": "语气要务实，不要感伤。proportion、pressure 和 tone 要读出三个清晰节拍。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Return the Cup to the World",
+          "zh": "4. 把杯子还给世界"
+        },
+        "text": "After twenty minutes, the cup has not become extraordinary. It remains chipped near the base and stained faintly with tea. Yet it is no longer interchangeable with every cup you have ever named. You have noticed where light rests on it, where weight gathers, and where a small imperfection interrupts the glaze. Art often begins here—not in making the world more dramatic, but in meeting one ordinary thing without replacing it too quickly with an idea. Draw the cup before you name it. Then carry that patient eye into the rest of your day.",
+        "coaching": {
+          "en": "Let the cup remain ordinary. End with quiet invitation, giving patient eye warm but restrained emphasis.",
+          "zh": "让杯子保持它的平凡。结尾像安静的邀请，温和而克制地重读 patient eye。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "efficient",
+      "meaning": {
+        "en": "Achieving a result with little wasted effort or time.",
+        "zh": "高效的；用较少的时间或精力取得结果。"
+      },
+      "use": {
+        "en": "The shortcut is efficient, but it removes an important detail.",
+        "zh": "这条捷径很高效，却删掉了一个重要细节。"
+      }
+    },
+    {
+      "term": "resistance",
+      "meaning": {
+        "en": "A force or difficulty that slows or opposes movement.",
+        "zh": "阻力；使行动减慢或受阻的力量或困难。"
+      },
+      "use": {
+        "en": "Resistance can show us where the design needs work.",
+        "zh": "阻力能告诉我们设计在哪里需要改进。"
+      }
+    },
+    {
+      "term": "trace",
+      "meaning": {
+        "en": "To follow the line or course of something carefully.",
+        "zh": "描摹；仔细沿着某物的线条或路径移动。"
+      },
+      "use": {
+        "en": "Trace the argument back to its first assumption.",
+        "zh": "沿着论证追溯到它最初的假设。"
+      }
+    },
+    {
+      "term": "modest",
+      "meaning": {
+        "en": "Limited, unshowy, or not claiming too much importance.",
+        "zh": "朴素的；有限而不张扬的。"
+      },
+      "use": {
+        "en": "A modest change made the instructions much clearer.",
+        "zh": "一个小小的改动让说明清晰了许多。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "The size or amount of one part in relation to another.",
+        "zh": "比例；一个部分与另一个部分之间的大小或数量关系。"
+      },
+      "use": {
+        "en": "The response was out of proportion to the mistake.",
+        "zh": "这个反应与错误的程度不相称。"
+      }
+    },
+    {
+      "term": "interchangeable",
+      "meaning": {
+        "en": "So similar that one can be used in place of another.",
+        "zh": "可互换的；相似到可以彼此替代。"
+      },
+      "use": {
+        "en": "Good questions are not interchangeable; each opens a different door.",
+        "zh": "好问题并非可以互换；每个问题都会打开不同的门。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in cup, mind, fact, and craft.",
+      "zh": "清晰读出 cup、mind、fact 和 craft 的词尾辅音。"
+    },
+    {
+      "en": "Use light contrast in the symbol is efficient, and mostly wrong.",
+      "zh": "在 the symbol is efficient, and mostly wrong 中读出轻巧的对比。"
+    },
+    {
+      "en": "Link smoothly through the living edge of what they are actually saying.",
+      "zh": "流畅连读 the living edge of what they are actually saying。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if your eyes are moving across the cup while you speak.",
+      "zh": "跟读时，想象你的目光正随着话语在杯子上移动。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every shape and surface physically clear.",
+        "zh": "第一遍：让每种形状和表面都清晰可感。"
+      },
+      {
+        "en": "Pass two: let correction sound curious rather than disappointed.",
+        "zh": "第二遍：让修正听起来充满好奇，而不是失望。"
+      },
+      {
+        "en": "Pass three: carry the patient rhythm from the drawing into the final invitation.",
+        "zh": "第三遍：把绘画时耐心的节奏带入最后的邀请。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What familiar object would become new if you observed it for twenty minutes?",
+      "zh": "哪个熟悉的物件，会因为你观察二十分钟而重新变得新鲜？"
+    },
+    {
+      "en": "Where are you responding to a symbol instead of the living detail in front of you?",
+      "zh": "在哪件事上，你回应的是脑中的符号，而不是眼前鲜活的细节？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/draw-the-cup-before-you-name-it/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/draw-the-cup-before-you-name-it/clips/sources_0.mp3"
+    }
+  }
+}
