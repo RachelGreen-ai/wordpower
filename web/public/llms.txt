@@ -239,6 +239,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Question Ripen](https://wordpower-seven.vercel.app/read-aloud/let-the-question-ripen): An original reflection on inquiry, patient learning, and the courage to remain unfinished.
 - [Let the Question Touch the World](https://wordpower-seven.vercel.app/read-aloud/let-the-question-touch-the-world): An original reflection on observation, experiment, and the disciplined wonder behind good science.
 - [Let the Rain Finish Its Sentence](https://wordpower-seven.vercel.app/read-aloud/let-the-rain-finish-its-sentence): An original reflection on attention, weather, and recovering a patient way of seeing.
+- [Let the Rest Carry the Music](https://wordpower-seven.vercel.app/read-aloud/let-the-rest-carry-the-music): An original reflection on musical restraint, attentive timing, and the confidence to leave room.
 - [Let the River Set the Pace](https://wordpower-seven.vercel.app/read-aloud/let-the-river-set-the-pace): An original reflection on attention, recovery, and finding a pace that can carry a whole life.
 - [Let the Small Proof Change the Plan](https://wordpower-seven.vercel.app/read-aloud/let-the-small-proof-change-the-plan): An original reflection on experiments, useful doubt, and learning before scaling.
 - [Let the Small World Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-small-world-teach-you): An original reflection on patient observation, nature, and the discipline of noticing.

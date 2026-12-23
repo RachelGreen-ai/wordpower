@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-rest-carry-the-music",
+  "title": {
+    "en": "Let the Rest Carry the Music",
+    "zh": "让休止托起音乐"
+  },
+  "subtitle": {
+    "en": "An original reflection on musical restraint, attentive timing, and the confidence to leave room.",
+    "zh": "一篇原创美文：关于音乐中的克制、专注的时机，以及敢于留白的自信。"
+  },
+  "tags": [
+    "Art",
+    "Listening",
+    "Restraint",
+    "Timing",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Autobiography of Benvenuto Cellini",
+      "author": "Benvenuto Cellini",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/4028",
+      "note": {
+        "en": "Public-domain inspiration for the disciplined craft behind expressive art; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中艺术表达背后的技艺与纪律；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as if silence were part of the score. Give important phrases room to arrive.",
+    "zh": "把沉默也当作乐谱的一部分来读。给重要语句留出抵达的空间。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Shape Around the Note",
+      "zh": "音符周围的形状"
+    },
+    "intro": {
+      "en": "This original passage explores how pauses, restraint, and exact timing can make a voice more expressive.",
+      "zh": "这篇原创文章探讨停顿、克制与准确时机，如何让声音更富表现力。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. A Room Full of Sound",
+          "zh": "1. 满室声音"
+        },
+        "text": "At rehearsal, the young pianist played every phrase as if the hall might disappear before the final chord. Notes crowded one another. The melody was accurate, energetic, and strangely difficult to remember. Her teacher did not ask for more feeling. He lifted one hand and said, Leave the rests where they are. On the next attempt, the music changed. A small silence after the opening question gave the answer somewhere to land. The audience could hear not only the notes, but the shape around them.",
+        "coaching": {
+          "en": "Keep the opening energetic, then make the teacher’s sentence calm and spacious.",
+          "zh": "开头读得有冲劲，老师那句话则要平静、留白。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. The Courage Not to Fill",
+          "zh": "2. 不填满的勇气"
+        },
+        "text": "Silence can feel dangerous when we speak. In a meeting, we hurry to repair a pause. In conversation, we add three explanations after the clear sentence has already done its work. We fear that empty air will expose uncertainty. Yet a deliberate pause often communicates the opposite. It says: I trust this idea enough to let you consider it. Restraint is not the absence of expression. It is expression that has chosen its boundary. The musician counts the rest; the speaker must learn to count it too.",
+        "coaching": {
+          "en": "Let the meeting examples move quickly. Pause after the sentence beginning It says.",
+          "zh": "会议中的例子读快一些。在 It says 开头的句子后停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Timing Is a Form of Care",
+          "zh": "3. 时机是一种体贴"
+        },
+        "text": "A pause is useful only when it serves the listener. Dramatic delay can become a performance of importance, just as constant speed can become a refusal to notice whether anyone is following. Good timing is relational. We slow down before a difficult truth, not to decorate it, but to make it easier to receive. We leave a beat after a question because another mind needs time to enter. We shorten the pause when warmth matters more than ceremony. Rhythm becomes humane when it responds to the room.",
+        "coaching": {
+          "en": "Balance authority with warmth; stress serves the listener and responds to the room.",
+          "zh": "在坚定与温暖之间保持平衡，重读 serves the listener 与 responds to the room。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave One Clear Echo",
+          "zh": "4. 留下一声清晰回响"
+        },
+        "text": "Before you speak, decide what should remain after your voice stops. It may be one image, one request, or one honest sentence. Give that thought clean edges. Remove the extra apology, the second conclusion, the decorative adjective that asks to be admired. Then let the ending end. A confident voice does not seize every second of attention. It offers something shaped, places it carefully in the shared air, and steps back. Let the rest carry the music. Silence is not where meaning disappears. Sometimes it is where meaning learns to stay.",
+        "coaching": {
+          "en": "Narrow the pace toward the final lines and let the last sentence settle without flourish.",
+          "zh": "结尾逐渐收慢，最后一句不加修饰，让它自然落下。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "rest",
+      "meaning": {
+        "en": "A measured silence in music.",
+        "zh": "音乐中的休止。"
+      },
+      "use": {
+        "en": "Count the rest before the final phrase.",
+        "zh": "最后一个乐句前要数准休止。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "Controlled expression that avoids excess.",
+        "zh": "克制；不过度的表达。"
+      },
+      "use": {
+        "en": "Her restraint made the apology more convincing.",
+        "zh": "她的克制让道歉更可信。"
+      }
+    },
+    {
+      "term": "deliberate",
+      "meaning": {
+        "en": "Intentional and carefully considered.",
+        "zh": "有意的；经过考虑的。"
+      },
+      "use": {
+        "en": "He took a deliberate pause before answering.",
+        "zh": "他回答前有意停顿了一下。"
+      }
+    },
+    {
+      "term": "relational",
+      "meaning": {
+        "en": "Shaped by the connection between people.",
+        "zh": "关系性的；由人与人之间的联系塑造的。"
+      },
+      "use": {
+        "en": "Good timing is relational, not mechanical.",
+        "zh": "好的时机感是关系性的，而不是机械的。"
+      }
+    },
+    {
+      "term": "flourish",
+      "meaning": {
+        "en": "An elaborate or showy finishing touch.",
+        "zh": "华丽的收尾或点缀。"
+      },
+      "use": {
+        "en": "End simply, without a verbal flourish.",
+        "zh": "简单结束，不必华丽收尾。"
+      }
+    },
+    {
+      "term": "settle",
+      "meaning": {
+        "en": "To become still, clear, or established.",
+        "zh": "沉静下来；落定。"
+      },
+      "use": {
+        "en": "Let the final thought settle.",
+        "zh": "让最后的想法慢慢落定。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Give full length to the vowel in room, music, and truth.",
+      "zh": "room、music、truth 中的元音要读足。"
+    },
+    {
+      "en": "Use a clean falling tone on Let the ending end.",
+      "zh": "Let the ending end 使用清晰的降调。"
+    },
+    {
+      "en": "Keep final consonants audible in rest, shaped, and shared.",
+      "zh": "清楚读出 rest、shaped、shared 的词尾辅音。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a speaker who trusts both sound and silence.",
+      "zh": "跟读时，想象你是一位同时信任声音与沉默的说话者。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: mark every deliberate pause.",
+        "zh": "第一遍：标出每个有意的停顿。"
+      },
+      {
+        "en": "Pass two: keep the pauses alive, not empty.",
+        "zh": "第二遍：让停顿有生命，而不是空白。"
+      },
+      {
+        "en": "Pass three: end each section with quiet certainty.",
+        "zh": "第三遍：每一节都以安静的笃定收尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where do you add words after your meaning is already clear?",
+      "zh": "当意思已经清楚时，你还会在哪些地方继续加话？"
+    },
+    {
+      "en": "Which sentence today deserves one unhurried pause?",
+      "zh": "今天哪句话值得一个从容的停顿？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-rest-carry-the-music/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-rest-carry-the-music/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-rest-carry-the-music/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-rest-carry-the-music/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-rest-carry-the-music/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-rest-carry-the-music/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-rest-carry-the-music/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-rest-carry-the-music/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-rest-carry-the-music/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-rest-carry-the-music/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-rest-carry-the-music/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-rest-carry-the-music/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-rest-carry-the-music/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-rest-carry-the-music/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-rest-carry-the-music/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-rest-carry-the-music/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-rest-carry-the-music/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-rest-carry-the-music/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-rest-carry-the-music/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-rest-carry-the-music/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-rest-carry-the-music/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-rest-carry-the-music/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-rest-carry-the-music/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-rest-carry-the-music/clips/sources_0.mp3"
+    }
+  }
+}
