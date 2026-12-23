@@ -1,0 +1,244 @@
+{
+  "lessonId": "let-the-winter-field-speak-first",
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "title": {
+    "en": "Let the Winter Field Speak First",
+    "zh": "先听冬野开口"
+  },
+  "subtitle": {
+    "en": "An original reflection on patient attention and the quiet evidence of the natural world.",
+    "zh": "一篇原创美文：关于耐心的注意力，以及自然世界安静而真实的证据。"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "tags": [
+    "Nature",
+    "Attention",
+    "Patience",
+    "Observation",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "note": {
+        "en": "Public-domain inspiration for attentive observation of nature; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中对自然的专注观察；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as if you are walking slowly enough to notice what haste usually edits out. Keep the voice clear, grounded, and curious.",
+    "zh": "朗读时，想象自己走得足够慢，能看见匆忙通常删去的细节。声音要清晰、沉稳，并带着好奇。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Evidence of a Quiet Season",
+      "zh": "寂静季节的证据"
+    },
+    "intro": {
+      "en": "This original passage follows a walker who discovers that a winter field is not empty; it is simply speaking below the volume of hurry.",
+      "zh": "这篇原创文章写一位行路人如何发现：冬日田野并非空无，只是它的声音低于匆忙的音量。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Arrive Without a Verdict",
+          "zh": "1. 不带结论地抵达"
+        },
+        "text": "The field in December appears to have finished its argument. The grasses have lowered their bright heads, the soil has tightened under frost, and the trees hold nothing that could be mistaken for abundance. A hurried observer calls the scene empty and moves on. But emptiness is often a verdict delivered before the evidence has arrived. Stand still for a minute. A seed head taps the fence in the wind. A narrow track crosses the pale mud where a fox passed before dawn. Beneath the hedge, one green leaf keeps its color without announcement. The season has not stopped speaking. It has changed its vocabulary.",
+        "coaching": {
+          "en": "Begin with a cool, spacious tone. Pause after empty, then let the small details enter one by one like witnesses.",
+          "zh": "开头用清冷、开阔的语气。在 empty 后停顿，再让细小的景物像证人一样逐一出现。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Notice What Is Preparing",
+          "zh": "2. 看见正在准备的事物"
+        },
+        "text": "Attention becomes more useful when it asks not only what is visible, but what is being prepared. The bare branch is arranging next spring at its tips. Roots are storing what the leaves can no longer gather. Water enters a crack, freezes, and patiently alters the stone. None of this work asks to be admired. It proceeds through repetition, concealment, and time. Human growth often behaves in the same way. A difficult conversation rehearsed privately, a skill practiced badly for the twentieth time, a boundary quietly kept—these may look like nothing from a distance. Up close, they are structures under construction.",
+        "coaching": {
+          "en": "Give preparing a gentle emphasis. Build a measured rhythm through the three examples, then make structures under construction sound quietly confident.",
+          "zh": "轻轻重读 preparing。三个例子要读出有节制的节奏，最后让 structures under construction 显得安静而笃定。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Borrow the Field's Scale",
+          "zh": "3. 借用田野的尺度"
+        },
+        "text": "The field does not confuse slowness with failure. It does not demand a flower from every root in January. Its scale is larger than a single afternoon, yet its work is made of afternoons: light crossing the stubble, moisture settling, small bodies finding shelter. Borrowing this scale can correct the impatient stories we tell about ourselves. Progress may be real before it is dramatic. Recovery may be underway before it feels complete. A good question is sometimes smaller than What have I achieved? Ask instead: What am I making possible? The second question leaves room for beginnings that have not yet learned how to be seen.",
+        "coaching": {
+          "en": "Contrast slowness and failure without sounding defensive. Slow down for the two questions and warm the final sentence.",
+          "zh": "读出 slowness 与 failure 的对比，但不要显得辩解。两个问题处放慢，最后一句读得温暖。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave With One Detail",
+          "zh": "4. 带走一个细节"
+        },
+        "text": "When you leave, do not try to carry the whole landscape home. Choose one detail: the fox track, the faithful leaf, the faint silver where ice has formed beside a stone. Hold it accurately. Description is a form of respect because it resists turning the world into a mirror of our mood. The field is not sad because we are tired, and it is not hopeful merely because we need encouragement. It is particular, alive, and partly unknowable. If we let it speak first, our own voice returns less crowded with assumption. We may even learn to describe our lives with the same mercy: exactly, patiently, and without declaring the season finished too soon.",
+        "coaching": {
+          "en": "Make the list tactile and precise. Firm the sentence about respect, then end with mercy rather than sentimentality.",
+          "zh": "把细节列表读得可触、准确。关于 respect 的句子要坚定，结尾落在 mercy 上，不要煽情。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "A firm judgment reached after considering something.",
+        "zh": "裁定；经过考虑后作出的明确判断。"
+      },
+      "use": {
+        "en": "Do not deliver a verdict before you have heard the details.",
+        "zh": "在听清细节之前，不要急着下结论。"
+      }
+    },
+    {
+      "term": "concealment",
+      "meaning": {
+        "en": "The state of being hidden from view.",
+        "zh": "隐藏；不被看见的状态。"
+      },
+      "use": {
+        "en": "Important growth can happen in concealment.",
+        "zh": "重要的成长可以在不被看见时发生。"
+      }
+    },
+    {
+      "term": "underway",
+      "meaning": {
+        "en": "Already happening or in progress.",
+        "zh": "已经开始；正在进行中。"
+      },
+      "use": {
+        "en": "The repair is underway even if the result is not visible.",
+        "zh": "即使结果尚不可见，修复已经在进行。"
+      }
+    },
+    {
+      "term": "particular",
+      "meaning": {
+        "en": "Specific and distinct rather than general.",
+        "zh": "具体而独特的；并非笼统的。"
+      },
+      "use": {
+        "en": "Use one particular detail to make the story vivid.",
+        "zh": "用一个具体细节让故事鲜活起来。"
+      }
+    },
+    {
+      "term": "resist",
+      "meaning": {
+        "en": "To refuse to accept or be changed by something.",
+        "zh": "抵制；拒绝接受或被某事改变。"
+      },
+      "use": {
+        "en": "Good observation helps us resist easy assumptions.",
+        "zh": "细致观察帮助我们抵制轻率的假设。"
+      }
+    },
+    {
+      "term": "make possible",
+      "meaning": {
+        "en": "To create the conditions in which something can happen.",
+        "zh": "创造条件，使某事成为可能。"
+      },
+      "use": {
+        "en": "Today's practice may make tomorrow's confidence possible.",
+        "zh": "今天的练习可能为明天的自信创造条件。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters crisp in frost, crossed, and structures.",
+      "zh": "读 frost、crossed 和 structures 时，辅音连缀要清晰。"
+    },
+    {
+      "en": "Use light stress on the repeated contrast in not empty, simply quieter.",
+      "zh": "在 not empty, simply quieter 的对比中使用轻巧的重音。"
+    },
+    {
+      "en": "Let the three adverbs fall evenly in exactly, patiently, and without declaring.",
+      "zh": "在 exactly, patiently, and without declaring 中，让三个节奏点均匀落下。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if careful noticing is restoring color to a landscape someone else dismissed.",
+      "zh": "跟读时，想象细致的观察正在为一片被他人忽略的风景恢复色彩。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: mark every sentence that moves from a general judgment to a precise detail.",
+        "zh": "第一遍：标出每个从笼统判断转向具体细节的句子。"
+      },
+      {
+        "en": "Pass two: keep the lists flowing without rushing their images.",
+        "zh": "第二遍：让列表流畅推进，但不要匆匆掠过意象。"
+      },
+      {
+        "en": "Pass three: give the final paragraph a voice of exact, unsentimental mercy.",
+        "zh": "第三遍：用准确而不煽情的慈悲感朗读最后一段。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What quiet evidence have you overlooked because you expected progress to look dramatic?",
+      "zh": "你是否因为期待戏剧性的进步，而忽略了某种安静的证据？"
+    },
+    {
+      "en": "What one detail could help you describe your present season more accurately?",
+      "zh": "哪一个细节能帮助你更准确地描述自己当下的季节？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-winter-field-speak-first/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-winter-field-speak-first/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-winter-field-speak-first/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-winter-field-speak-first/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-winter-field-speak-first/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-winter-field-speak-first/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-winter-field-speak-first/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-winter-field-speak-first/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-winter-field-speak-first/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-winter-field-speak-first/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-winter-field-speak-first/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-winter-field-speak-first/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-winter-field-speak-first/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-winter-field-speak-first/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-winter-field-speak-first/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-winter-field-speak-first/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-winter-field-speak-first/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-winter-field-speak-first/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-winter-field-speak-first/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-winter-field-speak-first/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-winter-field-speak-first/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-winter-field-speak-first/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-winter-field-speak-first/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-winter-field-speak-first/clips/sources_0.mp3"
+    }
+  }
+}

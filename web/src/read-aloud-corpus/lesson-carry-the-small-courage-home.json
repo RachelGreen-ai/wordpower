@@ -1,0 +1,244 @@
+{
+  "lessonId": "carry-the-small-courage-home",
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "title": {
+    "en": "Carry the Small Courage Home",
+    "zh": "把微小的勇气带回家"
+  },
+  "subtitle": {
+    "en": "An original reflection on courage as a repeatable practice rather than a dramatic performance.",
+    "zh": "一篇原创美文：勇气不是戏剧性的表演，而是一种可以重复的练习。"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "tags": [
+    "Courage",
+    "Self-Trust",
+    "Practice",
+    "Communication",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Essays of Ralph Waldo Emerson",
+      "author": "Ralph Waldo Emerson",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16643",
+      "note": {
+        "en": "Public-domain inspiration for self-trust and principled action; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中关于自信与原则性行动的思考；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with contained energy. Let courage sound practical and available, not grand or fearless.",
+    "zh": "用克制而有力量的语气朗读。让勇气听起来实际、可获得，而不是宏大或毫无恐惧。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Bravery That Fits in a Tuesday",
+      "zh": "装得进星期二的勇敢"
+    },
+    "intro": {
+      "en": "This original passage explores the ordinary acts through which a trustworthy voice is built.",
+      "zh": "这篇原创文章探讨：一个值得信赖的声音，如何通过日常行动逐渐形成。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Refuse the Costume",
+          "zh": "1. 拒绝勇气的戏服"
+        },
+        "text": "We often imagine courage wearing a costume: a bright stage, a raised voice, a moment everyone remembers. This picture is impressive but inconvenient. Most days offer no stage. They offer a meeting where a doubtful fact passes unchallenged, a friendship in which an apology is overdue, or a quiet hour when we must begin work without applause. The courage required is rarely dazzling. It may be a sentence spoken at normal volume: I see this differently. I made the mistake. I need another day. Such sentences do not make fear disappear. They give fear a smaller job.",
+        "coaching": {
+          "en": "Open with a hint of playfulness on costume, then grow more direct. Give each short sentence a full breath and a clean ending.",
+          "zh": "在 costume 处带一点轻微的幽默，随后变得直接。每个短句都要完整换气，清楚收尾。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Action Specific",
+          "zh": "2. 让行动变得具体"
+        },
+        "text": "Fear thrives in vague weather. It says everything could go wrong, everyone will judge, nothing can be repaired. Specific action changes the forecast. Instead of promising to become bold, decide to ask one honest question before the meeting ends. Instead of waiting to feel ready, place the first imperfect paragraph on the page. Instead of rehearsing an argument all night, name the boundary in two calm sentences. A specific action has edges. You can enter it, complete it, and learn from what happened. Courage becomes less mysterious when it is given a verb, a place, and a time.",
+        "coaching": {
+          "en": "Darken the vague predictions slightly, then brighten the three specific actions. Stress verb, place, and time.",
+          "zh": "把模糊的担忧读得稍暗，再把三个具体行动读亮。重读 verb、place 和 time。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Stay After the Sentence",
+          "zh": "3. 说完之后留下来"
+        },
+        "text": "The brave sentence is not the end of the practice. After speaking, we must stay present long enough to hear the answer. This is where performance becomes relationship. Perhaps the other person is surprised, or hurt, or unconvinced. Courage does not require us to win the room. It asks us not to abandon the room merely because the response is uncomfortable. We can clarify without retreating, listen without surrendering, and revise without pretending we meant nothing. A trustworthy voice is neither rigid nor vanishing. It remains available to reality after it has made itself heard.",
+        "coaching": {
+          "en": "Slow down after hear the answer. Keep the three contrasts balanced, and make the final line steady rather than triumphant.",
+          "zh": "在 hear the answer 后放慢。三个对比要保持平衡，最后一句要稳定，不要读成胜利宣言。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Bring Back Proof",
+          "zh": "4. 带回证据"
+        },
+        "text": "At the end of the day, bring home one piece of proof. Not proof that you were fearless, but proof that fear did not make every decision. You asked. You began. You corrected. You remained in the conversation. The evidence may seem small, yet self-trust is built from evidence more reliably than from slogans. Tomorrow, when fear predicts that you cannot act, you can answer with a fact from Tuesday. This is how courage becomes portable. We carry it from one ordinary room to another until the voice we were practicing begins to sound like our own.",
+        "coaching": {
+          "en": "Let the four brief sentences land like collected evidence. Warm the phrase a fact from Tuesday, and finish with recognition in your voice.",
+          "zh": "让四个短句像收集到的证据一样逐一落下。把 a fact from Tuesday 读得温暖，结尾带着认出自己声音的感觉。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "overdue",
+      "meaning": {
+        "en": "Not done or completed by the expected time.",
+        "zh": "逾期的；早该完成却尚未完成的。"
+      },
+      "use": {
+        "en": "That honest apology is overdue.",
+        "zh": "那句真诚的道歉早就该说了。"
+      }
+    },
+    {
+      "term": "dazzling",
+      "meaning": {
+        "en": "Extremely impressive or bright.",
+        "zh": "耀眼的；极其令人赞叹的。"
+      },
+      "use": {
+        "en": "The solution was useful without being dazzling.",
+        "zh": "这个解决办法虽不耀眼，却很实用。"
+      }
+    },
+    {
+      "term": "thrive",
+      "meaning": {
+        "en": "To grow strong or succeed in certain conditions.",
+        "zh": "茁壮成长；在某种条件下变得强大。"
+      },
+      "use": {
+        "en": "Rumors thrive when clear information is absent.",
+        "zh": "缺少明确信息时，谣言就会滋长。"
+      }
+    },
+    {
+      "term": "retreat",
+      "meaning": {
+        "en": "To move back or withdraw from a difficult position.",
+        "zh": "后退；从困难立场中撤回。"
+      },
+      "use": {
+        "en": "Clarify your point without retreating from it.",
+        "zh": "澄清你的观点，但不要从中退缩。"
+      }
+    },
+    {
+      "term": "portable",
+      "meaning": {
+        "en": "Easy to carry or use in different situations.",
+        "zh": "便携的；可以带到不同情境中使用的。"
+      },
+      "use": {
+        "en": "A simple question is a portable leadership tool.",
+        "zh": "一个简单的问题是一种可随身使用的领导工具。"
+      }
+    },
+    {
+      "term": "make itself heard",
+      "meaning": {
+        "en": "To express something clearly enough to receive attention.",
+        "zh": "让自己的声音被听见；清楚表达以获得关注。"
+      },
+      "use": {
+        "en": "A calm voice can still make itself heard.",
+        "zh": "平静的声音依然可以让人听见。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use a firm final consonant in asked, worked, and corrected.",
+      "zh": "读 asked、worked 和 corrected 时，词尾辅音要清楚。"
+    },
+    {
+      "en": "Link naturally in made_a mistake and need_another day.",
+      "zh": "在 made_a mistake 和 need_another day 中自然连读。"
+    },
+    {
+      "en": "Keep the parallel rhythm in a verb, a place, and a time.",
+      "zh": "在 a verb, a place, and a time 中保持平行节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are lending someone a courage they can use before the day is over.",
+      "zh": "跟读时，想象你正在把一种今天结束前就能使用的勇气借给别人。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every example concrete and conversational.",
+        "zh": "第一遍：把每个例子都读得具体、口语自然。"
+      },
+      {
+        "en": "Pass two: preserve calm authority in the contrasts.",
+        "zh": "第二遍：在各组对比中保持冷静的力量。"
+      },
+      {
+        "en": "Pass three: let the final paragraph move from evidence to self-recognition.",
+        "zh": "第三遍：让最后一段从证据自然走向对自己的认出。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What brave sentence would be useful if you said it at normal volume?",
+      "zh": "哪一句勇敢的话，如果用正常音量说出来，会对你有帮助？"
+    },
+    {
+      "en": "What small piece of evidence from this week can strengthen your self-trust?",
+      "zh": "这周哪一份微小的证据，可以增强你对自己的信任？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/carry-the-small-courage-home/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/carry-the-small-courage-home/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/carry-the-small-courage-home/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/carry-the-small-courage-home/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/carry-the-small-courage-home/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/carry-the-small-courage-home/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/carry-the-small-courage-home/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/carry-the-small-courage-home/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/carry-the-small-courage-home/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/carry-the-small-courage-home/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/carry-the-small-courage-home/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/carry-the-small-courage-home/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/carry-the-small-courage-home/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/carry-the-small-courage-home/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/carry-the-small-courage-home/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/carry-the-small-courage-home/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/carry-the-small-courage-home/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/carry-the-small-courage-home/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/carry-the-small-courage-home/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/carry-the-small-courage-home/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/carry-the-small-courage-home/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/carry-the-small-courage-home/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/carry-the-small-courage-home/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/carry-the-small-courage-home/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/carry-the-small-courage-home/clips/sources_0.mp3"
+    }
+  }
+}

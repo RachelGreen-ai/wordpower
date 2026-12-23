@@ -1,0 +1,244 @@
+{
+  "lessonId": "teach-the-question-not-the-shortcut",
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "title": {
+    "en": "Teach the Question, Not the Shortcut",
+    "zh": "教会提问，而不只是捷径"
+  },
+  "subtitle": {
+    "en": "An original reflection on guiding young learners without stealing the discovery from them.",
+    "zh": "一篇原创美文：如何引导年轻的学习者，同时不夺走他们亲自发现的机会。"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "tags": [
+    "Parenting",
+    "Learning",
+    "Curiosity",
+    "Mentoring",
+    "Patience"
+  ],
+  "sources": [
+    {
+      "title": "Democracy and Education",
+      "author": "John Dewey",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/852",
+      "note": {
+        "en": "Public-domain inspiration for learning through inquiry and experience; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品中通过探究与经验学习的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with patient intelligence, as if your voice is opening a door but leaving the learner free to walk through it.",
+    "zh": "用耐心而清醒的语气朗读，仿佛你的声音打开了一扇门，却把走进去的自由留给学习者。"
+  },
+  "passage": {
+    "title": {
+      "en": "Leave the Discovery in Their Hands",
+      "zh": "把发现留在他们手中"
+    },
+    "intro": {
+      "en": "This original passage considers the delicate difference between helping a learner and replacing the learner's thinking.",
+      "zh": "这篇原创文章思考一个微妙区别：帮助学习者，与代替学习者思考，并不是一回事。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Helpful Hand Moves Too Fast",
+          "zh": "1. 好心的手伸得太快"
+        },
+        "text": "A child is fastening a button, solving a fraction, or searching for the word that will complete a story. An adult sees the hesitation and reaches in. The button is closed, the answer supplied, the sentence rescued. The moment becomes smoother, but something else has been interrupted: the learner's conversation with difficulty. Good guidance begins by noticing our own impatience. We may call it efficiency, yet often we are relieving ourselves from the discomfort of watching effort. Before helping, wait long enough to discover whether the struggle is dangerous, discouraging, or simply productive.",
+        "coaching": {
+          "en": "Keep the opening examples light and visible. Slow at something else has been interrupted, then distinguish the three kinds of struggle clearly.",
+          "zh": "开头的例子要轻巧、可见。在 something else has been interrupted 处放慢，再清楚区分三种困难。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Replace the Answer With a Lens",
+          "zh": "2. 用一副镜片替代答案"
+        },
+        "text": "When help is needed, an answer is not the only gift. Offer a lens: What changed between this step and the last one? Which part do you already understand? What would happen if you tried the smaller piece first? A useful question directs attention without dictating the route. It gives the learner somewhere to look, then returns the work to their hands. This can feel slower than explanation, especially when we know the shortcut. But a shortcut belongs to the person who already knows the road. A question helps another person begin to map it.",
+        "coaching": {
+          "en": "Give each question genuine curiosity, not the tone of a hidden test. Contrast shortcut with map gently and clearly.",
+          "zh": "每个问题都要带着真正的好奇，而不是暗中考试的语气。温和而清楚地读出 shortcut 与 map 的对比。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Praise the Move You Can Name",
+          "zh": "3. 赞美你能说清的动作"
+        },
+        "text": "Praise can also guide attention, but only when it carries information. You are so smart may feel warm, yet it tells a learner little about what to repeat. More useful praise names a move: You checked the example before trying again. You changed your plan when the first one failed. You asked for help after testing two ideas. Specific praise turns success into a method rather than an identity to protect. It also makes room for mistakes. If intelligence is not a fragile badge, a wrong answer can become evidence: it shows where the current map ends and where the next question should begin.",
+        "coaching": {
+          "en": "Keep the generic praise warm but incomplete. Make the three specific observations sound attentive, and land firmly on evidence.",
+          "zh": "笼统的赞美要温暖，但显出它并不完整。三个具体观察要读得专注，并在 evidence 上坚定落音。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Let Them Tell the Story",
+          "zh": "4. 让他们讲述过程"
+        },
+        "text": "After the button closes or the problem yields, resist the urge to turn the moment into a lecture. Ask the learner to tell the story. Where did you get stuck? What did you notice? What might you try next time? In answering, they gather scattered actions into a memory they can carry. The adult learns too. We hear which hint opened a door and which one crowded the room. Teaching is not the transfer of certainty from a full mind to an empty one. It is the shared design of conditions in which attention, effort, and discovery can meet. The finest help does not leave the learner admiring the teacher. It leaves the learner more able to continue alone.",
+        "coaching": {
+          "en": "Let the questions invite a real account. Broaden the teaching sentence, then finish quietly on the learner's independence.",
+          "zh": "让这些问题真正邀请对方讲述。关于 teaching 的句子要读得开阔，最后安静落在学习者的独立上。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "hesitation",
+      "meaning": {
+        "en": "A pause caused by uncertainty.",
+        "zh": "犹豫；因不确定而出现的停顿。"
+      },
+      "use": {
+        "en": "Her hesitation showed where she needed more time.",
+        "zh": "她的犹豫表明了她需要更多时间的地方。"
+      }
+    },
+    {
+      "term": "productive",
+      "meaning": {
+        "en": "Creating a useful result or helping progress.",
+        "zh": "有成效的；能够带来进步的。"
+      },
+      "use": {
+        "en": "A productive struggle can deepen understanding.",
+        "zh": "有成效的挣扎可以加深理解。"
+      }
+    },
+    {
+      "term": "dictate",
+      "meaning": {
+        "en": "To control exactly what someone should do.",
+        "zh": "规定；精确控制别人应该怎么做。"
+      },
+      "use": {
+        "en": "Offer direction without dictating every step.",
+        "zh": "提供方向，但不要规定每一步。"
+      }
+    },
+    {
+      "term": "fragile",
+      "meaning": {
+        "en": "Easily damaged or broken.",
+        "zh": "脆弱的；容易受损的。"
+      },
+      "use": {
+        "en": "Confidence becomes fragile when it depends on being right.",
+        "zh": "如果自信依赖于永远正确，它就会变得脆弱。"
+      }
+    },
+    {
+      "term": "scattered",
+      "meaning": {
+        "en": "Spread apart and not yet organized.",
+        "zh": "零散的；尚未组织起来的。"
+      },
+      "use": {
+        "en": "She gathered the scattered ideas into a clear plan.",
+        "zh": "她把零散的想法整理成了清晰的计划。"
+      }
+    },
+    {
+      "term": "crowd the room",
+      "meaning": {
+        "en": "To leave too little mental or emotional space for someone else.",
+        "zh": "挤满空间；不给他人留下足够的思考或情感余地。"
+      },
+      "use": {
+        "en": "Too many hints can crowd the room.",
+        "zh": "过多的提示会挤压思考的空间。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the endings clear in closed, supplied, and interrupted.",
+      "zh": "读 closed、supplied 和 interrupted 时，词尾要清楚。"
+    },
+    {
+      "en": "Use a curious rise in What changed? and What did you notice?",
+      "zh": "在 What changed? 和 What did you notice? 中使用真诚好奇的升调。"
+    },
+    {
+      "en": "Link smoothly in somewhere_to look and returns_the work.",
+      "zh": "在 somewhere_to look 和 returns_the work 中自然连读。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if your patience is making another person's thinking easier to hear.",
+      "zh": "跟读时，想象你的耐心正在让另一个人的思考更容易被听见。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the adult's temptation quick and the learner's effort spacious.",
+        "zh": "第一遍：把成人伸手代劳的冲动读得快，把学习者的努力读得有空间。"
+      },
+      {
+        "en": "Pass two: ask every question as an invitation, never as a trap.",
+        "zh": "第二遍：把每个问题都读成邀请，而不是陷阱。"
+      },
+      {
+        "en": "Pass three: let the ending shift from shared work to growing independence.",
+        "zh": "第三遍：让结尾从共同努力自然转向逐渐增长的独立。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where might one good question be more helpful than a quick answer?",
+      "zh": "在哪个情境中，一个好问题可能比一个快速答案更有帮助？"
+    },
+    {
+      "en": "What specific learning move could you notice and name for someone today?",
+      "zh": "今天，你可以看见并说出别人哪一个具体的学习动作？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/teach-the-question-not-the-shortcut/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/teach-the-question-not-the-shortcut/clips/sources_0.mp3"
+    }
+  }
+}
