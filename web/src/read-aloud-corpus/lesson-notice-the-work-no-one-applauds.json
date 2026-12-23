@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "notice-the-work-no-one-applauds",
+  "title": {
+    "en": "Notice the Work No One Applauds",
+    "zh": "看见无人鼓掌的付出"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, hidden labor, and the discipline of noticing other lives.",
+    "zh": "一篇原创美文：关于道德想象、隐形劳动，以及认真看见他人生活的练习。"
+  },
+  "tags": [
+    "Moral imagination",
+    "Empathy",
+    "Attention",
+    "Community",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/145",
+      "note": {
+        "en": "Public-domain inspiration for attending to the uncelebrated forces that sustain ordinary life; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对维系日常生活却少受关注的力量的凝视；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with quiet respect, not pity. Let concrete details carry the feeling, and keep the final lines warm but unsentimental.",
+    "zh": "用安静的敬意朗读，而不是怜悯。让具体细节承载情感，结尾温暖但不要煽情。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Hands Beneath the Day",
+      "zh": "托住日常的双手"
+    },
+    "intro": {
+      "en": "This original passage considers how a fuller attention to hidden work can change our language, choices, and sense of gratitude.",
+      "zh": "这篇原创文章思考：更充分地看见隐形劳动，如何改变我们的语言、选择与感激方式。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Follow the Finished Thing Backward",
+          "zh": "1. 沿着成品向后追寻"
+        },
+        "text": "A clean hallway, a warm loaf, a train arriving before sunrise: finished things often conceal the hours that made them possible. We meet the result after the effort has been folded away. The floor has dried. The flour has left the baker's sleeves. The mechanic has climbed out from beneath the carriage. Convenience smooths the surface of the day, and a smooth surface can tempt us to imagine that nothing difficult lies underneath. Moral imagination begins by following the finished thing backward, until an invisible sequence of hands becomes visible again.",
+        "coaching": {
+          "en": "Keep the opening images crisp and ordinary. Slow slightly through the three completed actions, then give moral imagination a thoughtful emphasis.",
+          "zh": "开头的意象要清晰而日常。三个已完成的动作稍微放慢，再有思考地重读 moral imagination。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Refuse the Convenient Blur",
+          "zh": "2. 拒绝方便的模糊"
+        },
+        "text": "We often describe necessary work with soft, ownerless verbs. The room was prepared. The order was packed. The patient was washed. Grammar can make labor disappear as neatly as a curtain closing. Ask a better question: who prepared it, under what conditions, with what skill, and at what cost to their body or time? The purpose is not to turn every cup of tea into a ceremony of guilt. It is to resist the convenient blur that lets gratitude remain general while burdens remain particular.",
+        "coaching": {
+          "en": "Make the passive sentences deliberately smooth, then sharpen the four questions. Keep the sentence about guilt light and humane.",
+          "zh": "被动句要故意读得顺滑，随后把四个问题读得更鲜明。关于 guilt 的句子要轻松而有人情味。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Recognition Become Specific",
+          "zh": "3. 让认可变得具体"
+        },
+        "text": "Specific recognition has a different weight from easy praise. Instead of saying, “You are amazing,” name what you saw: “You checked the figures twice when everyone was tired,” or “You made the new person feel expected.” Such words return shape to effort. They tell another person that their care did not vanish into the machinery of the day. They also train the speaker. Once you practice naming quiet competence, you begin to notice it before a crisis exposes how much you depended on it.",
+        "coaching": {
+          "en": "Give the quoted examples a natural conversational warmth. Stress shape, care, and quiet competence without making them grand.",
+          "zh": "引语要读得自然温暖。适度重读 shape、care 与 quiet competence，不要夸张。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Rearrange More Than Your Feelings",
+          "zh": "4. 不只改变感受，也改变安排"
+        },
+        "text": "Attention is incomplete if it only makes us feel tender for a moment. What we truly notice may ask us to rearrange something: the rota, the deadline, the credit, the chair at the table. Gratitude becomes credible when it alters a decision. Look again at the ordinary systems around you. Whose patience is being treated as an endless resource? Whose careful work is called simple because it is done well? Notice the hands beneath the day, then use your own hands to make the weight more justly shared.",
+        "coaching": {
+          "en": "Build steady resolve through the list of practical changes. Let the two questions remain open, and finish with grounded conviction.",
+          "zh": "在实际改变的并列中逐步增强决心。两个问题要保持开放，结尾以沉稳的确信收住。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "uncelebrated",
+      "meaning": {
+        "en": "Important or valuable but not publicly praised.",
+        "zh": "未受赞扬的；重要或有价值，却没有得到公开认可。"
+      },
+      "use": {
+        "en": "The project depended on years of uncelebrated maintenance.",
+        "zh": "这个项目依靠多年默默无闻的维护。"
+      }
+    },
+    {
+      "term": "conceal",
+      "meaning": {
+        "en": "To hide something or prevent it from being noticed.",
+        "zh": "隐藏；使某事不被注意。"
+      },
+      "use": {
+        "en": "A polished result can conceal difficult labor.",
+        "zh": "光鲜的成果可能掩盖艰辛的劳动。"
+      }
+    },
+    {
+      "term": "sequence",
+      "meaning": {
+        "en": "A connected series of actions or events in a particular order.",
+        "zh": "一连串；按特定顺序相连的行动或事件。"
+      },
+      "use": {
+        "en": "She explained the sequence behind the final decision.",
+        "zh": "她解释了最终决定背后的一连串过程。"
+      }
+    },
+    {
+      "term": "particular",
+      "meaning": {
+        "en": "Specific to one person, thing, or situation.",
+        "zh": "具体的；属于某个人、事物或情境的。"
+      },
+      "use": {
+        "en": "General thanks cannot solve a particular burden.",
+        "zh": "笼统的感谢无法解决具体的负担。"
+      }
+    },
+    {
+      "term": "competence",
+      "meaning": {
+        "en": "The ability to do something skillfully and effectively.",
+        "zh": "胜任；熟练而有效地完成某事的能力。"
+      },
+      "use": {
+        "en": "Her quiet competence kept the meeting on course.",
+        "zh": "她沉稳的能力让会议保持正轨。"
+      }
+    },
+    {
+      "term": "credible",
+      "meaning": {
+        "en": "Believable and worthy of trust.",
+        "zh": "可信的；值得相信和信赖的。"
+      },
+      "use": {
+        "en": "The apology became credible when behavior changed.",
+        "zh": "当行为发生改变时，道歉才变得可信。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the final consonants clear in packed, washed, cost, and credit.",
+      "zh": "清楚读出 packed、washed、cost 与 credit 的词尾辅音。"
+    },
+    {
+      "en": "Use a measured four-part rhythm in who prepared it, under what conditions, with what skill, and at what cost.",
+      "zh": "在 who prepared it、under what conditions、with what skill、at what cost 的四项并列中保持从容节奏。"
+    },
+    {
+      "en": "Link gently in an invisible sequence of hands and make the weight more justly shared.",
+      "zh": "在 an invisible sequence of hands 与 make the weight more justly shared 中自然连读。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are helping a listener see the people behind an ordinary day.",
+      "zh": "跟读时，想象你正帮助听者看见日常生活背后的人。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every object and action concrete.",
+        "zh": "第一遍：把每件物品和每个动作都读得具体。"
+      },
+      {
+        "en": "Pass two: keep respect in your tone without slipping into pity.",
+        "zh": "第二遍：语气保持尊重，不要滑向怜悯。"
+      },
+      {
+        "en": "Pass three: let the ending move from attention to action.",
+        "zh": "第三遍：让结尾从看见自然走向行动。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Whose hidden work made your day easier this week?",
+      "zh": "这周是谁的隐形劳动让你的生活更轻松？"
+    },
+    {
+      "en": "What specific recognition or practical change could you offer?",
+      "zh": "你可以给出怎样具体的认可或实际改变？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/notice-the-work-no-one-applauds/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/notice-the-work-no-one-applauds/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/notice-the-work-no-one-applauds/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/notice-the-work-no-one-applauds/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/notice-the-work-no-one-applauds/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/notice-the-work-no-one-applauds/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/notice-the-work-no-one-applauds/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/notice-the-work-no-one-applauds/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/notice-the-work-no-one-applauds/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/notice-the-work-no-one-applauds/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/notice-the-work-no-one-applauds/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/notice-the-work-no-one-applauds/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/notice-the-work-no-one-applauds/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/notice-the-work-no-one-applauds/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/notice-the-work-no-one-applauds/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/notice-the-work-no-one-applauds/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/notice-the-work-no-one-applauds/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/notice-the-work-no-one-applauds/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/notice-the-work-no-one-applauds/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/notice-the-work-no-one-applauds/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/notice-the-work-no-one-applauds/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/notice-the-work-no-one-applauds/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/notice-the-work-no-one-applauds/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/notice-the-work-no-one-applauds/clips/sources_0.mp3"
+    }
+  }
+}

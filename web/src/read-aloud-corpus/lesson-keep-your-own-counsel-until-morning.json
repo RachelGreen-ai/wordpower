@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "keep-your-own-counsel-until-morning",
+  "title": {
+    "en": "Keep Your Own Counsel Until Morning",
+    "zh": "把自己的判断留到清晨"
+  },
+  "subtitle": {
+    "en": "An original reflection on self-trust, borrowed certainty, and making decisions in a voice you can recognize.",
+    "zh": "一篇原创美文：关于自我信任、借来的确定感，以及用自己认得出的声音做决定。"
+  },
+  "tags": [
+    "Self-trust",
+    "Judgment",
+    "Decision-making",
+    "Calm",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Essays, First Series",
+      "author": "Ralph Waldo Emerson",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2944",
+      "note": {
+        "en": "Public-domain inspiration for examining self-trust and independent judgment; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对自我信任与独立判断的探讨；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with inward steadiness. Let moments of doubt sound thoughtful rather than weak, and give the final decision an unforced clarity.",
+    "zh": "用内在沉稳的语气朗读。让怀疑听起来是认真思考，而不是软弱；最后的决定要清楚而不勉强。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Voice That Still Belongs to You",
+      "zh": "仍然属于你的声音"
+    },
+    "intro": {
+      "en": "This original passage explores how self-trust grows through patient judgment rather than stubborn certainty.",
+      "zh": "这篇原创文章探讨自我信任如何从耐心判断中生长，而不是来自固执的确定。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Hear the Borrowed Voices",
+          "zh": "1. 听见那些借来的声音"
+        },
+        "text": "A difficult decision rarely arrives alone. It brings a small committee into the mind: the admired colleague, the cautious relative, the stranger whose confident sentence you read at midnight. Their voices may be wise, but confidence is contagious, and borrowed certainty can feel remarkably like conviction. Before choosing, ask which sentences are truly yours. Which fear entered wearing someone else's experience? Which ambition sounds impressive only when spoken aloud? Self-trust begins with this sorting. It does not silence advice; it gives every voice its proper chair.",
+        "coaching": {
+          "en": "Make the committee of voices vivid but not comic. Give the three questions distinct space, then settle calmly on proper chair.",
+          "zh": "把脑海里的“委员会”读得鲜明，但不要滑稽。三个问题各自留出空间，最后平静落在 proper chair。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Put the Decision in Daylight",
+          "zh": "2. 把决定放到白昼里"
+        },
+        "text": "Urgency loves the late hour, when fatigue makes every path look final. Write the choice plainly and leave it until morning. Sleep does not solve the problem, but it changes the room in which the problem is heard. In daylight, one option may lose its theatrical shine. Another may still feel difficult, yet carry a quiet coherence: the facts, your responsibilities, and the person you hope to become all point in roughly the same direction. That coherence is not proof, but it is better evidence than panic.",
+        "coaching": {
+          "en": "Keep the night imagery slightly compressed, then let daylight open the pace. Stress quiet coherence with gentle confidence.",
+          "zh": "夜晚的意象读得稍紧凑，到了 daylight 让节奏打开。用温和的信心重读 quiet coherence。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Test the Sentence in Your Mouth",
+          "zh": "3. 用自己的嘴试读那句话"
+        },
+        "text": "Say the decision aloud in the simplest language you can manage: “I will decline the offer,” or “I need to ask for more time.” Notice what happens in the body. A sentence can be frightening and still feel clean. Another can promise relief while leaving a residue of disguise. This is not magic, and discomfort is not an oracle. The test is useful because speech exposes decoration. When you remove the impressive explanation, can you still stand beside the plain sentence? Can you explain its cost without blaming the people who would choose differently?",
+        "coaching": {
+          "en": "Read the example decisions simply. Contrast clean with residue of disguise, then let the final questions remain genuinely open.",
+          "zh": "两个决定范例要读得朴素。读出 clean 与 residue of disguise 的对比，最后两个问题保持真正开放。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Choose Without Becoming a Statue",
+          "zh": "4. 做出选择，但别把自己变成石像"
+        },
+        "text": "Self-trust is often mistaken for refusing to change. In fact, a trustworthy mind can revise because it does not treat every correction as a public collapse. Decide with the evidence you have. Name what would make you reconsider. Then move, accepting that no honest choice removes all uncertainty. The aim is not to become a statue that never turns its head. It is to become a person whose changes have reasons, whose promises have weight, and whose voice remains recognizable across both decision and repair.",
+        "coaching": {
+          "en": "Give revision a positive, capable tone. Build measured momentum through the final three-part description and end warmly on repair.",
+          "zh": "把 revision 读成积极而有能力的选择。最后三项描述稳步推进，并在 repair 上温暖收尾。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "contagious",
+      "meaning": {
+        "en": "Likely to spread from one person to another.",
+        "zh": "有感染力的；容易从一个人传给另一个人。"
+      },
+      "use": {
+        "en": "His calm confidence was contagious.",
+        "zh": "他沉静的信心很有感染力。"
+      }
+    },
+    {
+      "term": "conviction",
+      "meaning": {
+        "en": "A firmly held belief or confident judgment.",
+        "zh": "确信；坚定持有的信念或判断。"
+      },
+      "use": {
+        "en": "She spoke with conviction after reviewing the evidence.",
+        "zh": "复核证据后，她说得很坚定。"
+      }
+    },
+    {
+      "term": "coherence",
+      "meaning": {
+        "en": "The quality of forming a clear and consistent whole.",
+        "zh": "连贯一致；形成清晰统一整体的品质。"
+      },
+      "use": {
+        "en": "The plan gained coherence when we named its purpose.",
+        "zh": "当我们说清目标后，计划变得连贯一致。"
+      }
+    },
+    {
+      "term": "residue",
+      "meaning": {
+        "en": "A small amount left after the main part is gone.",
+        "zh": "残留；主要部分消失后留下的少量东西。"
+      },
+      "use": {
+        "en": "The argument left a residue of doubt.",
+        "zh": "这番争论留下了一丝疑虑。"
+      }
+    },
+    {
+      "term": "oracle",
+      "meaning": {
+        "en": "A person or sign believed to give certain answers about the future.",
+        "zh": "神谕；被认为能对未来给出确定答案的人或迹象。"
+      },
+      "use": {
+        "en": "A nervous feeling is not an oracle.",
+        "zh": "紧张的感觉并不是神谕。"
+      }
+    },
+    {
+      "term": "revise",
+      "meaning": {
+        "en": "To reconsider and change an idea, plan, or decision.",
+        "zh": "修正；重新考虑并改变想法、计划或决定。"
+      },
+      "use": {
+        "en": "Strong judgment includes the ability to revise.",
+        "zh": "良好的判断力也包括修正的能力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clear in borrowed certainty, difficult, and responsibilities.",
+      "zh": "清楚读出 borrowed certainty、difficult 与 responsibilities 中的辅音连缀。"
+    },
+    {
+      "en": "Use gentle contrastive stress in frightening and still feel clean, and relief and residue of disguise.",
+      "zh": "在 frightening 与 still feel clean、relief 与 residue of disguise 的对比中使用轻柔重音。"
+    },
+    {
+      "en": "Build a balanced three-beat rhythm in whose changes have reasons, whose promises have weight, and whose voice remains recognizable.",
+      "zh": "在 whose changes have reasons、whose promises have weight、whose voice remains recognizable 的三项并列中保持平衡节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are thinking clearly beside someone who must make their own choice.",
+      "zh": "跟读时，想象你正陪在一个必须自己做决定的人身边，清醒地思考。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the borrowed voices distinct without mocking them.",
+        "zh": "第一遍：让借来的声音彼此清楚，但不要嘲讽。"
+      },
+      {
+        "en": "Pass two: let the daylight paragraph sound spacious and practical.",
+        "zh": "第二遍：让白昼那一段听起来开阔而务实。"
+      },
+      {
+        "en": "Pass three: make revision sound strong, not apologetic.",
+        "zh": "第三遍：把修正读成力量，而不是歉意。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which voice in a current decision may be borrowed rather than your own?",
+      "zh": "你当前的一个决定里，哪个声音可能是借来的，而不是你自己的？"
+    },
+    {
+      "en": "What evidence would honestly make you revise your choice?",
+      "zh": "什么证据会让你诚实地修正自己的选择？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/keep-your-own-counsel-until-morning/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/keep-your-own-counsel-until-morning/clips/sources_0.mp3"
+    }
+  }
+}

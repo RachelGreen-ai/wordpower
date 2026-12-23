@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "lower-your-voice-and-raise-the-standard",
+  "title": {
+    "en": "Lower Your Voice and Raise the Standard",
+    "zh": "放低音量，抬高标准"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm authority, proportion, and leadership under pressure.",
+    "zh": "一篇原创美文：关于压力之下的平静权威、分寸感与领导力。"
+  },
+  "tags": [
+    "Leadership",
+    "Calm communication",
+    "Courage",
+    "Judgment",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2680",
+      "note": {
+        "en": "Public-domain inspiration on governing one's own judgment; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对自我判断管理的思考；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with grounded authority. Reduce speed before important decisions and never confuse force with volume.",
+    "zh": "用沉稳的权威感朗读。重要判断前放慢速度，不要把力量与音量混为一谈。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Steady Hand in a Noisy Room",
+      "zh": "喧闹房间里稳住的手"
+    },
+    "intro": {
+      "en": "This original passage explores how composure can make leadership more exact, humane, and brave.",
+      "zh": "这篇原创文章探讨沉着如何让领导更准确、更有人情味，也更勇敢。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Separate Heat from Light",
+          "zh": "1. 分开热度与亮度"
+        },
+        "text": "Pressure enters a room quickly. A deadline slips, a promise is broken, and every voice acquires an edge. The leader's first task is not to imitate the temperature. It is to discover what the heat is hiding. Which fact is certain? Which fear has dressed itself as a fact? What must be decided now, and what can wait until morning? Calm is not a decorative virtue for easy days. It is a working method that keeps urgency from spending our judgment before the real problem is visible.",
+        "coaching": {
+          "en": "Start with controlled tension. Give the three diagnostic questions clean space, then settle on working method.",
+          "zh": "开头保持克制的张力。给三个诊断式问题留出清晰空间，再稳稳落在 working method 上。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Name the Standard",
+          "zh": "2. 说清标准"
+        },
+        "text": "A quiet voice is useful only when it carries a clear standard. Say what matters without wrapping it in fog: We do not hide errors. We do not trade safety for speed. We speak to one another without contempt. Precision is kinder than a speech full of noble weather. People under pressure need to know where the ground is. A stated standard gives them something firmer than the leader's mood, and it gives everyone—including the leader—a measure against which the next action can be judged.",
+        "coaching": {
+          "en": "Deliver the three standards plainly and with equal weight. Warm the phrase precision is kinder.",
+          "zh": "三个标准要平实朗读，力度一致。读到 precision is kinder 时稍加温度。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Correct Without Contempt",
+          "zh": "3. 纠正，但不轻蔑"
+        },
+        "text": "When harm has been done, composure does not require softness about the harm. It requires discipline about the response. Describe the action, its consequence, and the repair that is now expected. Leave the person's entire character out of the sentence. Contempt feels decisive because it reduces a complicated human being to one convenient flaw. Yet contempt teaches concealment, not responsibility. Exact correction asks more of both sides: the courage to tell the truth, and the restraint to tell only the truth that belongs to the matter.",
+        "coaching": {
+          "en": "Keep action, consequence, and repair distinct. Stress only in only the truth that belongs to the matter.",
+          "zh": "清楚区分 action、consequence 与 repair。重读 only the truth that belongs to the matter 中的 only。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave the Room Usable",
+          "zh": "4. 让房间仍然可用"
+        },
+        "text": "The measure of a difficult conversation is not whether the leader won the final minute. It is whether the room can still do honest work tomorrow. Close with ownership: here is what I will do, here is what I need from you, and here is when we will return to the question. Then release the performance of anger. Authority becomes trustworthy when it does not need an audience for its strength. Lower your voice, raise the standard, and leave enough dignity in the room for people to meet it.",
+        "coaching": {
+          "en": "Let the ownership sequence sound dependable. End with quiet strength, giving dignity and meet it full value.",
+          "zh": "责任分工的句子要读得可靠。结尾使用安静的力量，充分重读 dignity 与 meet it。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "composure",
+      "meaning": {
+        "en": "A calm and controlled state, especially under pressure.",
+        "zh": "沉着；尤其在压力下保持平静与自控。"
+      },
+      "use": {
+        "en": "She kept her composure during the difficult meeting.",
+        "zh": "她在艰难的会议中保持了沉着。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "A balanced sense of the relative importance of things.",
+        "zh": "分寸感；对事物相对重要性保持平衡判断。"
+      },
+      "use": {
+        "en": "Good judgment keeps the problem in proportion.",
+        "zh": "良好的判断让我们以恰当分寸看待问题。"
+      }
+    },
+    {
+      "term": "contempt",
+      "meaning": {
+        "en": "The feeling that someone is beneath respect.",
+        "zh": "轻蔑；认为某人不值得尊重的态度。"
+      },
+      "use": {
+        "en": "Firm feedback does not require contempt.",
+        "zh": "坚定的反馈并不需要轻蔑。"
+      }
+    },
+    {
+      "term": "concealment",
+      "meaning": {
+        "en": "The act of hiding something important.",
+        "zh": "隐瞒；把重要事情隐藏起来的行为。"
+      },
+      "use": {
+        "en": "A culture of blame encourages concealment.",
+        "zh": "责备文化会助长隐瞒。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "Self-control that prevents excessive action or speech.",
+        "zh": "克制；避免过度行动或言语的自我控制。"
+      },
+      "use": {
+        "en": "His restraint made the criticism easier to hear.",
+        "zh": "他的克制让批评更容易被听进去。"
+      }
+    },
+    {
+      "term": "ownership",
+      "meaning": {
+        "en": "Clear acceptance of responsibility for an action or result.",
+        "zh": "担当；清楚承担某项行动或结果的责任。"
+      },
+      "use": {
+        "en": "The team needs ownership, not vague promises.",
+        "zh": "团队需要的是担当，而不是含糊的承诺。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use firm final consonants in fact, wait, standard, and contempt.",
+      "zh": "清晰收住 fact、wait、standard 与 contempt 的词尾辅音。"
+    },
+    {
+      "en": "Keep an even three-beat rhythm in action, consequence, and repair.",
+      "zh": "在 action、consequence、repair 的三项并列中保持均匀节奏。"
+    },
+    {
+      "en": "Drop your pitch gently on lower your voice and raise it with control on raise the standard.",
+      "zh": "在 lower your voice 上轻柔降调，在 raise the standard 上有控制地抬调。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if a tense team needs both clarity and dignity from you.",
+      "zh": "跟读时，想象一个紧张的团队同时需要你的清晰与尊重。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep your pace steady when the language describes pressure.",
+        "zh": "第一遍：语言描述压力时，也要保持稳定语速。"
+      },
+      {
+        "en": "Pass two: make every standard and responsibility unmistakably clear.",
+        "zh": "第二遍：把每项标准与责任读得毫不含糊。"
+      },
+      {
+        "en": "Pass three: make the ending strong without becoming loud.",
+        "zh": "第三遍：让结尾有力量，但不要提高音量。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which fact and fear do you need to separate in a current problem?",
+      "zh": "在当前问题中，你需要分开哪项事实与哪种恐惧？"
+    },
+    {
+      "en": "How could you correct one action without judging the whole person?",
+      "zh": "你可以怎样纠正一个行为，而不评判整个人？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/lower-your-voice-and-raise-the-standard/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/lower-your-voice-and-raise-the-standard/clips/sources_0.mp3"
+    }
+  }
+}
