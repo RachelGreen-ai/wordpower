@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "build-a-table-others-can-use",
+  "title": {
+    "en": "Build a Table Others Can Use",
+    "zh": "造一张别人也能使用的桌子"
+  },
+  "subtitle": {
+    "en": "An original reflection on leadership, useful systems, and work that remains generous after you leave.",
+    "zh": "一篇原创美文：关于领导力、可用的系统，以及离开后依然慷慨的工作。"
+  },
+  "tags": [
+    "Leadership",
+    "Career",
+    "Systems",
+    "Generosity",
+    "Clarity"
+  ],
+  "sources": [
+    {
+      "title": "Self-Made Men",
+      "author": "Frederick Douglass",
+      "organization": "Wikisource",
+      "url": "https://en.wikisource.org/wiki/Self-Made_Men",
+      "note": {
+        "en": "Public-domain inspiration for disciplined effort and shared opportunity; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这篇公开领域演讲中对自律努力与共同机会的思考；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical generosity. Make each instruction sound usable, not grand.",
+    "zh": "带着务实的慷慨朗读。让每条建议都可执行，而不是宏大空泛。"
+  },
+  "passage": {
+    "title": {
+      "en": "What Remains on Monday",
+      "zh": "星期一留下什么"
+    },
+    "intro": {
+      "en": "This original passage considers leadership as the craft of leaving clear tools, decisions, and room for others.",
+      "zh": "这篇原创文章把领导力视为一种技艺：留下清晰的工具、决策依据和他人的成长空间。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The Impressive Desk",
+          "zh": "1. 令人印象深刻的书桌"
+        },
+        "text": "Some people become essential by keeping the map in their own drawer. They remember every exception, rescue every deadline, and answer questions before anyone else can think. Their desk glows late into the evening. The team is grateful, then dependent. When that person takes a week away, ordinary work begins to wobble. This is competence, but it is not yet leadership. Leadership asks a less flattering question: can the work remain clear when I am not in the room?",
+        "coaching": {
+          "en": "Admire the effort without endorsing dependence. Land firmly on the final question.",
+          "zh": "肯定努力，但不要赞同依赖。最后的问题要读得坚定。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Invisible Visible",
+          "zh": "2. 让隐形经验可见"
+        },
+        "text": "Useful systems begin with humble observation. Write down how a decision is actually made, including the awkward exception everyone handles from memory. Name the owner of the next step. Put examples beside the rule. Explain why the rule exists, because a rule without a reason becomes brittle when conditions change. Documentation is not a monument to perfect order. It is a conversation with a future colleague who cannot interrupt you to ask what you meant. Clarity is a form of hospitality.",
+        "coaching": {
+          "en": "Use a practical, conversational pace. Warm the phrase a future colleague.",
+          "zh": "用务实、对话式的节奏。读 a future colleague 时带一点温度。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Give Away the Real Work",
+          "zh": "3. 交出真正的工作"
+        },
+        "text": "Delegation fails when we hand over errands but keep every judgment. A developing colleague needs more than tasks; she needs a bounded decision to make, the information that matters, and a chance to explain her reasoning. The first result may not resemble yours. That difference is not automatically a defect. Ask what risk she noticed, what tradeoff she chose, and what evidence would change her mind. Oversight should protect the work without shrinking the worker. The aim is not to produce a copy of yourself, but another reliable center of thought.",
+        "coaching": {
+          "en": "Distinguish tasks from judgment. Give the last sentence generous emphasis.",
+          "zh": "区分任务与判断。最后一句要读出慷慨的强调。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave the Table Ready",
+          "zh": "4. 把桌子留得可用"
+        },
+        "text": "Before you finish a project, clear the table for the next person. Label the tools. Record the unresolved question. Separate a firm decision from a temporary habit. Credit the people whose knowledge shaped the result. This closing work rarely attracts applause, but it turns personal effort into shared capacity. A title can make people listen for a season. A usable table lets them build after the title has moved on. Measure leadership by what others can begin, repair, and improve because you made the work easier to enter.",
+        "coaching": {
+          "en": "Keep the closing concrete and forward-looking; avoid a heroic tone.",
+          "zh": "结尾保持具体并面向未来，避免英雄式语气。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "wobble",
+      "meaning": {
+        "en": "To become unsteady or unreliable.",
+        "zh": "摇晃；变得不稳定。"
+      },
+      "use": {
+        "en": "The process wobbles when one person is away.",
+        "zh": "一个人不在时，流程就变得不稳定。"
+      }
+    },
+    {
+      "term": "brittle",
+      "meaning": {
+        "en": "Likely to break when conditions change.",
+        "zh": "脆弱的；遇到变化容易失效的。"
+      },
+      "use": {
+        "en": "A rule without a reason becomes brittle.",
+        "zh": "没有理由支撑的规则会变得脆弱。"
+      }
+    },
+    {
+      "term": "hospitality",
+      "meaning": {
+        "en": "A generous welcome; here, making work easy to enter.",
+        "zh": "好客；此处指让他人容易参与工作。"
+      },
+      "use": {
+        "en": "Clear notes are a form of hospitality.",
+        "zh": "清晰的记录是一种好客。"
+      }
+    },
+    {
+      "term": "bounded",
+      "meaning": {
+        "en": "Clearly limited in scope or authority.",
+        "zh": "有明确边界的。"
+      },
+      "use": {
+        "en": "Give her a bounded decision to make.",
+        "zh": "给她一个边界清楚的决策任务。"
+      }
+    },
+    {
+      "term": "tradeoff",
+      "meaning": {
+        "en": "A choice that gains one benefit while giving up another.",
+        "zh": "权衡；有所取舍的选择。"
+      },
+      "use": {
+        "en": "Explain the tradeoff behind your decision.",
+        "zh": "解释你决策背后的权衡。"
+      }
+    },
+    {
+      "term": "capacity",
+      "meaning": {
+        "en": "The ability or resources to do something.",
+        "zh": "能力；承载与行动的资源。"
+      },
+      "use": {
+        "en": "The new guide increased the team’s capacity.",
+        "zh": "新指南提升了团队的能力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the contrast crisp in grateful, then dependent.",
+      "zh": "清晰读出 grateful, then dependent 的转折。"
+    },
+    {
+      "en": "Stress the content words in make the invisible visible.",
+      "zh": "重读 make the invisible visible 中的实词。"
+    },
+    {
+      "en": "Link smoothly through easier to enter.",
+      "zh": "流畅连读 easier to enter。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a leader making useful room for another person.",
+      "zh": "跟读时，想象你是一位为他人创造可用空间的领导者。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep every example concrete.",
+        "zh": "第一遍：把每个例子读得具体。"
+      },
+      {
+        "en": "Pass two: emphasize reasons, ownership, and judgment.",
+        "zh": "第二遍：强调理由、责任归属与判断。"
+      },
+      {
+        "en": "Pass three: make the closing invitation sound sincere.",
+        "zh": "第三遍：让结尾的邀请听起来真诚。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What knowledge currently lives only in your head?",
+      "zh": "目前有什么知识只存在于你的脑中？"
+    },
+    {
+      "en": "What real decision could you let someone else practice making?",
+      "zh": "你可以让别人练习做出哪一个真正的决定？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/build-a-table-others-can-use/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/build-a-table-others-can-use/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/build-a-table-others-can-use/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/build-a-table-others-can-use/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/build-a-table-others-can-use/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/build-a-table-others-can-use/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/build-a-table-others-can-use/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/build-a-table-others-can-use/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/build-a-table-others-can-use/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/build-a-table-others-can-use/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/build-a-table-others-can-use/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/build-a-table-others-can-use/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/build-a-table-others-can-use/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/build-a-table-others-can-use/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/build-a-table-others-can-use/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/build-a-table-others-can-use/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/build-a-table-others-can-use/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/build-a-table-others-can-use/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/build-a-table-others-can-use/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/build-a-table-others-can-use/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/build-a-table-others-can-use/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/build-a-table-others-can-use/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/build-a-table-others-can-use/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/build-a-table-others-can-use/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/build-a-table-others-can-use/clips/sources_0.mp3"
+    }
+  }
+}

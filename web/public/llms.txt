@@ -86,6 +86,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Build a Career with Side Doors](https://wordpower-seven.vercel.app/read-aloud/build-a-career-with-side-doors): An original reflection on learning, useful work, and careers shaped by curiosity rather than a single perfect plan.
 - [Build a Ladder from Mistakes](https://wordpower-seven.vercel.app/read-aloud/build-a-ladder-from-mistakes): An original reflection on learning, useful records, and the dignity of revision.
 - [Build a Table Long Enough](https://wordpower-seven.vercel.app/read-aloud/build-a-table-long-enough): An original reflection on hospitality, civic imagination, and the dignity of making room.
+- [Build a Table Others Can Use](https://wordpower-seven.vercel.app/read-aloud/build-a-table-others-can-use): An original reflection on leadership, useful systems, and work that remains generous after you leave.
 - [Build the Bridge from Both Banks](https://wordpower-seven.vercel.app/read-aloud/build-the-bridge-from-both-banks): An original reflection on disagreement, dignity, and the patient craft of mutual understanding.
 - [Build the Hand That Builds the Work](https://wordpower-seven.vercel.app/read-aloud/build-the-hand-that-builds-the-work): An original reflection on learning, career, and becoming reliable through deliberate practice.
 - [A Career Is Built in Drafts](https://wordpower-seven.vercel.app/read-aloud/career-built-in-drafts): An original reflection on useful work, transferable skills, and learning without a perfect map.
@@ -98,7 +99,6 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Carry the Lantern into the Fog](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-into-the-fog): An original reflection on leadership when the map is incomplete and certainty is unavailable.
 - [Carry the Lantern, Not the Spotlight](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-not-the-spotlight): An original reflection on quiet leadership, shared credit, and making useful work visible.
 - [Many Hands Make the Map](https://wordpower-seven.vercel.app/read-aloud/carry-the-lantern-together): An original reflection on shared courage, neighborhood knowledge, and leadership that makes room for many hands.
-- [Carry the Small Courage Home](https://wordpower-seven.vercel.app/read-aloud/carry-the-small-courage-home): An original reflection on courage as a repeatable practice rather than a dramatic performance.
 - [Carry the Smaller Lantern](https://wordpower-seven.vercel.app/read-aloud/carry-the-smaller-lantern): An original reflection on leadership, useful courage, and making uncertainty easier to cross together.
 - [Choose the Truer Sentence](https://wordpower-seven.vercel.app/read-aloud/choose-the-truer-sentence): An original reflection on calm communication, honest revision, and words that leave room for another person.
 - [Choose the Work That Teaches You](https://wordpower-seven.vercel.app/read-aloud/choose-the-work-that-teaches-you): An original reflection on ambition, apprenticeship, and becoming larger than a job title.
@@ -117,6 +117,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Draw What the Eye Almost Misses](https://wordpower-seven.vercel.app/read-aloud/draw-what-the-eye-almost-misses): An original reflection on observation, art, and the patient intelligence of looking twice.
 - [Facts Before Blame](https://wordpower-seven.vercel.app/read-aloud/facts-before-blame): An original reflection on calm leadership, accountability, and making a crisis usable.
 - [Follow the Question Past the First Answer](https://wordpower-seven.vercel.app/read-aloud/follow-the-question-past-the-first-answer): An original reflection on disciplined curiosity, useful doubt, and the courage to investigate further.
+- [Follow the Question That Keeps Returning](https://wordpower-seven.vercel.app/read-aloud/follow-the-question-that-keeps-returning): An original reflection on self-trust, patient career choices, and the questions that survive excitement and fear.
 - [Follow the Small Question](https://wordpower-seven.vercel.app/read-aloud/follow-the-small-question): An original reflection on scientific wonder, patient observation, and the courage to take ordinary mysteries seriously.
 - [Follow the Smallest Change](https://wordpower-seven.vercel.app/read-aloud/follow-the-smallest-change): An original reflection on scientific attention, patient wonder, and the art of asking the next exact question.
 - [Freedom Needs an Inner Home.](https://wordpower-seven.vercel.app/read-aloud/freedom-needs-inner-home): A Fromm-inspired reflective passage on why freedom can feel frightening unless the self has somewhere to stand.
@@ -247,7 +248,6 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Stars Correct Your Scale](https://wordpower-seven.vercel.app/read-aloud/let-the-stars-correct-your-scale): An original reflection on scientific wonder, proportion, and the freedom of a larger view.
 - [Let the Trail Correct the Map](https://wordpower-seven.vercel.app/read-aloud/let-the-trail-correct-the-map): An original reflection on observation, changing plans, and the confidence to be corrected by reality.
 - [Let the Weather Teach Your Eyes](https://wordpower-seven.vercel.app/read-aloud/let-the-weather-teach-your-eyes): An original reflection on attention, weather, and learning to notice a living world before naming it.
-- [Let the Winter Field Speak First](https://wordpower-seven.vercel.app/read-aloud/let-the-winter-field-speak-first): An original reflection on patient attention and the quiet evidence of the natural world.
 - [Let the Work Ripen](https://wordpower-seven.vercel.app/read-aloud/let-the-work-ripen): An original reflection on patient craft, revision, and knowing when careful work is ready.
 - [Let the Work Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-work-teach-you): An original reflection on artistic practice, revision, and learning to see what the work actually needs.
 - [Let Them Carry One Corner](https://wordpower-seven.vercel.app/read-aloud/let-them-carry-one-corner): An original reflection on children, useful responsibility, and the patient art of helping without taking over.
@@ -327,7 +327,6 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Take the Last Seat](https://wordpower-seven.vercel.app/read-aloud/take-the-last-seat): An original reflection on practical leadership, shared work, and earning the clearest view of a team.
 - [Teach a Child to Notice, Not Perform](https://wordpower-seven.vercel.app/read-aloud/teach-a-child-to-notice-not-perform): An original reflection on attention, praise, and the quiet growth of an inner life.
 - [Teach the Question, Not the Answer](https://wordpower-seven.vercel.app/read-aloud/teach-the-question-not-the-answer): An original reflection on learning, patient guidance, and helping a young mind become its own companion.
-- [Teach the Question, Not the Shortcut](https://wordpower-seven.vercel.app/read-aloud/teach-the-question-not-the-shortcut): An original reflection on guiding young learners without stealing the discovery from them.
 - [Teach Your Eye to Stay](https://wordpower-seven.vercel.app/read-aloud/teach-your-eye-to-stay): An original reflection on drawing, patient attention, and learning to see beyond the label.
 - [Teach Your Eyes to Stay](https://wordpower-seven.vercel.app/read-aloud/teach-your-eyes-to-stay): An original reflection on drawing, patient attention, and the difference between naming a thing and seeing it.
 - [Tell the Friend the Truth](https://wordpower-seven.vercel.app/read-aloud/tell-the-friend-the-truth): An original reflection on loyal friendship, honest counsel, and the courage to remain beside someone.
