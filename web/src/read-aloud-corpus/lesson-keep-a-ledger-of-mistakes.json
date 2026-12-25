@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "keep-a-ledger-of-mistakes",
+  "title": {
+    "en": "Keep a Ledger of Mistakes",
+    "zh": "为错误记一本账"
+  },
+  "subtitle": {
+    "en": "An original reflection on learning, useful error, and the dignity of revision.",
+    "zh": "一篇关于学习、有价值的错误与修正尊严的原创美文。"
+  },
+  "tags": [
+    "Learning",
+    "Career",
+    "Revision",
+    "Craft",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/148",
+      "note": {
+        "en": "Public-domain inspiration for deliberate self-improvement; this lesson is wholly original and does not reproduce the source's language.",
+        "zh": "灵感来自这部公开领域作品中有意识的自我改进精神；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with good humor and self-respect. A mistake here is evidence to study, not a reason for shame.",
+    "zh": "带着幽默感与自尊朗读。这里的错误是值得研究的证据，而不是羞耻的理由。"
+  },
+  "passage": {
+    "title": {
+      "en": "Evidence from the Workbench",
+      "zh": "工作台上的证据"
+    },
+    "intro": {
+      "en": "This original passage explores how a clear record of error can turn vague disappointment into practical learning.",
+      "zh": "这篇原创文章探讨如何用清晰的错误记录，把模糊的失望转化为实际学习。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Save the Crooked Attempt",
+          "zh": "1. 留下那次歪斜的尝试"
+        },
+        "text": "After a poor presentation, our first impulse may be to close the file and escape the memory. Yet the awkward slide, the rushed answer, and the question we misunderstood contain precise information. Save them. Not as a museum of embarrassment, but as material for the next design. A craftsperson keeps the piece that split along the grain because the fracture teaches what smooth success conceals. Learning accelerates when we stop asking, How do I avoid looking foolish? and begin asking, What did this attempt reveal? Write the answer while the event is fresh: where your breath shortened, which example confused the room, what preparation proved useful. Memory prefers a simple story; a patient ledger preserves the instructive details accurately and consistently.",
+        "coaching": {
+          "en": "Keep the examples concrete. Contrast museum of embarrassment with material for the next design.",
+          "zh": "例子要读得具体。清楚对比 museum of embarrassment 与 material for the next design。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Name the Error Narrowly",
+          "zh": "2. 给错误一个精准的名字"
+        },
+        "text": "A broad accusation produces very little guidance. I am terrible at speaking is heavy, final, and almost useless. I answered before I understood the question is narrower; it suggests a pause, a clarifying phrase, a new rehearsal. Precision protects dignity because it separates the person from the performance. It also makes improvement measurable. Instead of promising to become brilliant, choose one repair you can observe: shorten the opening, define the technical term, ask for the deadline twice. A specific error can become a specific practice.",
+        "coaching": {
+          "en": "Make the quoted self-judgment sound heavy, then let the narrower sentence feel workable.",
+          "zh": "把引述的自我评判读得沉重，再让更精准的句子显得可操作。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Close the Loop",
+          "zh": "3. 完成反馈闭环"
+        },
+        "text": "A ledger matters only if we return to it. Before the next attempt, read one old entry and choose one experiment. Afterward, record what changed. Perhaps the pause felt long but sounded calm. Perhaps the simpler explanation invited a better question. Perhaps the repair failed, and that failure refined the lesson again. This is how confidence becomes earned rather than performed. We do not need a spotless history. We need a visible relationship with our own experience: notice, name, adjust, return. Revision is not an apology for imperfect work. It is how serious work continues.",
+        "coaching": {
+          "en": "Build a steady rhythm through notice, name, adjust, return. End with quiet conviction.",
+          "zh": "在 notice、name、adjust、return 中建立稳定节奏。以安静而坚定的语气结束。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "impulse",
+      "meaning": {
+        "en": "A sudden urge to act.",
+        "zh": "冲动；突然想要行动的念头。"
+      },
+      "use": {
+        "en": "Resist the impulse to hide useful feedback.",
+        "zh": "克制隐藏有用反馈的冲动。"
+      }
+    },
+    {
+      "term": "conceal",
+      "meaning": {
+        "en": "To keep something from being seen or known.",
+        "zh": "隐藏；使某事不被看见或知晓。"
+      },
+      "use": {
+        "en": "Easy success can conceal a weak method.",
+        "zh": "轻易的成功可能掩盖薄弱的方法。"
+      }
+    },
+    {
+      "term": "measurable",
+      "meaning": {
+        "en": "Able to be observed or assessed clearly.",
+        "zh": "可衡量的；能够被清楚观察或评估的。"
+      },
+      "use": {
+        "en": "Choose a measurable improvement for the next meeting.",
+        "zh": "为下次会议选择一项可衡量的改进。"
+      }
+    },
+    {
+      "term": "refine",
+      "meaning": {
+        "en": "To improve something through small, careful changes.",
+        "zh": "完善；通过细致的小改动来改进。"
+      },
+      "use": {
+        "en": "Each rehearsal helped refine the explanation.",
+        "zh": "每次排练都帮助完善了说明。"
+      }
+    },
+    {
+      "term": "spotless",
+      "meaning": {
+        "en": "Completely clean or free from faults.",
+        "zh": "毫无瑕疵的；完全没有错误的。"
+      },
+      "use": {
+        "en": "A useful career does not require a spotless history.",
+        "zh": "有价值的职业生涯并不需要毫无瑕疵的经历。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Release the final consonants in split, precise, and work.",
+      "zh": "清晰释放 split、precise 和 work 的词尾辅音。"
+    },
+    {
+      "en": "Use downward stress for the sequence notice, name, adjust, return.",
+      "zh": "在 notice、name、adjust、return 的序列中使用逐步下落的重音。"
+    },
+    {
+      "en": "Keep dignity and revision clear without over-stressing every syllable.",
+      "zh": "清楚读出 dignity 和 revision，但不要每个音节都过度用力。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as a practical learner speaking honestly without becoming harsh.",
+      "zh": "像务实的学习者一样跟读：诚实，但不苛刻。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep the workshop images vivid.",
+        "zh": "第一遍：让工作台的意象保持鲜明。"
+      },
+      {
+        "en": "Pass two: make each broad judgment narrower and more useful.",
+        "zh": "第二遍：把每个宽泛判断读得更精准、更有用。"
+      },
+      {
+        "en": "Pass three: give the final method a calm, repeatable rhythm.",
+        "zh": "第三遍：让最后的方法呈现沉静、可重复的节奏。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What recent mistake contains information you have not yet used?",
+      "zh": "最近的哪个错误包含着你尚未利用的信息？"
+    },
+    {
+      "en": "How could you rename one broad self-criticism as a specific practice?",
+      "zh": "你如何把一条宽泛的自我批评改写成具体练习？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/keep-a-ledger-of-mistakes/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/keep-a-ledger-of-mistakes/clips/sources_0.mp3"
+    }
+  }
+}

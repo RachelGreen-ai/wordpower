@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-facts-surprise-you",
+  "title": {
+    "en": "Let the Facts Surprise You",
+    "zh": "让事实带来惊喜"
+  },
+  "subtitle": {
+    "en": "An original reflection on observation, patience, and the discipline of letting facts surprise us.",
+    "zh": "一篇关于观察、耐心，以及允许事实带来惊喜的原创美文。"
+  },
+  "tags": [
+    "Science",
+    "Observation",
+    "Attention",
+    "Curiosity",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "Public-domain inspiration for attentive experimental inquiry; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品所体现的细致实验精神；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert calm. Let each concrete detail arrive before you explain what it means.",
+    "zh": "以警觉而沉静的语气朗读。先让每个具体细节出现，再解释它的意义。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Courtesy We Owe the Facts",
+      "zh": "我们对事实应有的礼貌"
+    },
+    "intro": {
+      "en": "This original passage treats observation not as passive looking, but as a practice of intellectual honesty.",
+      "zh": "这篇原创文章把观察视为一种智识诚实的练习，而非被动观看。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Look Before You Name",
+          "zh": "1. 先观察，再命名"
+        },
+        "text": "A candle flame seems simple until you give it patient attention. Its edge trembles. The wick bends into its own small weather. Melted wax gathers, travels, and vanishes into light. We often hurry past such details because a familiar name appears to finish the subject. Candle, cloud, colleague, problem: once named, each thing can become invisible again. Careful observation reverses that habit. It asks us to postpone the tidy label and receive what is actually present. Stay with the flame for another breath and fresh questions gather: Why is the center dark? Where does the vanished wax go? Attention renews the ordinary by refusing to call it finished. The world becomes more specific, and therefore more alive.",
+        "coaching": {
+          "en": "Keep the opening images precise and unhurried. Make the list of familiar labels brisk, then slow down on actually present.",
+          "zh": "开头的画面要准确从容。熟悉标签的列举读得利落，到 actually present 时放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Let the Result Disagree",
+          "zh": "2. 允许结果反驳你"
+        },
+        "text": "An experiment becomes useful when the result is allowed to disagree with the person who designed it. That freedom is harder than it sounds. We grow attached to elegant explanations, especially our own. Then contrary evidence feels rude, like a guest interrupting dinner. But facts do not owe us good manners. Our task is to offer them better hospitality: record the awkward number, repeat the surprising trial, ask what assumption quietly failed. Intellectual courage is not the confidence that we are right. It is the steadiness to remain curious when we are not.",
+        "coaching": {
+          "en": "Give disagree and attached a little weight. Read the final contrast with steadiness, not drama.",
+          "zh": "稍微重读 disagree 和 attached。结尾的对比要沉稳，不要戏剧化。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Carry the Method Home",
+          "zh": "3. 把这种方法带回生活"
+        },
+        "text": "This discipline belongs outside the laboratory. In conversation, notice the pause before a friend says fine. At work, distinguish a delayed project from a lazy person. When your first judgment forms, treat it as a hypothesis rather than a verdict. Gather another detail. Ask one clean question. Leave a margin where new evidence can enter. Observation does not make us cold; done well, it makes us less careless with reality and with one another. The mind becomes trustworthy not by closing quickly, but by staying open long enough to be corrected.",
+        "coaching": {
+          "en": "Use a practical, conversational rhythm. Let hypothesis and verdict contrast clearly, and land gently on corrected.",
+          "zh": "使用务实、对话般的节奏。清楚对比 hypothesis 与 verdict，并在 corrected 上轻轻收束。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "postpone",
+      "meaning": {
+        "en": "To delay an action until a later time.",
+        "zh": "推迟；把行动延后。"
+      },
+      "use": {
+        "en": "Postpone your conclusion until you have one more fact.",
+        "zh": "再掌握一个事实之前，先推迟结论。"
+      }
+    },
+    {
+      "term": "contrary evidence",
+      "meaning": {
+        "en": "Information that points against a belief or expectation.",
+        "zh": "反面证据；与某种信念或预期相抵触的信息。"
+      },
+      "use": {
+        "en": "A good leader welcomes contrary evidence.",
+        "zh": "好的领导者欢迎反面证据。"
+      }
+    },
+    {
+      "term": "assumption",
+      "meaning": {
+        "en": "Something accepted as true without full proof.",
+        "zh": "假设；尚未充分证明就被当作真实的看法。"
+      },
+      "use": {
+        "en": "We tested the assumption instead of defending it.",
+        "zh": "我们检验了这个假设，而不是为它辩护。"
+      }
+    },
+    {
+      "term": "hypothesis",
+      "meaning": {
+        "en": "A possible explanation that can be tested.",
+        "zh": "假说；一种可以被检验的可能解释。"
+      },
+      "use": {
+        "en": "Treat your first impression as a hypothesis.",
+        "zh": "把第一印象当作一个有待检验的假说。"
+      }
+    },
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "A firm judgment or decision.",
+        "zh": "定论；明确的判断或决定。"
+      },
+      "use": {
+        "en": "One difficult morning is not a verdict on the whole week.",
+        "zh": "一个艰难的早晨并不能为整周下定论。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters clear in facts, asks, and first judgment.",
+      "zh": "清晰读出 facts、asks 和 first judgment 中的辅音连缀。"
+    },
+    {
+      "en": "Use contrastive stress in hypothesis rather than a verdict.",
+      "zh": "在 hypothesis rather than a verdict 中使用对比重音。"
+    },
+    {
+      "en": "Link smoothly through staying open long enough to be corrected.",
+      "zh": "流畅连读 staying open long enough to be corrected。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow like a careful observer: exact, curious, and willing to revise.",
+      "zh": "像细心的观察者一样跟读：准确、好奇，并愿意修正。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every physical detail visible.",
+        "zh": "第一遍：让每个物理细节都清晰可见。"
+      },
+      {
+        "en": "Pass two: sharpen the contrasts between labels and facts, confidence and courage.",
+        "zh": "第二遍：读清标签与事实、自信与勇气之间的对比。"
+      },
+      {
+        "en": "Pass three: bring the method into ordinary conversation with a warm, practical voice.",
+        "zh": "第三遍：用温暖务实的声音，把这种方法带入日常对话。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where might your first judgment be only a hypothesis?",
+      "zh": "在哪件事上，你的第一判断可能只是一个假说？"
+    },
+    {
+      "en": "What detail have you noticed but not yet allowed to change your mind?",
+      "zh": "你注意到了哪个细节，却还没有允许它改变自己的想法？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-facts-surprise-you/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-facts-surprise-you/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-facts-surprise-you/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-facts-surprise-you/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-facts-surprise-you/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-facts-surprise-you/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-facts-surprise-you/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-facts-surprise-you/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-facts-surprise-you/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-facts-surprise-you/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-facts-surprise-you/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-facts-surprise-you/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-facts-surprise-you/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-facts-surprise-you/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-facts-surprise-you/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-facts-surprise-you/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-facts-surprise-you/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-facts-surprise-you/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-facts-surprise-you/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-facts-surprise-you/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-facts-surprise-you/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-facts-surprise-you/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-facts-surprise-you/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-facts-surprise-you/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-facts-surprise-you/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-facts-surprise-you/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-facts-surprise-you/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-facts-surprise-you/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-facts-surprise-you/clips/sources_0.mp3"
+    }
+  }
+}

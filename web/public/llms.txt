@@ -152,6 +152,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Keep a Chair for the Stranger](https://wordpower-seven.vercel.app/read-aloud/keep-a-chair-for-the-stranger): An original reflection on neighborliness, moral imagination, and the quiet architecture of belonging.
 - [Keep a Field Note of Wonder](https://wordpower-seven.vercel.app/read-aloud/keep-a-field-note-of-wonder): An original reflection on exact attention, ordinary nature, and the language that grows from noticing.
 - [Keep a Field Notebook](https://wordpower-seven.vercel.app/read-aloud/keep-a-field-notebook): An original reflection on attention, patient observation, and learning to see before we explain.
+- [Keep a Ledger of Mistakes](https://wordpower-seven.vercel.app/read-aloud/keep-a-ledger-of-mistakes): An original reflection on learning, useful error, and the dignity of revision.
 - [Keep a Ledger of Surprises](https://wordpower-seven.vercel.app/read-aloud/keep-a-ledger-of-surprises): An original reflection on intelligent mistakes, honest review, and turning experience into better judgment.
 - [Keep a Light in the Window](https://wordpower-seven.vercel.app/read-aloud/keep-a-light-in-the-window): An original reflection on hospitality, belonging, and the quiet courage of making room.
 - [Keep a Margin for Your Own Judgment](https://wordpower-seven.vercel.app/read-aloud/keep-a-margin-for-your-own-judgment): An original reflection on self-trust, career, judgment, voice.
@@ -232,6 +233,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Evidence Surprise You](https://wordpower-seven.vercel.app/read-aloud/let-the-evidence-surprise-you): An original reflection on scientific curiosity, careful observation, and the freedom to revise a cherished idea.
 - [Let the Eye Arrive Late](https://wordpower-seven.vercel.app/read-aloud/let-the-eye-arrive-late): An original reflection on drawing, patient observation, and learning to see beyond the name of a thing.
 - [Let the Eye Stay Longer](https://wordpower-seven.vercel.app/read-aloud/let-the-eye-stay-longer): An original reflection on art, sustained attention, and learning to see before rushing to interpret.
+- [Let the Facts Surprise You](https://wordpower-seven.vercel.app/read-aloud/let-the-facts-surprise-you): An original reflection on observation, patience, and the discipline of letting facts surprise us.
 - [Let the First Attempt Be Honest](https://wordpower-seven.vercel.app/read-aloud/let-the-first-attempt-be-honest): An original reflection on beginning before confidence arrives and letting useful mistakes speak.
 - [Let the Hand Teach the Eye](https://wordpower-seven.vercel.app/read-aloud/let-the-hand-teach-the-eye): An original reflection on drawing, patient attention, and learning to see beyond the name of a thing.
 - [Let the Material Answer Back](https://wordpower-seven.vercel.app/read-aloud/let-the-material-answer-back): An original reflection on art, craft, creativity, learning.
@@ -278,6 +280,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Make a Window for Wonder](https://wordpower-seven.vercel.app/read-aloud/make-a-window-for-wonder): An original reflection on experiments, useful questions, and the patient craft of discovery.
 - [Make a Window, Not a Verdict](https://wordpower-seven.vercel.app/read-aloud/make-a-window-not-a-verdict): An original reflection on moral imagination, first impressions, and the discipline of seeing a whole person.
 - [Make Care Visible](https://wordpower-seven.vercel.app/read-aloud/make-care-visible): An original reflection on practical kindness, quiet competence, and changing the conditions around a person.
+- [Make Courage Shareable](https://wordpower-seven.vercel.app/read-aloud/make-courage-shareable): An original reflection on civic courage, shared responsibility, and leadership without spectacle.
 - [Make One Honest Thing](https://wordpower-seven.vercel.app/read-aloud/make-one-honest-thing): An original reflection on craft, career, and the quiet standard that survives applause.
 - [Make Room for No](https://wordpower-seven.vercel.app/read-aloud/make-room-for-no): An original reflection on guiding children with boundaries, respect, and room for an honest voice.
 - [Make Room for the Child’s Answer](https://wordpower-seven.vercel.app/read-aloud/make-room-for-the-childs-answer): An original reflection on patient parenting, honest questions, and the dignity of a developing mind.
