@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "ask-the-candle-one-more-question",
+  "title": {
+    "en": "Ask the Candle One More Question",
+    "zh": "再问烛火一个问题"
+  },
+  "subtitle": {
+    "en": "An original reflection on scientific attention, ordinary wonders, and the patience to observe.",
+    "zh": "一篇原创美文：关于科学注意力、日常奇迹与耐心观察。"
+  },
+  "tags": [
+    "Science",
+    "Attention",
+    "Wonder",
+    "Observation",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Chemical History of a Candle",
+      "author": "Michael Faraday",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/14474",
+      "note": {
+        "en": "Public-domain inspiration on finding large questions inside ordinary phenomena; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品从日常现象中发现宏大问题的方式；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with bright precision. Make the physical details visible, and allow wonder to grow from accuracy.",
+    "zh": "用明亮而准确的语气朗读。让物理细节清晰可见，让惊奇从准确中生长。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Ordinary Door into Wonder",
+      "zh": "通往惊奇的日常之门"
+    },
+    "intro": {
+      "en": "This original passage follows a candle to explore how careful observation enlarges both science and speech.",
+      "zh": "这篇原创文章跟随一支蜡烛，探索细致观察如何同时拓展科学与表达。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Resist the Familiar Name",
+          "zh": "1. 不要止步于熟悉的名称"
+        },
+        "text": "Place a candle on the table and the mind says, candle, as if the name had finished the work. But look again. A small cup of liquid gathers around the wick. The flame narrows, widens, and leans when someone crosses the room. A faint ribbon rises above it and disappears into air that seemed empty a moment before. Familiarity is efficient; it lets us pass through the day. Observation begins when we politely refuse its conclusion and ask what, precisely, is happening here.",
+        "coaching": {
+          "en": "Make the candle's changes visible through pace. Pause after candle, then brighten the final question.",
+          "zh": "用语速让烛火的变化变得可见。在 candle 后停顿，最后的问题读得更明亮。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Follow the Change",
+          "zh": "2. 追随变化"
+        },
+        "text": "The solid wax does not leap directly into light. It softens, melts, climbs the wick, and enters another state before the flame can use it. One event carries the next. Science often advances by honoring this sequence, refusing to skip the quiet middle because the ending is more dramatic. In conversation, too, we miss much when we notice only the bright result. A decision, a habit, even a quarrel has a wick: a path along which hidden material traveled before it became visible.",
+        "coaching": {
+          "en": "Build a smooth sequence through softens, melts, climbs, and enters. Give a wick a thoughtful, metaphorical weight.",
+          "zh": "在 softens、melts、climbs、enters 中形成流畅推进。读到 a wick 时赋予它有思考感的隐喻重量。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Notice the Invisible Partner",
+          "zh": "3. 留意看不见的伙伴"
+        },
+        "text": "The flame appears to stand alone, yet it is shaped by exchanges with everything around it. Air arrives; heat travels; new substances depart. Shield the flame and it steadies. Starve it and it fades. What looks like a single object is an event held in relationship. This is a useful correction to the eye, which loves clear borders. A leaf, a city, a human voice—each is partly made by what passes through it. To understand a thing, we may need to study its partners, including those we cannot see.",
+        "coaching": {
+          "en": "Use balanced clauses for air arrives, heat travels, new substances depart. Open your tone on held in relationship.",
+          "zh": "Air arrives、heat travels、new substances depart 三句保持平衡。读 held in relationship 时让语气打开。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Let Accuracy Deepen Wonder",
+          "zh": "4. 让准确加深惊奇"
+        },
+        "text": "Explanation does not empty the candle of mystery. It replaces a blurry amazement with a more durable wonder. We begin to see transformation, dependence, and motion inside a quiet household light. The better we describe it, the more questions appear at its edges. This is not ignorance returning in defeat. It is knowledge becoming articulate enough to recognize the size of what remains. Attend to one ordinary thing until it becomes a doorway. Then carry that quality of looking into the street, the workplace, and the face across from you.",
+        "coaching": {
+          "en": "Avoid a mystical tone; let the accuracy create the wonder. End by widening gently from doorway to face.",
+          "zh": "避免神秘化语气；让准确本身产生惊奇。结尾从 doorway 到 face 逐步轻柔拓宽。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "familiarity",
+      "meaning": {
+        "en": "The quality of being well known through repeated experience.",
+        "zh": "熟悉感；因反复接触而十分了解的状态。"
+      },
+      "use": {
+        "en": "Familiarity can hide details in plain sight.",
+        "zh": "熟悉感会让眼前的细节被忽略。"
+      }
+    },
+    {
+      "term": "precisely",
+      "meaning": {
+        "en": "Exactly and with careful attention to detail.",
+        "zh": "精确地；准确并注重细节地。"
+      },
+      "use": {
+        "en": "Can you describe precisely where the sound begins?",
+        "zh": "你能准确描述声音从哪里开始吗？"
+      }
+    },
+    {
+      "term": "sequence",
+      "meaning": {
+        "en": "A particular order in which events happen.",
+        "zh": "顺序；事件发生的特定先后次序。"
+      },
+      "use": {
+        "en": "We reconstructed the sequence of events.",
+        "zh": "我们还原了事件发生的顺序。"
+      }
+    },
+    {
+      "term": "dramatic",
+      "meaning": {
+        "en": "Striking, exciting, or sudden in effect.",
+        "zh": "引人注目的；效果强烈、激动或突然的。"
+      },
+      "use": {
+        "en": "The improvement was steady rather than dramatic.",
+        "zh": "改善是稳步发生的，而非戏剧性的。"
+      }
+    },
+    {
+      "term": "durable",
+      "meaning": {
+        "en": "Able to remain useful or meaningful for a long time.",
+        "zh": "持久的；能长期保持作用或意义的。"
+      },
+      "use": {
+        "en": "Careful practice creates durable confidence.",
+        "zh": "细致练习能建立持久的自信。"
+      }
+    },
+    {
+      "term": "articulate",
+      "meaning": {
+        "en": "Able to express an idea clearly and effectively.",
+        "zh": "表达清晰的；能准确有效地说出想法的。"
+      },
+      "use": {
+        "en": "She gave an articulate account of what she observed.",
+        "zh": "她清楚地讲述了自己的观察。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the changing verbs distinct in softens, melts, climbs, and enters.",
+      "zh": "清楚区分 softens、melts、climbs 与 enters 这些变化动词。"
+    },
+    {
+      "en": "Use light linking in ribbon rises above it and disappears into air.",
+      "zh": "在 ribbon rises above it and disappears into air 中使用轻柔连读。"
+    },
+    {
+      "en": "Stretch the contrast gently in blurry amazement and durable wonder.",
+      "zh": "在 blurry amazement 与 durable wonder 的对比中适度拉开节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if your voice were guiding a listener's eyes around a small experiment.",
+      "zh": "跟读时，想象你的声音正引导听者观察一个小实验。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every motion of wax, wick, flame, and air visible.",
+        "zh": "第一遍：让蜡、烛芯、火焰与空气的每个动作都清晰可见。"
+      },
+      {
+        "en": "Pass two: keep the scientific sequences exact and unhurried.",
+        "zh": "第二遍：把科学过程读得准确而从容。"
+      },
+      {
+        "en": "Pass three: let wonder emerge from detail rather than extra volume.",
+        "zh": "第三遍：让惊奇从细节中浮现，而不是靠提高音量。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What ordinary object could reward ten minutes of precise observation?",
+      "zh": "哪个日常物件值得你花十分钟进行精确观察？"
+    },
+    {
+      "en": "Which visible result in your work has an overlooked sequence behind it?",
+      "zh": "你工作中的哪项可见结果，背后有一段被忽略的过程？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/ask-the-candle-one-more-question/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/ask-the-candle-one-more-question/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/ask-the-candle-one-more-question/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/ask-the-candle-one-more-question/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/ask-the-candle-one-more-question/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/ask-the-candle-one-more-question/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/ask-the-candle-one-more-question/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/ask-the-candle-one-more-question/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/ask-the-candle-one-more-question/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/ask-the-candle-one-more-question/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/ask-the-candle-one-more-question/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/ask-the-candle-one-more-question/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/ask-the-candle-one-more-question/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/ask-the-candle-one-more-question/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/ask-the-candle-one-more-question/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/ask-the-candle-one-more-question/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/ask-the-candle-one-more-question/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/ask-the-candle-one-more-question/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/ask-the-candle-one-more-question/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/ask-the-candle-one-more-question/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/ask-the-candle-one-more-question/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/ask-the-candle-one-more-question/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/ask-the-candle-one-more-question/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/ask-the-candle-one-more-question/clips/sources_0.mp3"
+    }
+  }
+}

@@ -409,6 +409,12 @@
     <priority>0.75</priority>
   </url>
   <url>
+    <loc>https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-one-more-question</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
     <loc>https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-why</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>

@@ -62,6 +62,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Answer with Room](https://wordpower-seven.vercel.app/read-aloud/answer-with-room): An original reflection on keeping dignity and clarity inside a difficult conversation.
 - [Ask the Apprenticeship Question](https://wordpower-seven.vercel.app/read-aloud/ask-the-apprenticeship-question): An original reflection on career learning, useful work, and the courage to begin below mastery.
 - [Ask the Candle Better Questions](https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-better-questions): An original reflection on scientific attention, patient observation, and the courage to revise an explanation.
+- [Ask the Candle One More Question](https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-one-more-question): An original reflection on scientific attention, ordinary wonders, and the patience to observe.
 - [Ask the Candle Why](https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-why): An original reflection on scientific curiosity, patient questions, and the wonder hidden in ordinary things.
 - [Ask the Experiment](https://wordpower-seven.vercel.app/read-aloud/ask-the-experiment): An original reflection on learning, intellectual humility, and the courage to test a cherished idea.
 - [Ask the Ordinary Thing Again](https://wordpower-seven.vercel.app/read-aloud/ask-the-ordinary-thing-again): An original reflection on scientific wonder, disciplined questions, and the hidden depth of familiar things.
