@@ -88,6 +88,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Build a Ladder from Mistakes](https://wordpower-seven.vercel.app/read-aloud/build-a-ladder-from-mistakes): An original reflection on learning, useful records, and the dignity of revision.
 - [Build a Table Long Enough](https://wordpower-seven.vercel.app/read-aloud/build-a-table-long-enough): An original reflection on hospitality, civic imagination, and the dignity of making room.
 - [Build a Table Others Can Use](https://wordpower-seven.vercel.app/read-aloud/build-a-table-others-can-use): An original reflection on leadership, useful systems, and work that remains generous after you leave.
+- [Build a Window, Not a Mirror](https://wordpower-seven.vercel.app/read-aloud/build-a-window-not-a-mirror): An original reflection on moral imagination, neighborly knowledge, and the limits of good intentions.
 - [Build the Bridge from Both Banks](https://wordpower-seven.vercel.app/read-aloud/build-the-bridge-from-both-banks): An original reflection on disagreement, dignity, and the patient craft of mutual understanding.
 - [Build the Hand That Builds the Work](https://wordpower-seven.vercel.app/read-aloud/build-the-hand-that-builds-the-work): An original reflection on learning, career, and becoming reliable through deliberate practice.
 - [A Career Is Built in Drafts](https://wordpower-seven.vercel.app/read-aloud/career-built-in-drafts): An original reflection on useful work, transferable skills, and learning without a perfect map.
@@ -249,6 +250,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Rain Finish Its Sentence](https://wordpower-seven.vercel.app/read-aloud/let-the-rain-finish-its-sentence): An original reflection on attention, weather, and recovering a patient way of seeing.
 - [Let the Rest Carry the Music](https://wordpower-seven.vercel.app/read-aloud/let-the-rest-carry-the-music): An original reflection on musical restraint, attentive timing, and the confidence to leave room.
 - [Let the River Set the Pace](https://wordpower-seven.vercel.app/read-aloud/let-the-river-set-the-pace): An original reflection on attention, recovery, and finding a pace that can carry a whole life.
+- [Let the Small Detail Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-small-detail-teach-you): An original reflection on scientific attention, patient observation, and the courage to revise a first idea.
 - [Let the Small Proof Change the Plan](https://wordpower-seven.vercel.app/read-aloud/let-the-small-proof-change-the-plan): An original reflection on experiments, useful doubt, and learning before scaling.
 - [Let the Small World Teach You](https://wordpower-seven.vercel.app/read-aloud/let-the-small-world-teach-you): An original reflection on patient observation, nature, and the discipline of noticing.
 - [Let the Stars Correct Your Scale](https://wordpower-seven.vercel.app/read-aloud/let-the-stars-correct-your-scale): An original reflection on scientific wonder, proportion, and the freedom of a larger view.
@@ -316,6 +318,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Read the Hill by Its Shadows](https://wordpower-seven.vercel.app/read-aloud/read-the-hill-by-its-shadows): An original reflection on patient observation, changing light, and the landscape that appears when certainty softens.
 - [Read the Rain Before the Clock](https://wordpower-seven.vercel.app/read-aloud/read-the-rain-before-the-clock): An original reflection on patient attention, weather, and recovering a human scale of time.
 - [Read the River at Walking Speed](https://wordpower-seven.vercel.app/read-aloud/read-the-river-at-walking-speed): An original reflection on rivers, patient attention, and learning to notice change without rushing it.
+- [Read the Room Before You Answer](https://wordpower-seven.vercel.app/read-aloud/read-the-room-before-you-answer): An original reflection on calm communication, timing, and the strength of a measured reply.
 - [Read the Weather at Ground Level](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-at-ground-level): An original reflection on close observation, seasonal intelligence, and returning to the living world.
 - [Read the Weather in a Leaf](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-in-a-leaf): An original reflection on close attention, seasonal change, and the intelligence of ordinary things.
 - [Read the Weather in the Leaves](https://wordpower-seven.vercel.app/read-aloud/read-the-weather-in-the-leaves): An original reflection on nature, attention, observation, calm.

@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-small-detail-teach-you",
+  "title": {
+    "en": "Let the Small Detail Teach You",
+    "zh": "让微小细节成为老师"
+  },
+  "subtitle": {
+    "en": "An original reflection on scientific attention, patient observation, and the courage to revise a first idea.",
+    "zh": "一篇关于科学专注、耐心观察与勇于修正最初想法的原创美文。"
+  },
+  "tags": [
+    "Science",
+    "Attention",
+    "Curiosity",
+    "Learning",
+    "Observation"
+  ],
+  "sources": [
+    {
+      "title": "The Voyage of the Beagle",
+      "author": "Charles Darwin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/944",
+      "note": {
+        "en": "Public-domain inspiration for close observation and learning from variation; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert curiosity. Make each physical detail visible.",
+    "zh": "带着敏锐的好奇心朗读，让每个细节清晰可见。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Clue at the Edge of the Page",
+      "zh": "藏在页边的线索"
+    },
+    "intro": {
+      "en": "This original passage considers how disciplined noticing can turn an ordinary detail into a better question.",
+      "zh": "本文思考有训练的观察如何把普通细节变成更好的问题。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Look Once, Then Look Again",
+          "zh": "1. 看一遍，再看一遍"
+        },
+        "text": "A hurried glance tells us that the leaf is green. A second look discovers a pale road made by an insect beneath the surface. A third notices that the road widens near the stem and stops before the edge. The object has not changed; the quality of our attention has. This is the beginning of inquiry. We delay the name we already know and ask what else is present. In conversation, study, and work, the same habit matters. The error in a report, the unusual pause in a machine, the example that does not fit the lesson: each may be a nuisance, or each may be a clue. Attention turns when we stop asking, How quickly can I classify this? and begin asking, What is this detail trying to change in my mind?",
+        "coaching": {
+          "en": "Build the observations in clear stages.",
+          "zh": "把观察读出清晰层次。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Keep the Awkward Fact",
+          "zh": "2. 留住那个不合群的事实"
+        },
+        "text": "We naturally collect evidence that makes our first idea look intelligent. The awkward fact receives less hospitality. We call it noise, exception, or bad timing and sweep it from the table. But good learning gives the misfit a chair. Perhaps the surprising result exposes a weak measurement. Perhaps it reveals a pattern our theory cannot yet hold. Perhaps it is simply wrong. We do not have to worship every anomaly; we have to investigate it. Write it down without decoration. Check the instrument. Repeat the observation. Ask a colleague what you might be assuming. Intellectual honesty is often quiet work: allowing reality to interrupt a satisfying explanation.",
+        "coaching": {
+          "en": "Slow down through the practical checks.",
+          "zh": "在一连串核查动作中放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Revise Without Shame",
+          "zh": "3. 不带羞耻地修正"
+        },
+        "text": "Changing your mind can feel like walking backward in public. Yet a revision is not a retreat when it moves you closer to what is true. Say, My earlier view did not account for this evidence. Then explain what changed. Such a sentence does more than repair a conclusion; it builds a trustworthy voice. People learn that your confidence has roots, not armor. The scientist, artist, teacher, and leader all need this freedom. Their work improves when identity is not chained to a first draft. So keep a margin around your certainty. Let the small detail enter. It may not overturn the whole page, but it may teach you where the next, more faithful sentence should begin.",
+        "coaching": {
+          "en": "Read the admission plainly, without apology.",
+          "zh": "坦然读出承认，不带道歉感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "inquiry",
+      "meaning": {
+        "en": "The process of asking and investigating.",
+        "zh": "探究。"
+      },
+      "use": {
+        "en": "Observation begins inquiry.",
+        "zh": "观察开启探究。"
+      }
+    },
+    {
+      "term": "classify",
+      "meaning": {
+        "en": "To arrange into a category.",
+        "zh": "分类。"
+      },
+      "use": {
+        "en": "Do not classify it too quickly.",
+        "zh": "不要过快分类。"
+      }
+    },
+    {
+      "term": "anomaly",
+      "meaning": {
+        "en": "Something different from expectation.",
+        "zh": "异常现象。"
+      },
+      "use": {
+        "en": "The anomaly led us to check.",
+        "zh": "异常促使我们核查。"
+      }
+    },
+    {
+      "term": "account for",
+      "meaning": {
+        "en": "To explain or consider something.",
+        "zh": "解释或考虑。"
+      },
+      "use": {
+        "en": "The plan did not account for delay.",
+        "zh": "计划没有考虑延误。"
+      }
+    },
+    {
+      "term": "faithful",
+      "meaning": {
+        "en": "Accurate and true to facts.",
+        "zh": "忠实准确的。"
+      },
+      "use": {
+        "en": "Give a faithful description.",
+        "zh": "作出忠实准确的描述。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the repeated rhythm crisp in a glance, a second look, a third notices.",
+      "zh": "读清重复节奏。"
+    },
+    {
+      "en": "Stress nuisance or clue, roots not armor, and revision not retreat.",
+      "zh": "重读三组对比。"
+    },
+    {
+      "en": "Link naturally through what you might be assuming.",
+      "zh": "自然连读该短语。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with the voice of a careful observer who welcomes correction.",
+      "zh": "用欢迎修正的观察者声音跟读。"
+    },
+    "steps": [
+      {
+        "en": "Make each physical detail clear.",
+        "zh": "让细节清晰可感。"
+      },
+      {
+        "en": "Mark every change from assumption to evidence.",
+        "zh": "标出从假设转向证据。"
+      },
+      {
+        "en": "Let revision sound confident, not embarrassed.",
+        "zh": "让修正听起来坚定。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What awkward fact in your work deserves a second look?",
+      "zh": "工作中哪个不合群的事实值得再看？"
+    },
+    {
+      "en": "How could revising an opinion increase trust?",
+      "zh": "怎样修正观点反而能增加信任？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-small-detail-teach-you/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-small-detail-teach-you/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-small-detail-teach-you/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-small-detail-teach-you/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-small-detail-teach-you/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-small-detail-teach-you/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-small-detail-teach-you/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-small-detail-teach-you/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-small-detail-teach-you/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-small-detail-teach-you/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-small-detail-teach-you/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-small-detail-teach-you/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-small-detail-teach-you/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-small-detail-teach-you/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-small-detail-teach-you/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-small-detail-teach-you/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-small-detail-teach-you/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-small-detail-teach-you/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-small-detail-teach-you/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-small-detail-teach-you/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-small-detail-teach-you/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-small-detail-teach-you/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-small-detail-teach-you/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-small-detail-teach-you/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-small-detail-teach-you/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-small-detail-teach-you/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-small-detail-teach-you/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-small-detail-teach-you/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-small-detail-teach-you/clips/sources_0.mp3"
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "build-a-window-not-a-mirror",
+  "title": {
+    "en": "Build a Window, Not a Mirror",
+    "zh": "造一扇窗，而不是一面镜子"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, neighborly knowledge, and the limits of good intentions.",
+    "zh": "一篇关于道德想象、邻里知识与善意局限的原创美文。"
+  },
+  "tags": [
+    "Empathy",
+    "Community",
+    "Listening",
+    "Service",
+    "Imagination"
+  ],
+  "sources": [
+    {
+      "title": "Democracy and Social Ethics",
+      "author": "Jane Addams",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/15487",
+      "note": {
+        "en": "Public-domain inspiration for democratic fellowship and informed service; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with humane clarity. Give ordinary objects and gestures their full weight.",
+    "zh": "以清醒而有人情味的语气朗读，读好普通物件与动作。"
+  },
+  "passage": {
+    "title": {
+      "en": "A View Beyond Our Own Reflection",
+      "zh": "越过自我倒影的风景"
+    },
+    "intro": {
+      "en": "This original passage asks how service changes when imagined needs give way to sustained attention.",
+      "zh": "本文追问：当想象的需求让位于持续关注时，服务会如何改变。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Good Intentions Can Still Reflect Us",
+          "zh": "1. 善意仍可能只映出自己"
+        },
+        "text": "A mirror can be polished until it shines and still show only the person standing before it. Good intentions sometimes work the same way. We offer the meal we would enjoy, the advice that once helped us, the schedule that fits our day. Because the gift is sincere, we assume it is useful. But kindness is not measured only at the moment of giving. It must also survive the life of the receiver. Does the meal require an oven they do not have? Does the advice ignore a risk they cannot afford? Does the meeting time exclude the worker on a night shift? Moral imagination begins when we let another person’s actual conditions revise the shape of our care.",
+        "coaching": {
+          "en": "Keep the mirror image warm, not accusing.",
+          "zh": "镜子的意象要温和，不带指责。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Windows Require a View",
+          "zh": "2. 窗户需要真实的视野"
+        },
+        "text": "To build a window, we must look outward long enough for the view to correct us. This means returning after the first conversation. It means learning names, routes, prices, hours, and histories. The details may seem ordinary, yet they protect us from inventing a convenient stranger. Ask before designing. Walk the distance before praising the location. Sit in the waiting room before calling the process simple. Most of all, notice knowledge already living in the community. The parent coordinating three buses, the shopkeeper who knows when the street floods, and the teenager translating a letter have expertise. Help that cannot recognize this competence may quietly take power away while claiming to give it.",
+        "coaching": {
+          "en": "Give expertise and competence respectful emphasis.",
+          "zh": "郑重强调 expertise 与 competence。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Make the View Mutual",
+          "zh": "3. 让彼此都能看见"
+        },
+        "text": "A true window does not make one side invisible. If we hope to know our neighbors, we must also allow ourselves to be known—not as rescuers, but as people with limits, questions, and responsibilities. Say what you can offer and what you cannot. Share how decisions will be made. Invite disagreement before the plan hardens. Then service can become partnership: not a bright gesture passing from the capable to the needy, but patient work among people whose strengths are different and whose dignity is equal. The window widens in both directions. The task was never to imagine another life perfectly. It was to stand near enough, and listen long enough, for our separate views to become a shared field of action.",
+        "coaching": {
+          "en": "Avoid a heroic tone. Finish with quiet solidarity.",
+          "zh": "避免英雄式语气，以安静的团结感收尾。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "sincere",
+      "meaning": {
+        "en": "Honest and genuine.",
+        "zh": "真诚的。"
+      },
+      "use": {
+        "en": "The offer was sincere.",
+        "zh": "这个提议是真诚的。"
+      }
+    },
+    {
+      "term": "exclude",
+      "meaning": {
+        "en": "To prevent someone from taking part.",
+        "zh": "排除。"
+      },
+      "use": {
+        "en": "The time may exclude workers.",
+        "zh": "这个时间可能排除工人。"
+      }
+    },
+    {
+      "term": "competence",
+      "meaning": {
+        "en": "Ability and knowledge to do something well.",
+        "zh": "胜任能力。"
+      },
+      "use": {
+        "en": "Respect existing competence.",
+        "zh": "尊重已有能力。"
+      }
+    },
+    {
+      "term": "mutual",
+      "meaning": {
+        "en": "Shared by two or more sides.",
+        "zh": "相互的。"
+      },
+      "use": {
+        "en": "Trust needs mutual honesty.",
+        "zh": "信任需要相互坦诚。"
+      }
+    },
+    {
+      "term": "solidarity",
+      "meaning": {
+        "en": "Unity based on shared responsibility.",
+        "zh": "团结互助。"
+      },
+      "use": {
+        "en": "The work created solidarity.",
+        "zh": "这项工作带来团结。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use balanced stress in names, routes, prices, hours, and histories.",
+      "zh": "并列词使用平衡重音。"
+    },
+    {
+      "en": "Link smoothly through another person’s actual conditions.",
+      "zh": "流畅连读该短语。"
+    },
+    {
+      "en": "Contrast not as rescuers, but as people with limits.",
+      "zh": "清楚读出对比。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with respect that is practical, curious, and free of performance.",
+      "zh": "以务实、好奇、不表演的尊重跟读。"
+    },
+    "steps": [
+      {
+        "en": "Make every everyday barrier concrete.",
+        "zh": "让日常障碍具体可见。"
+      },
+      {
+        "en": "Give community knowledge equal authority.",
+        "zh": "给予社区知识同等分量。"
+      },
+      {
+        "en": "Let partnership feel mutual, not charitable.",
+        "zh": "让伙伴关系听起来相互而非施舍。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where might your idea of help reflect your own convenience?",
+      "zh": "你对帮助的设想在哪里反映了自己的方便？"
+    },
+    {
+      "en": "Whose knowledge should shape the next decision?",
+      "zh": "下一项决定应由谁的知识共同塑造？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/build-a-window-not-a-mirror/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/build-a-window-not-a-mirror/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/build-a-window-not-a-mirror/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/build-a-window-not-a-mirror/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/build-a-window-not-a-mirror/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/build-a-window-not-a-mirror/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/build-a-window-not-a-mirror/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/build-a-window-not-a-mirror/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/build-a-window-not-a-mirror/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/build-a-window-not-a-mirror/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/build-a-window-not-a-mirror/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/build-a-window-not-a-mirror/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/build-a-window-not-a-mirror/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/build-a-window-not-a-mirror/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/build-a-window-not-a-mirror/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/build-a-window-not-a-mirror/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/build-a-window-not-a-mirror/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/build-a-window-not-a-mirror/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/build-a-window-not-a-mirror/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/build-a-window-not-a-mirror/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/build-a-window-not-a-mirror/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/build-a-window-not-a-mirror/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/build-a-window-not-a-mirror/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/build-a-window-not-a-mirror/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/build-a-window-not-a-mirror/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/build-a-window-not-a-mirror/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/build-a-window-not-a-mirror/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/build-a-window-not-a-mirror/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/build-a-window-not-a-mirror/clips/sources_0.mp3"
+    }
+  }
+}

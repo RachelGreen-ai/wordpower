@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "read-the-room-before-you-answer",
+  "title": {
+    "en": "Read the Room Before You Answer",
+    "zh": "回答之前，先读懂现场"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm communication, timing, and the strength of a measured reply.",
+    "zh": "一篇关于冷静沟通、时机与克制回应之力量的原创美文。"
+  },
+  "tags": [
+    "Communication",
+    "Composure",
+    "Listening",
+    "Judgment",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "The Collected Works of Abraham Lincoln, Volume 7",
+      "author": "Abraham Lincoln",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2659",
+      "note": {
+        "en": "Public-domain inspiration for restraint, humane judgment, and purposeful language; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with quiet authority. Let the pauses show thoughtfulness, not hesitation.",
+    "zh": "用安静而坚定的语气朗读。让停顿体现深思，而不是犹豫。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Reply That Makes More Room",
+      "zh": "为彼此留出空间的回答"
+    },
+    "intro": {
+      "en": "This original passage explores how a calm reply can protect truth without bruising the people who must hear it.",
+      "zh": "这篇原创文章探讨：冷静的回应如何既守住事实，又不伤害必须听见它的人。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Notice the Weather Indoors",
+          "zh": "1. 留意屋里的天气"
+        },
+        "text": "Every room has weather. A meeting may look orderly while disappointment gathers beneath the table. A family conversation may begin with a practical question and carry an old hurt inside it. If we answer only the sentence we hear, we may miss the pressure around it. Before replying, notice the pace of the voices. Who has spoken twice, and who has not spoken at all? Which word made someone fold their arms? This is not a trick for gaining advantage. It is attention in the service of accuracy. The room is part of the message. When we read it well, we can choose a response that is honest enough for the facts and spacious enough for the people.",
+        "coaching": {
+          "en": "Keep the opening observant. Slow down through the questions.",
+          "zh": "开头保持敏锐。几个问题处放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Give Heat Somewhere to Go",
+          "zh": "2. 给情绪一个出口"
+        },
+        "text": "A sharp remark invites an immediate defense. The body prepares its evidence before the mind has understood the charge. Yet urgency is not always wisdom. Take one full breath. Restate the concern in language the other person would recognize: You are worried that we decided too quickly. This small act does not concede the argument. It proves that the argument has arrived. Once people feel heard, heat can leave the conversation without carrying dignity away with it. Then a measured reply becomes possible. Name what is true, admit what is uncertain, and separate the problem from the person. Calm is not softness. It is the discipline of keeping your purpose larger than your irritation.",
+        "coaching": {
+          "en": "Let the quoted sentence sound genuinely receptive.",
+          "zh": "引语要读出真诚接纳。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Leave a Door in the Sentence",
+          "zh": "3. 在句子里留一扇门"
+        },
+        "text": "The strongest answer does not always close the case. Sometimes it gives the next honest exchange a place to begin. Instead of saying, That will never work, try, I cannot support it yet; help me understand how we would handle this risk. The boundary remains, but the door remains too. Such language requires confidence because it refuses the brief pleasure of triumph. It also requires imagination: the person across from you may know something you need. A good reply can correct a claim, protect a standard, and still preserve tomorrow’s conversation. When you finish speaking, listen to the room again. Has the air cleared? Can someone quieter enter? The aim is not to win the final word. It is to make the next truthful word easier to say.",
+        "coaching": {
+          "en": "Contrast the closed and open replies. Finish warmly.",
+          "zh": "对比封闭式与开放式回应，温暖收尾。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "measured",
+      "meaning": {
+        "en": "Calm, careful, and controlled.",
+        "zh": "审慎克制的。"
+      },
+      "use": {
+        "en": "She gave a measured reply.",
+        "zh": "她给出了审慎的回应。"
+      }
+    },
+    {
+      "term": "concede",
+      "meaning": {
+        "en": "To admit that a point is valid.",
+        "zh": "承认某个观点有效。"
+      },
+      "use": {
+        "en": "Listening does not concede the argument.",
+        "zh": "倾听并不等于认输。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "Control over words or actions.",
+        "zh": "对言行的克制。"
+      },
+      "use": {
+        "en": "Restraint kept the discussion useful.",
+        "zh": "克制让讨论保持建设性。"
+      }
+    },
+    {
+      "term": "preserve",
+      "meaning": {
+        "en": "To keep something valuable intact.",
+        "zh": "维护有价值的事物。"
+      },
+      "use": {
+        "en": "Respect can preserve the relationship.",
+        "zh": "尊重可以维护关系。"
+      }
+    },
+    {
+      "term": "receptive",
+      "meaning": {
+        "en": "Willing to listen and consider.",
+        "zh": "愿意倾听并考虑的。"
+      },
+      "use": {
+        "en": "Ask in a receptive voice.",
+        "zh": "用开放的语气提问。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link smoothly in read the room before you answer.",
+      "zh": "流畅连读 read the room before you answer。"
+    },
+    {
+      "en": "Stress honest enough for the facts and spacious enough for the people.",
+      "zh": "对比重读 facts 与 people。"
+    },
+    {
+      "en": "Keep final consonants clear in heat, truth, risk, and next.",
+      "zh": "读清词尾辅音。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with composure that makes honest conversation safer.",
+      "zh": "以沉着的方式跟读，让坦诚对话更安全。"
+    },
+    "steps": [
+      {
+        "en": "Mark every question with open intonation.",
+        "zh": "用开放语调读每个问题。"
+      },
+      {
+        "en": "Make each contrast precise without sounding severe.",
+        "zh": "对比精准但不严厉。"
+      },
+      {
+        "en": "Use pauses to show that listening continues.",
+        "zh": "用停顿表现倾听仍在继续。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which conversation needs you to answer its emotional weather as well as its words?",
+      "zh": "哪一次谈话需要你既回应情绪，也回应字面内容？"
+    },
+    {
+      "en": "What firm boundary could you express while leaving a door open?",
+      "zh": "你可以表达哪条坚定界限，同时仍留一扇门？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/read-the-room-before-you-answer/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/read-the-room-before-you-answer/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/read-the-room-before-you-answer/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/read-the-room-before-you-answer/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/read-the-room-before-you-answer/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/read-the-room-before-you-answer/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/read-the-room-before-you-answer/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/read-the-room-before-you-answer/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/read-the-room-before-you-answer/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/read-the-room-before-you-answer/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/read-the-room-before-you-answer/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/read-the-room-before-you-answer/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/read-the-room-before-you-answer/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/read-the-room-before-you-answer/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/read-the-room-before-you-answer/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/read-the-room-before-you-answer/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/read-the-room-before-you-answer/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/read-the-room-before-you-answer/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/read-the-room-before-you-answer/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/read-the-room-before-you-answer/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/read-the-room-before-you-answer/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/read-the-room-before-you-answer/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/read-the-room-before-you-answer/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/read-the-room-before-you-answer/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/read-the-room-before-you-answer/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/read-the-room-before-you-answer/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/read-the-room-before-you-answer/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/read-the-room-before-you-answer/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/read-the-room-before-you-answer/clips/sources_0.mp3"
+    }
+  }
+}
