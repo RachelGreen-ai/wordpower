@@ -242,6 +242,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the Path Appear Slowly](https://wordpower-seven.vercel.app/read-aloud/let-the-path-appear-slowly): An original reflection on attention, uncertainty, and learning to read a living landscape.
 - [Let the Path Interrupt You](https://wordpower-seven.vercel.app/read-aloud/let-the-path-interrupt-you): An original reflection on walking without conquest, noticing what resists hurry, and returning with a more spacious mind.
 - [Let the Question Breathe](https://wordpower-seven.vercel.app/read-aloud/let-the-question-breathe): An original reflection on reflective thinking, useful pauses, and answers that improve under attention.
+- [Let the Question Earn Its Answer](https://wordpower-seven.vercel.app/read-aloud/let-the-question-earn-its-answer): An original reflection on learning through contact, revision, and useful uncertainty.
 - [Let the Question Ripen](https://wordpower-seven.vercel.app/read-aloud/let-the-question-ripen): An original reflection on inquiry, patient learning, and the courage to remain unfinished.
 - [Let the Question Touch the World](https://wordpower-seven.vercel.app/read-aloud/let-the-question-touch-the-world): An original reflection on observation, experiment, and the disciplined wonder behind good science.
 - [Let the Rain Finish Its Sentence](https://wordpower-seven.vercel.app/read-aloud/let-the-rain-finish-its-sentence): An original reflection on attention, weather, and recovering a patient way of seeing.
@@ -268,6 +269,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Look Again Before You Explain](https://wordpower-seven.vercel.app/read-aloud/look-again-before-you-explain): An original reflection on close observation, patient questions, and the living world.
 - [Look Again Until the World Changes](https://wordpower-seven.vercel.app/read-aloud/look-again-until-the-world-changes): An original reflection on drawing, attention, and learning to see beyond familiar names.
 - [Lower the Heat, Keep the Light](https://wordpower-seven.vercel.app/read-aloud/lower-the-heat-keep-the-light): An original reflection on calm communication, honest disagreement, and protecting the shared room.
+- [Lower the Heat, Keep the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-heat-keep-the-truth): An original reflection on calm communication, moral courage, and speaking clearly without making an enemy.
 - [Lower the Lamp, Not the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-lamp-not-the-truth): An original reflection on calm communication, honest boundaries, and language that leaves dignity intact.
 - [Lower the Temperature, Keep the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature-keep-the-truth): An original reflection on calm communication, clean boundaries, and the courage to speak without adding heat.
 - [Lower the Temperature, Not the Truth](https://wordpower-seven.vercel.app/read-aloud/lower-the-temperature-not-the-truth): An original reflection on calm speech, honest disagreement, and the strength of a voice that does not need to strike.

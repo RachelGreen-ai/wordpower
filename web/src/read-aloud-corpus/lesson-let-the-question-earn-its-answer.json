@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-question-earn-its-answer",
+  "title": {
+    "en": "Let the Question Earn Its Answer",
+    "zh": "让问题配得上它的答案"
+  },
+  "subtitle": {
+    "en": "An original reflection on learning through contact, revision, and useful uncertainty.",
+    "zh": "一篇原创美文：在接触、修正与有益的不确定中学习。"
+  },
+  "tags": [
+    "Learning",
+    "Curiosity",
+    "Career",
+    "Revision",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Democracy and Education",
+      "author": "John Dewey",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/852",
+      "note": {
+        "en": "Public-domain inspiration on learning through experience; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自这部公开领域作品对经验式学习的思考；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with alert curiosity. Let each question open the sentence rather than push it toward a quick conclusion.",
+    "zh": "带着敏锐的好奇朗读。让每个问题打开句子，而不是把它推向仓促的结论。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Workshop of a Living Mind",
+      "zh": "鲜活心智的工作间"
+    },
+    "intro": {
+      "en": "This original passage treats learning as a conversation between an idea and the world that tests it.",
+      "zh": "这篇原创文章把学习视为观念与检验它的现实世界之间的对话。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin with Contact",
+          "zh": "1. 从真实接触开始"
+        },
+        "text": "A useful question rarely arrives polished. It begins with contact: a customer hesitates, a student misreads the diagram, a tool makes a sound it did not make yesterday. The living mind does not hurry to display what it already knows. It moves closer. What changed? Where does the difficulty begin? Which detail have we treated as background? Attention turns a vague complaint into something we can examine. Before a good answer becomes elegant, it is usually willing to get its hands dusty.",
+        "coaching": {
+          "en": "Keep the opening concrete. Lift the three questions slightly, then land firmly on dusty.",
+          "zh": "开头要读得具体。三个问题稍微提调，最后在 dusty 上稳稳落下。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make a Small Claim",
+          "zh": "2. 提出一个小主张"
+        },
+        "text": "Uncertainty becomes useful when we give it a shape. Make a claim small enough to test: perhaps the instruction is unclear, the sequence is wrong, or the first step asks for knowledge no beginner could possess. Then design a modest trial. Change one sentence. Reverse two steps. Watch what happens when a new person enters without help. A hypothesis is not a costume for being clever. It is a temporary bridge between noticing and knowing, built lightly enough that evidence can move it.",
+        "coaching": {
+          "en": "Use a practical, measured rhythm. Contrast costume for being clever with temporary bridge.",
+          "zh": "使用务实、克制的节奏。清楚对比 costume for being clever 与 temporary bridge。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Welcome the Correction",
+          "zh": "3. 欢迎修正"
+        },
+        "text": "The test may embarrass the idea. This is not failure; it is the moment learning becomes more valuable than performance. Say, I expected this, but I observed that. The sentence protects neither pride nor panic. It keeps the door open. In a healthy team, correction is not a small public defeat. It is shared information arriving on time. We should be more loyal to the work than to our first description of it, and more interested in becoming accurate than in appearing untouched.",
+        "coaching": {
+          "en": "Pause clearly around I expected this, but I observed that. Keep the final contrast calm, not defensive.",
+          "zh": "在 I expected this, but I observed that 前后清楚停顿。结尾的对比要平静，不要带防御感。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Return with Better Eyes",
+          "zh": "4. 带着更好的眼光返回"
+        },
+        "text": "Real learning returns us to the world with better eyes. The next customer is easier to hear. The next diagram reveals its hidden assumption. The unfamiliar sound in the machine becomes a signal instead of an interruption. Knowledge is alive when it changes the quality of our attention and the range of our possible actions. So do not ask only whether you found the answer. Ask what the search taught you to notice, what you can now do with greater care, and which finer question has begun to form.",
+        "coaching": {
+          "en": "Build warmth through the returning examples. Let the final three questions sound spacious and genuinely unfinished.",
+          "zh": "通过回到现实的例子逐渐增加温度。最后三个问题要读得开阔，并保留真正的未完成感。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "polished",
+      "meaning": {
+        "en": "Refined until smooth, clear, or impressive.",
+        "zh": "打磨成熟的；经过完善而显得流畅清晰的。"
+      },
+      "use": {
+        "en": "The proposal is promising, though not yet polished.",
+        "zh": "这份提案很有希望，只是尚未打磨成熟。"
+      }
+    },
+    {
+      "term": "background",
+      "meaning": {
+        "en": "The less noticed context behind the main subject.",
+        "zh": "背景；主要对象背后较少被注意的情境。"
+      },
+      "use": {
+        "en": "A useful clue was hiding in the background.",
+        "zh": "一个有用的线索藏在背景里。"
+      }
+    },
+    {
+      "term": "modest trial",
+      "meaning": {
+        "en": "A small, limited test designed to reveal useful evidence.",
+        "zh": "小规模试验；为获得有效证据而设计的有限测试。"
+      },
+      "use": {
+        "en": "Let us run a modest trial before changing the whole system.",
+        "zh": "在改变整个系统前，我们先做一个小规模试验。"
+      }
+    },
+    {
+      "term": "hypothesis",
+      "meaning": {
+        "en": "A proposed explanation that can be tested.",
+        "zh": "假设；一种可以接受检验的解释。"
+      },
+      "use": {
+        "en": "The interview gave us a better hypothesis.",
+        "zh": "这次访谈让我们形成了一个更好的假设。"
+      }
+    },
+    {
+      "term": "loyal to",
+      "meaning": {
+        "en": "Faithful to a person, purpose, or standard.",
+        "zh": "忠于；对某人、目标或标准保持忠诚。"
+      },
+      "use": {
+        "en": "Be loyal to the goal, not to the first plan.",
+        "zh": "忠于目标，而不是最初的计划。"
+      }
+    },
+    {
+      "term": "range",
+      "meaning": {
+        "en": "The extent or variety of what is possible.",
+        "zh": "范围；可能性所覆盖的广度或种类。"
+      },
+      "use": {
+        "en": "Practice expands the range of choices available to us.",
+        "zh": "练习拓宽了我们可用选择的范围。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep the consonant clusters crisp in polished, background, and modest trial.",
+      "zh": "清晰读出 polished、background 与 modest trial 中的辅音群。"
+    },
+    {
+      "en": "Use contrastive stress in I expected this, but I observed that.",
+      "zh": "在 I expected this, but I observed that 中使用对比重音。"
+    },
+    {
+      "en": "Let your pitch rise gently through the final sequence of three questions.",
+      "zh": "在结尾连续三个问题中，让音调逐步轻柔上扬。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are helping a thoughtful colleague investigate a real problem.",
+      "zh": "跟读时，想象你正帮助一位善于思考的同事调查真实问题。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every practical detail easy to picture.",
+        "zh": "第一遍：让每个实际细节都容易被想象出来。"
+      },
+      {
+        "en": "Pass two: sharpen the movement from question to test to correction.",
+        "zh": "第二遍：读清从提问到试验再到修正的推进。"
+      },
+      {
+        "en": "Pass three: speak the final questions with confidence and openness together.",
+        "zh": "第三遍：用自信与开放并存的语气读出最后的问题。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What small claim could you test instead of debating in the abstract?",
+      "zh": "你可以检验哪个小主张，而不是抽象地争论？"
+    },
+    {
+      "en": "When did a correction recently help you see your work with better eyes?",
+      "zh": "最近哪一次修正帮助你以更好的眼光看待自己的工作？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-question-earn-its-answer/narration.mp3",
+    "clips": {
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-question-earn-its-answer/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-question-earn-its-answer/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-question-earn-its-answer/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-question-earn-its-answer/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-question-earn-its-answer/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-the-question-earn-its-answer/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-question-earn-its-answer/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-question-earn-its-answer/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-question-earn-its-answer/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-question-earn-its-answer/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-question-earn-its-answer/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-question-earn-its-answer/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-question-earn-its-answer/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-question-earn-its-answer/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-question-earn-its-answer/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-question-earn-its-answer/clips/sources_0.mp3",
+      "tag.0": "audio/read-aloud/let-the-question-earn-its-answer/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-question-earn-its-answer/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-question-earn-its-answer/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-question-earn-its-answer/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-question-earn-its-answer/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-question-earn-its-answer/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-question-earn-its-answer/clips/passage_sections_1.mp3"
+    }
+  }
+}
