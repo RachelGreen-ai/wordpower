@@ -127,6 +127,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Give Attention a Single Chair](https://wordpower-seven.vercel.app/read-aloud/give-attention-a-single-chair): An original reflection on attention, useful effort, and the quiet dignity of doing one thing fully.
 - [Give Conviction a Listening Ear](https://wordpower-seven.vercel.app/read-aloud/give-conviction-a-listening-ear): An original reflection on principled speech, intellectual courage, and disagreement without domination.
 - [Give Courage a Small Job](https://wordpower-seven.vercel.app/read-aloud/give-courage-a-small-job): An original reflection on practical courage, useful leadership, and beginning before confidence arrives.
+- [Give the Apprentice a Real Tool](https://wordpower-seven.vercel.app/read-aloud/give-the-apprentice-a-real-tool): An original reflection on learning, useful responsibility, and the dignity of becoming capable.
 - [Give the Child a Real Task](https://wordpower-seven.vercel.app/read-aloud/give-the-child-a-real-task): An original reflection on trust, capable hands, and the dignity of contributing to family life.
 - [Give the Day a Clean Ending](https://wordpower-seven.vercel.app/read-aloud/give-the-day-a-clean-ending): An original reflection on evening attention, honest closure, and the quiet art of beginning again.
 - [Give the Experiment Another Morning](https://wordpower-seven.vercel.app/read-aloud/give-the-experiment-another-morning): An original reflection on patient inquiry, useful failure, and learning to notice what the result is actually saying.
@@ -154,6 +155,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Keep a Chair for the Stranger](https://wordpower-seven.vercel.app/read-aloud/keep-a-chair-for-the-stranger): An original reflection on neighborliness, moral imagination, and the quiet architecture of belonging.
 - [Keep a Field Note of Wonder](https://wordpower-seven.vercel.app/read-aloud/keep-a-field-note-of-wonder): An original reflection on exact attention, ordinary nature, and the language that grows from noticing.
 - [Keep a Field Notebook](https://wordpower-seven.vercel.app/read-aloud/keep-a-field-notebook): An original reflection on attention, patient observation, and learning to see before we explain.
+- [Keep a Lamp Beside the Verdict](https://wordpower-seven.vercel.app/read-aloud/keep-a-lamp-beside-the-verdict): An original reflection on moral courage, fair judgment, and refusing the comfort of a crowd.
 - [Keep a Ledger of Mistakes](https://wordpower-seven.vercel.app/read-aloud/keep-a-ledger-of-mistakes): An original reflection on learning, useful error, and the dignity of revision.
 - [Keep a Ledger of Surprises](https://wordpower-seven.vercel.app/read-aloud/keep-a-ledger-of-surprises): An original reflection on intelligent mistakes, honest review, and turning experience into better judgment.
 - [Keep a Light in the Window](https://wordpower-seven.vercel.app/read-aloud/keep-a-light-in-the-window): An original reflection on hospitality, belonging, and the quiet courage of making room.
@@ -355,6 +357,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Turn One Chair Toward the Door](https://wordpower-seven.vercel.app/read-aloud/turn-one-chair-toward-the-door): An original reflection on moral imagination, ordinary hospitality, and the lives just beyond our notice.
 - [Wait for the Second Birdsong](https://wordpower-seven.vercel.app/read-aloud/wait-for-the-second-birdsong): An original reflection on patient attention, natural pauses, and the details that hurry conceals.
 - [Wait for the Young Mind to Arrive](https://wordpower-seven.vercel.app/read-aloud/wait-for-the-young-mind-to-arrive): An original reflection on parenting, patient attention, and helping a young voice become its own.
+- [Walk Until the Landscape Speaks](https://wordpower-seven.vercel.app/read-aloud/walk-until-the-landscape-speaks): An original reflection on attention, walking, and recovering a living relationship with place.
 - [Walk Until the World Becomes Specific](https://wordpower-seven.vercel.app/read-aloud/walk-until-the-world-becomes-specific): An original reflection on attention, exact observation, and the quiet education of a daily walk.
 - [Walk Until the World Returns](https://wordpower-seven.vercel.app/read-aloud/walk-until-the-world-returns): An original reflection on recovering attention through an unhurried walk and the company of ordinary things.
 - [Wear Your Own Name Comfortably](https://wordpower-seven.vercel.app/read-aloud/wear-your-own-name-comfortably): An original reflection on self-trust, borrowed voices, and becoming recognizable to yourself.

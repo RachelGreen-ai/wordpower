@@ -1,0 +1,232 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "keep-a-lamp-beside-the-verdict",
+  "title": {
+    "en": "Keep a Lamp Beside the Verdict",
+    "zh": "在判断旁留一盏灯"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral courage, fair judgment, and refusing the comfort of a crowd.",
+    "zh": "一篇关于道德勇气、公正判断，以及拒绝随波逐流之安逸的原创美文。"
+  },
+  "tags": [
+    "Courage",
+    "Justice",
+    "Judgment",
+    "Integrity",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Narrative of the Life of Frederick Douglass, an American Slave",
+      "author": "Frederick Douglass",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/23",
+      "note": {
+        "en": "Public-domain inspiration for moral clarity, truthful witness, and courage under unjust power; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品中道德清醒、真实见证与面对不公权力的勇气；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with moral clarity, not anger. Let firmness and humility remain audible together.",
+    "zh": "以道德上的清醒朗读，而不是愤怒。让坚定与谦逊同时可听见。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Light We Owe the Facts",
+      "zh": "我们欠事实的一束光"
+    },
+    "intro": {
+      "en": "This original passage considers the courage required to examine convenient judgments and speak when silence would be rewarded.",
+      "zh": "这篇原创文章思考：审视方便的判断、并在沉默会得到奖赏时仍选择发声，需要怎样的勇气。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Beware the Easy Shape",
+          "zh": "1. 警惕过于容易的形状"
+        },
+        "text": "A crowd can make a complicated event look suddenly simple. One person becomes the villain, one explanation becomes the whole story, and uncertainty is treated as disloyalty. The easy shape is comforting because it asks little of us. We can borrow the group’s conclusion and feel decisive without having looked closely. Moral courage often begins before any public speech. It begins in the private refusal to make a human being smaller than the evidence allows.",
+        "coaching": {
+          "en": "Start quietly. Give weight to uncertainty, disloyalty, and private refusal.",
+          "zh": "开头保持安静。重读 uncertainty、disloyalty 与 private refusal。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Put the Claim Near the Light",
+          "zh": "2. 把说法放到灯下"
+        },
+        "text": "When a judgment matters, bring it near the facts. What was actually said? Which part did you witness, and which part arrived through repetition? What evidence would change your mind? These questions do not weaken conviction; they prevent conviction from becoming vanity. Fairness requires more than collecting facts that flatter our first response. It asks us to seek the stubborn detail, the credible contradiction, the voice that costs us comfort to hear.",
+        "coaching": {
+          "en": "Let each question be open and genuine. Tighten the rhythm in the final list.",
+          "zh": "每个问题都要开放而真诚。最后的排比收紧节奏。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Speak Before Certainty Is Perfect",
+          "zh": "3. 不必等到完全确定才开口"
+        },
+        "text": "There are moments when waiting for perfect certainty becomes a polished form of cowardice. You may not know every detail, yet you can say, This person has not been heard. This punishment is out of proportion. This joke asks someone else to pay for our amusement. A careful voice can name what is visible while remaining honest about what is unknown. Courage is not the performance of absolute confidence. It is the willingness to place your present understanding where it can be questioned, tested, and used.",
+        "coaching": {
+          "en": "Make the three spoken lines firm and distinct. Keep unknown gentle.",
+          "zh": "三个发声句要坚定清楚。读 unknown 时保持柔和。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave Room for Revision",
+          "zh": "4. 为修正留出空间"
+        },
+        "text": "After speaking, keep the lamp lit. New evidence may reveal that you mistook a shadow for a wall or defended the right principle with the wrong account of events. Revision is not betrayal when loyalty belongs to truth rather than pride. Correct yourself plainly. Repair what your mistake damaged. Then continue the work with a steadier voice. Integrity is not a flawless record. It is the habit of returning judgment to the light, especially when the verdict bears your own name.",
+        "coaching": {
+          "en": "Let revision sound brave, not embarrassed. Finish with restrained gravity.",
+          "zh": "让“修正”听起来勇敢，而不是难堪。结尾要克制而有分量。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "A judgment or final decision about a matter.",
+        "zh": "判断；对一件事的最终决定。"
+      },
+      "use": {
+        "en": "The group reached a quick verdict.",
+        "zh": "这个群体很快作出了判断。"
+      }
+    },
+    {
+      "term": "disloyalty",
+      "meaning": {
+        "en": "A failure to support a person, group, or principle.",
+        "zh": "不忠；背离。"
+      },
+      "use": {
+        "en": "Questions were mistaken for disloyalty.",
+        "zh": "提问被误认为是不忠。"
+      }
+    },
+    {
+      "term": "conviction",
+      "meaning": {
+        "en": "A firmly held belief or confident manner.",
+        "zh": "坚定的信念或确信的表达。"
+      },
+      "use": {
+        "en": "Evidence strengthened her conviction.",
+        "zh": "证据加强了她的确信。"
+      }
+    },
+    {
+      "term": "out of proportion",
+      "meaning": {
+        "en": "Too large or severe compared with what caused it.",
+        "zh": "与起因相比过度或过重。"
+      },
+      "use": {
+        "en": "The punishment was out of proportion.",
+        "zh": "这个惩罚过重了。"
+      }
+    },
+    {
+      "term": "integrity",
+      "meaning": {
+        "en": "The practice of being honest and guided by sound principles.",
+        "zh": "正直；以诚实和可靠原则行事。"
+      },
+      "use": {
+        "en": "Integrity includes correcting mistakes.",
+        "zh": "正直也包括纠正错误。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link consonants and vowels in keep a lamp beside the verdict.",
+      "zh": "在 keep a lamp beside the verdict 中做好辅音与元音的连读。"
+    },
+    {
+      "en": "Use rising intonation for the three evidence questions.",
+      "zh": "三个关于证据的问题使用上扬的开放语调。"
+    },
+    {
+      "en": "Contrast truth and pride, shadow and wall, flawless and returning.",
+      "zh": "清楚对比 truth 与 pride、shadow 与 wall、flawless 与 returning。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with a steady voice that can question both the crowd and itself.",
+      "zh": "用一种既能质疑人群、也能反省自己的沉稳声音跟读。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: mark every claim that requires evidence.",
+        "zh": "第一遍：标出每个需要证据支持的说法。"
+      },
+      {
+        "en": "Pass two: deliver the three acts of courage without extra drama.",
+        "zh": "第二遍：读出三种勇敢行为，不添加戏剧腔。"
+      },
+      {
+        "en": "Pass three: make revision sound like strength.",
+        "zh": "第三遍：让修正听起来是一种力量。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which convenient judgment in your life deserves more evidence?",
+      "zh": "你生活中哪个方便的判断值得更多证据？"
+    },
+    {
+      "en": "How can you speak firmly while remaining open to revision?",
+      "zh": "你如何既坚定发声，又对修正保持开放？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/keep-a-lamp-beside-the-verdict/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/keep-a-lamp-beside-the-verdict/clips/sources_0.mp3"
+    }
+  }
+}

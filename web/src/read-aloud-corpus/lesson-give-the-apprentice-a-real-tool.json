@@ -1,0 +1,232 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-the-apprentice-a-real-tool",
+  "title": {
+    "en": "Give the Apprentice a Real Tool",
+    "zh": "给学徒一件真正的工具"
+  },
+  "subtitle": {
+    "en": "An original reflection on learning, useful responsibility, and the dignity of becoming capable.",
+    "zh": "一篇关于学习、真实责任，以及逐渐变得能干之尊严的原创美文。"
+  },
+  "tags": [
+    "Learning",
+    "Career",
+    "Practice",
+    "Responsibility",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Up From Slavery: An Autobiography",
+      "author": "Booker T. Washington",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2376",
+      "note": {
+        "en": "Public-domain inspiration for learning through useful work and disciplined practice; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品中“以有用劳动和自律实践学习”的思想；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical energy. Let competence sound earned, generous, and alive.",
+    "zh": "以务实有力的语气朗读。让“能力”听起来是通过努力获得的、慷慨的、鲜活的。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Work That Teaches Back",
+      "zh": "会反过来教你的工作"
+    },
+    "intro": {
+      "en": "This original passage argues that people grow fastest when practice carries real consequence, useful feedback, and trust.",
+      "zh": "这篇原创文章提出：当练习带有真实后果、有用反馈与信任时，人成长得最快。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Practice Needs Weight",
+          "zh": "1. 练习需要分量"
+        },
+        "text": "There is a kind of practice that never risks becoming useful. The sample email is never sent. The presentation reaches no audience. The repaired chair holds no one. Such exercises can teach a motion, but they cannot teach judgment, because nothing depends on the result. Give the learner a task with modest, honest weight: welcome the new client, sharpen the shared instructions, cook one part of the meal. Real work answers back. It reveals what the lesson left out and why the detail matters.",
+        "coaching": {
+          "en": "Keep the opening examples crisp. Add warmth when responsibility is offered.",
+          "zh": "开头几个例子要利落。谈到给予责任时，语气转暖。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Standard Visible",
+          "zh": "2. 让标准看得见"
+        },
+        "text": "Responsibility without a clear standard is not trust; it is abandonment dressed as freedom. Show the finished joint, the concise report, the clean handoff. Explain which flaw is cosmetic and which one can make the whole structure fail. Then let the learner try while the standard remains visible. Good teaching does not hide expertise in order to appear effortless. It makes quality legible. The apprentice should know what excellent work looks like before being asked to invent it alone.",
+        "coaching": {
+          "en": "Contrast trust and abandonment. Speak legible as a practical word.",
+          "zh": "清楚对比 trust 与 abandonment。把 legible 读得务实自然。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Correct the Work, Not the Worth",
+          "zh": "3. 修正作品，不否定人"
+        },
+        "text": "Useful feedback is exact enough to guide the next attempt. This opening takes too long to reach the point. This edge will splinter unless it is sanded again. The comment names a problem that can be worked on; it does not turn the problem into an identity. Shame makes attention contract. Specificity gives it somewhere to go. When correction protects dignity, learners can look directly at error without spending all their energy defending themselves from it.",
+        "coaching": {
+          "en": "Let the feedback examples sound calm and usable. Slow down for the final sentence.",
+          "zh": "反馈例句要冷静、可操作。最后一句放慢。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Pass the Tool Forward",
+          "zh": "4. 把工具传下去"
+        },
+        "text": "Capability becomes durable when it is shared. Ask the learner to explain the method to someone newer, prepare the checklist, or demonstrate the difficult step. Teaching exposes gaps that silent performance can conceal. It also changes the learner’s posture: I am not merely surviving this task; I can help another person enter it. The finest apprenticeship does more than produce competent work. It produces people who can recognize quality, repair mistakes, and widen the circle of competence around them.",
+        "coaching": {
+          "en": "Build confidence through the teaching list. End expansively, not triumphantly.",
+          "zh": "通过教学任务清单逐渐增强信心。结尾要开阔，不要像庆功。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "competence",
+      "meaning": {
+        "en": "The ability to do something effectively and reliably.",
+        "zh": "有效可靠地完成事情的能力。"
+      },
+      "use": {
+        "en": "Competence grows through responsible practice.",
+        "zh": "能力在负责任的实践中成长。"
+      }
+    },
+    {
+      "term": "consequence",
+      "meaning": {
+        "en": "A real result or effect produced by an action.",
+        "zh": "行动产生的真实结果或影响。"
+      },
+      "use": {
+        "en": "The task carried a modest consequence.",
+        "zh": "这项任务带有适度的真实后果。"
+      }
+    },
+    {
+      "term": "legible",
+      "meaning": {
+        "en": "Clear enough to be understood or recognized.",
+        "zh": "清晰可理解的。"
+      },
+      "use": {
+        "en": "The mentor made quality legible.",
+        "zh": "导师让“好质量”变得清晰可辨。"
+      }
+    },
+    {
+      "term": "specificity",
+      "meaning": {
+        "en": "The quality of being exact and detailed.",
+        "zh": "具体明确；有细节。"
+      },
+      "use": {
+        "en": "Specificity made the feedback useful.",
+        "zh": "具体明确让反馈变得有用。"
+      }
+    },
+    {
+      "term": "durable",
+      "meaning": {
+        "en": "Able to last and remain useful over time.",
+        "zh": "持久且经得起时间的。"
+      },
+      "use": {
+        "en": "Shared knowledge becomes more durable.",
+        "zh": "分享过的知识会更持久。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Stress real in give the apprentice a real tool.",
+      "zh": "重读 give the apprentice a real tool 中的 real。"
+    },
+    {
+      "en": "Keep the final consonants clear in task, weight, trust, and worked.",
+      "zh": "读清 task、weight、trust、worked 的词尾辅音。"
+    },
+    {
+      "en": "Use parallel rhythm for recognize quality, repair mistakes, and widen the circle.",
+      "zh": "在 recognize quality、repair mistakes、widen the circle 中使用排比节奏。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with the calm authority of a mentor who expects growth.",
+      "zh": "用一位相信对方会成长的导师式沉稳语气跟读。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: emphasize each concrete task and tool.",
+        "zh": "第一遍：突出每项具体任务与工具。"
+      },
+      {
+        "en": "Pass two: make correction sound precise rather than personal.",
+        "zh": "第二遍：让修正听起来针对问题，而不是针对个人。"
+      },
+      {
+        "en": "Pass three: let the final section widen in energy.",
+        "zh": "第三遍：让最后一节的能量逐渐打开。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What real, manageable responsibility would accelerate your learning now?",
+      "zh": "哪一项真实且可控的责任能加速你现在的学习？"
+    },
+    {
+      "en": "How could you make one standard more visible to someone you teach?",
+      "zh": "你如何让自己教导的人更清楚地看见一项标准？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-the-apprentice-a-real-tool/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-the-apprentice-a-real-tool/clips/sources_0.mp3"
+    }
+  }
+}
