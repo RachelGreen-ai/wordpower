@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "leave-a-door-open-in-your-certainty",
+  "title": {
+    "en": "Leave a Door Open in Your Certainty",
+    "zh": "在笃定中留一扇门"
+  },
+  "subtitle": {
+    "en": "An original reflection on moral imagination, revision, and the strength to remain teachable.",
+    "zh": "一篇关于道德想象、修正判断，以及保持可教之心的原创美文。"
+  },
+  "tags": [
+    "Moral Imagination",
+    "Judgment",
+    "Humility",
+    "Listening",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/145",
+      "note": {
+        "en": "Public-domain inspiration for moral imagination and patient judgment; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品中的道德想象与审慎判断；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with thoughtful steadiness. Let certainty sound clear, but never closed.",
+    "zh": "朗读时保持沉着思考。笃定要清晰，却不要封闭。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Unlocked Room",
+      "zh": "没有上锁的房间"
+    },
+    "intro": {
+      "en": "This original passage explores how a strong voice can keep its shape while making room for another person’s reality.",
+      "zh": "这篇原创文章探讨：有力量的声音如何在保持立场的同时，为他人的现实留出空间。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Notice the Finished Sentence",
+          "zh": "1. 留意那些已经封口的句子"
+        },
+        "text": "Certainty often enters our speech disguised as efficiency. “She always does this.” “He simply does not care.” “There is no point explaining.” Such sentences feel satisfying because they close the case and save us from further attention. Yet a human life is rarely small enough to fit inside a verdict. The colleague who sounds impatient may be carrying news we cannot see. The friend who forgot may be ashamed before we mention it. A finished sentence can become a locked room: neat, defensible, and too narrow for the truth.",
+        "coaching": {
+          "en": "Give the quoted judgments a clipped rhythm, then widen the pace on human life.",
+          "zh": "引语要短促；读到 human life 时放宽节奏。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Add One Honest Perhaps",
+          "zh": "2. 加上一个诚实的“也许”"
+        },
+        "text": "Moral imagination begins with a modest word: perhaps. Perhaps I have mistaken fear for arrogance. Perhaps her silence is restraint, not indifference. Perhaps my account is accurate but incomplete. This is not an invitation to excuse cruelty or abandon evidence. It is a discipline of proportion. We hold what we know firmly and what we infer lightly. In conversation, that difference can be heard. “Here is what happened” lands differently from “Here is who you are.” One describes an event; the other tries to imprison a person inside it.",
+        "coaching": {
+          "en": "Make perhaps curious rather than doubtful. Contrast happened with who you are.",
+          "zh": "把 perhaps 读出好奇，而非犹疑。对比 happened 与 who you are。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Let Revision Show Strength",
+          "zh": "3. 让修正成为力量"
+        },
+        "text": "Many people defend an old opinion because changing it feels like public defeat. But revision can be evidence of an awake mind. “I judged too quickly.” “I did not understand that part.” “Your explanation changes my view.” These are not weak sentences. They carry the quiet authority of someone more loyal to reality than to appearance. A trustworthy voice does not pretend to have been right from the beginning. It shows how it moved: what it noticed, what it reconsidered, and why a better conclusion now deserves its support.",
+        "coaching": {
+          "en": "Read the three admissions cleanly, without apology. End with earned authority.",
+          "zh": "三个承认句要清楚、不卑怯。结尾读出经过思考后获得的分量。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Keep the Door on Its Hinges",
+          "zh": "4. 让门仍在铰链上"
+        },
+        "text": "An open door is not the same as an absent wall. You may listen carefully and still disagree. You may understand a wound and still name the harm it caused. The aim is not endless softness; it is accurate humanity. Before you deliver a judgment, leave one question alive: What would I need to learn for this picture to become more complete? That question keeps conviction from hardening into vanity. It allows truth to enter without requiring dignity to leave. The strongest certainty is not the kind that never opens. It is the kind with hinges.",
+        "coaching": {
+          "en": "Keep the boundary sentences firm. Pause before the final image and land on hinges.",
+          "zh": "边界句要坚定。最后意象前稍作停顿，落在 hinges 上。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "verdict",
+      "meaning": {
+        "en": "A firm judgment or conclusion.",
+        "zh": "定论；判断。"
+      },
+      "use": {
+        "en": "Do not turn one mistake into a verdict.",
+        "zh": "不要把一次错误变成对人的定论。"
+      }
+    },
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "Calm control over what one says or does.",
+        "zh": "克制；自制。"
+      },
+      "use": {
+        "en": "Her silence showed restraint.",
+        "zh": "她的沉默体现了克制。"
+      }
+    },
+    {
+      "term": "proportion",
+      "meaning": {
+        "en": "A balanced sense of the size or importance of something.",
+        "zh": "分寸；比例感。"
+      },
+      "use": {
+        "en": "Keep the disagreement in proportion.",
+        "zh": "要把分歧放在恰当的分寸中。"
+      }
+    },
+    {
+      "term": "infer",
+      "meaning": {
+        "en": "To form a conclusion from evidence rather than direct knowledge.",
+        "zh": "推断。"
+      },
+      "use": {
+        "en": "We should not infer motives too quickly.",
+        "zh": "我们不该过快推断他人的动机。"
+      }
+    },
+    {
+      "term": "reconsider",
+      "meaning": {
+        "en": "To think again about a judgment or decision.",
+        "zh": "重新考虑。"
+      },
+      "use": {
+        "en": "New evidence made me reconsider.",
+        "zh": "新证据让我重新考虑。"
+      }
+    },
+    {
+      "term": "conviction",
+      "meaning": {
+        "en": "A firm and sincere belief.",
+        "zh": "坚定而真诚的信念。"
+      },
+      "use": {
+        "en": "She spoke with calm conviction.",
+        "zh": "她以平静而坚定的语气说话。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link smoothly in leave a door open in your certainty.",
+      "zh": "流畅连读 leave a door open in your certainty。"
+    },
+    {
+      "en": "Keep the contrast clear in accurate but incomplete.",
+      "zh": "清楚读出 accurate but incomplete 的转折。"
+    },
+    {
+      "en": "Stress the content words in more loyal to reality than to appearance.",
+      "zh": "重读 more loyal、reality 和 appearance。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are revising a judgment without losing your center.",
+      "zh": "跟读时，想象你在修正判断，同时不失去内心的重心。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make the contrasts precise.",
+        "zh": "第一遍：把每组对比读准确。"
+      },
+      {
+        "en": "Pass two: give perhaps warmth and intellectual honesty.",
+        "zh": "第二遍：让 perhaps 带着温度与诚实。"
+      },
+      {
+        "en": "Pass three: finish with calm, flexible conviction.",
+        "zh": "第三遍：以平静而有弹性的笃定收尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Which judgment in your life might need one honest perhaps?",
+      "zh": "你生活中的哪个判断，可能需要加上一个诚实的“也许”？"
+    },
+    {
+      "en": "How can you revise an opinion in English without sounding uncertain about everything?",
+      "zh": "如何用英语修正观点，同时又不显得对一切都没把握？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/leave-a-door-open-in-your-certainty/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/leave-a-door-open-in-your-certainty/clips/sources_0.mp3"
+    }
+  }
+}

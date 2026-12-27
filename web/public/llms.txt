@@ -190,6 +190,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Learn the Shape of Looking](https://wordpower-seven.vercel.app/read-aloud/learn-the-shape-of-looking): An original reflection on drawing, attention, and the patient craft of seeing what is actually there.
 - [Learn the Shape of Useful Work](https://wordpower-seven.vercel.app/read-aloud/learn-the-shape-of-useful-work): An original reflection on apprenticeship, invisible standards, and becoming trustworthy through practice.
 - [Leave a Chair for Another Story](https://wordpower-seven.vercel.app/read-aloud/leave-a-chair-for-another-story): An original reflection on judgment, moral imagination, and the stories we do not yet know.
+- [Leave a Door Open in Your Certainty](https://wordpower-seven.vercel.app/read-aloud/leave-a-door-open-in-your-certainty): An original reflection on moral imagination, revision, and the strength to remain teachable.
 - [Leave an Honest Edge](https://wordpower-seven.vercel.app/read-aloud/leave-a-honest-edge): An original reflection on craft, revision, and making work that still bears the warmth of a human hand.
 - [Leave a Margin for Mercy](https://wordpower-seven.vercel.app/read-aloud/leave-a-margin-for-mercy): An original reflection on fair judgment, hidden burdens, and the strength to revise a first impression.
 - [Leave a Margin in the Day](https://wordpower-seven.vercel.app/read-aloud/leave-a-margin-in-the-day): An original reflection on rest, attention, and the small spaces that return us to ourselves.
@@ -226,6 +227,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let Curiosity Carry a Lantern](https://wordpower-seven.vercel.app/read-aloud/let-curiosity-carry-a-lantern): An original reflection on patient experiments, useful questions, and wonder with its sleeves rolled up.
 - [Let Curiosity Hold the Candle](https://wordpower-seven.vercel.app/read-aloud/let-curiosity-hold-the-candle): An original reflection on patient experiments, honest questions, and the light hidden inside ordinary things.
 - [Let Curiosity Keep Its Hands Dirty](https://wordpower-seven.vercel.app/read-aloud/let-curiosity-keep-its-hands-dirty): An original reflection on experiment, practical learning, and the intelligence of making contact with the world.
+- [Let Dignity Set the Pace](https://wordpower-seven.vercel.app/read-aloud/let-dignity-set-the-pace): An original reflection on self-command, equal regard, and a voice that neither shrinks nor dominates.
 - [Let the Candle Teach the Room](https://wordpower-seven.vercel.app/read-aloud/let-the-candle-teach-the-room): An original reflection on scientific wonder, careful explanation, and the ethics of making knowledge shareable.
 - [Let the Child Carry the Basket](https://wordpower-seven.vercel.app/read-aloud/let-the-child-carry-the-basket): An original reflection on useful responsibility, patient guidance, and the dignity of growing capable.
 - [Let the Child Carry the Cup](https://wordpower-seven.vercel.app/read-aloud/let-the-child-carry-the-cup): An original reflection on patience, useful risk, and the dignity of learning by doing.
@@ -347,6 +349,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Teach a Child to Notice, Not Perform](https://wordpower-seven.vercel.app/read-aloud/teach-a-child-to-notice-not-perform): An original reflection on attention, praise, and the quiet growth of an inner life.
 - [Teach the Question, Not the Answer](https://wordpower-seven.vercel.app/read-aloud/teach-the-question-not-the-answer): An original reflection on learning, patient guidance, and helping a young mind become its own companion.
 - [Teach the Question, Not the Shortcut](https://wordpower-seven.vercel.app/read-aloud/teach-the-question-not-the-shortcut): An original reflection on guiding young learners without stealing the discovery from them.
+- [Teach the Room to Think Together](https://wordpower-seven.vercel.app/read-aloud/teach-the-room-to-think-together): An original reflection on shared attention, learning, and the craft of a generous conversation.
 - [Teach Your Eye to Stay](https://wordpower-seven.vercel.app/read-aloud/teach-your-eye-to-stay): An original reflection on drawing, patient attention, and learning to see beyond the label.
 - [Teach Your Eyes to Stay](https://wordpower-seven.vercel.app/read-aloud/teach-your-eyes-to-stay): An original reflection on drawing, patient attention, and the difference between naming a thing and seeing it.
 - [Tell the Friend the Truth](https://wordpower-seven.vercel.app/read-aloud/tell-the-friend-the-truth): An original reflection on loyal friendship, honest counsel, and the courage to remain beside someone.

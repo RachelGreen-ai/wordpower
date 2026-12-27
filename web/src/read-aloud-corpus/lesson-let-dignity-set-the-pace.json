@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-dignity-set-the-pace",
+  "title": {
+    "en": "Let Dignity Set the Pace",
+    "zh": "让尊严决定步调"
+  },
+  "subtitle": {
+    "en": "An original reflection on self-command, equal regard, and a voice that neither shrinks nor dominates.",
+    "zh": "一篇关于自我掌控、平等尊重，以及既不退缩也不压人的声音的原创美文。"
+  },
+  "tags": [
+    "Dignity",
+    "Self-Command",
+    "Equality",
+    "Courage",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "A Vindication of the Rights of Woman",
+      "author": "Mary Wollstonecraft",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/3420",
+      "note": {
+        "en": "Public-domain inspiration for dignity, reason, and equal human development; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品中关于尊严、理性与平等成长的思想；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with upright warmth. Avoid both apology and aggression; let dignity carry the sentence.",
+    "zh": "朗读时温暖而挺拔。既不卑怯，也不咄咄逼人；让尊严托住句子。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Pace of an Upright Voice",
+      "zh": "挺拔声音的步调"
+    },
+    "intro": {
+      "en": "This original passage explores how dignity changes our pace, our boundaries, and the way we recognize equality in ordinary encounters.",
+      "zh": "这篇原创文章探讨：尊严如何改变我们的节奏、边界，以及我们在日常相遇中确认平等的方式。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Refuse the Hurry to Prove Yourself",
+          "zh": "1. 拒绝急着证明自己"
+        },
+        "text": "When we fear being underestimated, we often speed up. We add credentials before anyone asks, crowd the silence with explanation, and turn every question into a trial of our worth. The voice rises; the breath becomes shallow; the sentence forgets where it was going. Dignity chooses another pace. It does not assume that respect must be purchased in the first thirty seconds. It allows a fact to remain a fact without decorating it. “I know this work.” “I need time to consider.” “That was my contribution.” Spoken calmly, these sentences do not beg for space. They inhabit it.",
+        "coaching": {
+          "en": "Begin with controlled urgency, then settle visibly when dignity enters.",
+          "zh": "开头带着受控的急切；dignity 出现后明显安定下来。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Boundary Plain",
+          "zh": "2. 把边界说清楚"
+        },
+        "text": "A dignified boundary is neither a threat nor a puzzle. It names the behavior, its effect, and what must change. “Please let me finish the point.” “I can discuss the decision, but not while being insulted.” The language is spare because the speaker is not trying to punish or impress. Clear boundaries protect the conditions under which respect can continue. They also give the other person useful information. Anger may still be present, but it is given a task: not to scorch the room, but to stand beside what matters and keep it from being trampled.",
+        "coaching": {
+          "en": "Keep the boundary examples low and direct. Put weight on useful information.",
+          "zh": "边界示范要低沉直接。重读 useful information。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Offer the Regard You Require",
+          "zh": "3. 给出你所要求的尊重"
+        },
+        "text": "Dignity cannot be a private title we grant ourselves and deny to inconvenient people. If we want our reasons heard, we must learn to hear reasons offered in an unfamiliar accent, an unfinished sentence, or a style unlike our own. Equal regard does not mean equal agreement. It means refusing to treat another mind as furniture in the room. Ask the clarifying question. Credit the idea that corrected yours. Pronounce the unfamiliar name with care. These small acts are not ornamental kindness. They are the daily grammar of equality.",
+        "coaching": {
+          "en": "Warm the examples without becoming sentimental. Land firmly on grammar of equality.",
+          "zh": "例子要温暖但不煽情。坚定落在 grammar of equality 上。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Leave Without Becoming Smaller",
+          "zh": "4. 离开时，不让自己变小"
+        },
+        "text": "Not every room will meet dignity with dignity. Some conversations must end; some doors deserve to close. Even then, you can leave without rehearsing the insult until it becomes your inner voice. Record what happened accurately. Seek repair where repair is possible. Then return your attention to the work, people, and principles that enlarge you. Self-command is not the art of feeling nothing. It is the art of deciding what your feelings will serve. Let them sharpen a boundary, deepen an alliance, or clarify a purpose. Let dignity set the pace, and let your next sentence belong to you.",
+        "coaching": {
+          "en": "Do not soften the need to leave. Let the final sentence sound owned, not performed.",
+          "zh": "不要弱化“离开”的必要。最后一句要像真正属于自己，而非表演出来。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "self-command",
+      "meaning": {
+        "en": "The ability to govern one’s reactions and behavior.",
+        "zh": "自我掌控。"
+      },
+      "use": {
+        "en": "Self-command kept her answer measured.",
+        "zh": "自我掌控让她的回答保持分寸。"
+      }
+    },
+    {
+      "term": "underestimate",
+      "meaning": {
+        "en": "To judge someone or something as less capable or important than they are.",
+        "zh": "低估。"
+      },
+      "use": {
+        "en": "Do not underestimate a quiet colleague.",
+        "zh": "不要低估安静的同事。"
+      }
+    },
+    {
+      "term": "inhabit",
+      "meaning": {
+        "en": "To live in or occupy a place fully.",
+        "zh": "居于；充分占据。"
+      },
+      "use": {
+        "en": "She learned to inhabit her own voice.",
+        "zh": "她学会了安住在自己的声音里。"
+      }
+    },
+    {
+      "term": "spare",
+      "meaning": {
+        "en": "Simple and using no unnecessary words.",
+        "zh": "简洁的；不冗余的。"
+      },
+      "use": {
+        "en": "His reply was spare but complete.",
+        "zh": "他的回答简洁而完整。"
+      }
+    },
+    {
+      "term": "regard",
+      "meaning": {
+        "en": "Careful respect or consideration.",
+        "zh": "尊重；重视。"
+      },
+      "use": {
+        "en": "Treat every participant with equal regard.",
+        "zh": "以同等的尊重对待每位参与者。"
+      }
+    },
+    {
+      "term": "rehearse",
+      "meaning": {
+        "en": "To repeat or practice, sometimes repeatedly in the mind.",
+        "zh": "排练；在心中反复回放。"
+      },
+      "use": {
+        "en": "Stop rehearsing the insult.",
+        "zh": "不要再反复回想那句侮辱。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link smoothly in let dignity set the pace.",
+      "zh": "流畅连读 let dignity set the pace。"
+    },
+    {
+      "en": "Keep the rhythm balanced in neither a threat nor a puzzle.",
+      "zh": "把 neither a threat nor a puzzle 读出平衡节奏。"
+    },
+    {
+      "en": "Stress the verbs in sharpen a boundary, deepen an alliance, clarify a purpose.",
+      "zh": "重读 sharpen、deepen 和 clarify。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if you are claiming space without taking it from anyone else.",
+      "zh": "跟读时，想象你在为自己争取空间，却不夺走任何人的空间。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep your breath low and your pace unhurried.",
+        "zh": "第一遍：呼吸下沉，节奏不急。"
+      },
+      {
+        "en": "Pass two: make every boundary direct but non-punitive.",
+        "zh": "第二遍：让每个边界都直接，却不带惩罚性。"
+      },
+      {
+        "en": "Pass three: finish with an upright, personal voice.",
+        "zh": "第三遍：用挺拔而属于自己的声音收尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Where do you rush because you fear being underestimated?",
+      "zh": "你会在哪些场合因为害怕被低估而变得急促？"
+    },
+    {
+      "en": "What is one boundary you could express in calm, spare English?",
+      "zh": "你可以用平静简洁的英语表达哪一条边界？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-dignity-set-the-pace/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-dignity-set-the-pace/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-dignity-set-the-pace/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-dignity-set-the-pace/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-dignity-set-the-pace/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-dignity-set-the-pace/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-dignity-set-the-pace/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/let-dignity-set-the-pace/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-dignity-set-the-pace/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-dignity-set-the-pace/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-dignity-set-the-pace/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-dignity-set-the-pace/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-dignity-set-the-pace/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/let-dignity-set-the-pace/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-dignity-set-the-pace/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-dignity-set-the-pace/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-dignity-set-the-pace/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-dignity-set-the-pace/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-dignity-set-the-pace/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-dignity-set-the-pace/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-dignity-set-the-pace/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-dignity-set-the-pace/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-dignity-set-the-pace/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-dignity-set-the-pace/clips/sources_0.mp3"
+    }
+  }
+}

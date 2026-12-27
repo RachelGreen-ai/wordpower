@@ -1,0 +1,244 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "teach-the-room-to-think-together",
+  "title": {
+    "en": "Teach the Room to Think Together",
+    "zh": "让整个房间一起思考"
+  },
+  "subtitle": {
+    "en": "An original reflection on shared attention, learning, and the craft of a generous conversation.",
+    "zh": "一篇关于共同专注、学习，以及营造慷慨对话的原创美文。"
+  },
+  "tags": [
+    "Learning",
+    "Conversation",
+    "Leadership",
+    "Attention",
+    "Teaching"
+  ],
+  "sources": [
+    {
+      "title": "Talks to Teachers on Psychology; and to Students on Some of Life’s Ideals",
+      "author": "William James",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/16287",
+      "note": {
+        "en": "Public-domain inspiration for attention, habit, and practical teaching; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品中关于专注、习惯与教学实践的思想；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as a generous facilitator: alert, inviting, and quietly in command of the pace.",
+    "zh": "像一位慷慨的引导者那样朗读：敏锐、开放，并安静地掌握节奏。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Table with Enough Light",
+      "zh": "一张光线充足的桌子"
+    },
+    "intro": {
+      "en": "This original passage considers how a teacher, manager, or friend can help a group create understanding instead of merely exchanging opinions.",
+      "zh": "这篇原创文章思考：教师、管理者或朋友如何帮助一群人共同生成理解，而不只是交换观点。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin with a Question People Can Enter",
+          "zh": "1. 从人人都能进入的问题开始"
+        },
+        "text": "A room does not begin thinking together merely because everyone has been invited to speak. Some questions display the cleverness of the person asking them; others create a place where attention can gather. “What did you notice?” is often more useful than “Who has the answer?” It allows the hesitant person to begin with evidence and the confident person to become specific. A good opening question is like a low step into a house. It does not decide where the conversation must end. It simply makes entry possible without asking anyone to leap.",
+        "coaching": {
+          "en": "Keep the opening measured. Make the two questions sound genuinely different.",
+          "zh": "开头要从容。把两个问题读出真正不同的邀请感。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Give Attention a Visible Shape",
+          "zh": "2. 让专注拥有可见的形状"
+        },
+        "text": "Shared attention needs structure. Name the object under discussion. Put the numbers where everyone can see them. Repeat a quiet speaker’s point without stealing it. When ideas arrive quickly, pause and arrange them: agreement here, tension there, one unanswered question between them. This is not administrative fussiness. It is hospitality for the mind. People contribute more bravely when they can tell that their words have landed somewhere. A leader of conversation does not collect voices like trophies; she helps each voice become part of a pattern the group can examine.",
+        "coaching": {
+          "en": "Use a practical rhythm for the instructions, then warm the phrase hospitality for the mind.",
+          "zh": "操作句要有利落节奏；hospitality for the mind 要读出温度。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Protect the Useful Pause",
+          "zh": "3. 保护有用的停顿"
+        },
+        "text": "Silence in a group can feel like failure, so someone rushes to fill it. Yet the first answer is often only the quickest answer. A useful pause gives language time to catch up with perception. It lets a second example surface, a disagreement become courteous, or a shy insight find its doorway. Try counting one quiet breath before rescuing the room. Your composure tells others that thought is still happening. The pause is not empty; it is a small workshop in which unfinished impressions acquire edges, names, and the courage to be spoken.",
+        "coaching": {
+          "en": "Let the sentence after silence slow down. Honor the pause with an actual breath.",
+          "zh": "读到 silence 后放慢。用一次真实呼吸来尊重停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Return the Understanding to the Room",
+          "zh": "4. 把理解交还给整个房间"
+        },
+        "text": "Near the end, do not perform a grand conclusion alone. Offer a provisional map. “We seem to agree on the goal, but we are using two meanings of fairness.” Ask what the map misses. Invite someone else to name the next question. When people can recognize their own thinking in the summary, the conversation becomes shared work rather than a contest won by the final speaker. The room leaves with more than information. It leaves with a method: enter through evidence, arrange attention, protect the pause, and build a sentence sturdy enough for many minds to stand inside.",
+        "coaching": {
+          "en": "Read the sample summary with clarity. Build momentum through the final four-part method.",
+          "zh": "示范总结要清晰。最后四步逐渐积累力量。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "facilitator",
+      "meaning": {
+        "en": "A person who helps a group work or communicate effectively.",
+        "zh": "引导者；促进者。"
+      },
+      "use": {
+        "en": "A skilled facilitator makes room for quiet voices.",
+        "zh": "优秀的引导者会给安静的声音留出空间。"
+      }
+    },
+    {
+      "term": "hesitant",
+      "meaning": {
+        "en": "Slow to act or speak because of uncertainty.",
+        "zh": "犹豫的。"
+      },
+      "use": {
+        "en": "The hesitant student began with an observation.",
+        "zh": "那位犹豫的学生从一个观察开始说起。"
+      }
+    },
+    {
+      "term": "specific",
+      "meaning": {
+        "en": "Clear and exact rather than general.",
+        "zh": "具体明确的。"
+      },
+      "use": {
+        "en": "Please give one specific example.",
+        "zh": "请给出一个具体的例子。"
+      }
+    },
+    {
+      "term": "hospitality",
+      "meaning": {
+        "en": "A generous welcome and care for others.",
+        "zh": "热情接纳；好客。"
+      },
+      "use": {
+        "en": "Good meetings require hospitality for the mind.",
+        "zh": "好的会议需要对心智的热情接纳。"
+      }
+    },
+    {
+      "term": "composure",
+      "meaning": {
+        "en": "Calm control of one’s feelings and behavior.",
+        "zh": "镇定；沉着。"
+      },
+      "use": {
+        "en": "Her composure made silence feel safe.",
+        "zh": "她的镇定让沉默变得安全。"
+      }
+    },
+    {
+      "term": "provisional",
+      "meaning": {
+        "en": "Useful for now but open to change.",
+        "zh": "暂定的；可修正的。"
+      },
+      "use": {
+        "en": "We made a provisional plan.",
+        "zh": "我们制定了一个暂定计划。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link consonants and vowels in teach the room to think together.",
+      "zh": "在 teach the room to think together 中做好辅音与元音的连读。"
+    },
+    {
+      "en": "Keep the final consonants clear in shared attention needs structure.",
+      "zh": "读清 shared attention needs structure 中的词尾辅音。"
+    },
+    {
+      "en": "Use contrastive stress in the quickest answer and the most useful answer.",
+      "zh": "对比重读 the quickest answer 与 the most useful answer。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if your voice is helping several people find one shared table.",
+      "zh": "跟读时，想象你的声音正在帮助几个人找到同一张共同的桌子。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: keep every instruction concrete and speakable.",
+        "zh": "第一遍：让每条指引都具体、易懂。"
+      },
+      {
+        "en": "Pass two: use pauses as part of the meaning.",
+        "zh": "第二遍：让停顿成为意义的一部分。"
+      },
+      {
+        "en": "Pass three: sound inviting while holding the structure.",
+        "zh": "第三遍：既要有邀请感，也要稳住结构。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What question helps people think instead of merely perform?",
+      "zh": "什么问题能帮助人们真正思考，而不只是展示自己？"
+    },
+    {
+      "en": "Where could one extra breath improve your next English conversation?",
+      "zh": "下一次英语对话中，哪里多停一口气会更好？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/teach-the-room-to-think-together/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/teach-the-room-to-think-together/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/teach-the-room-to-think-together/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/teach-the-room-to-think-together/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/teach-the-room-to-think-together/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/teach-the-room-to-think-together/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/teach-the-room-to-think-together/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/teach-the-room-to-think-together/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/teach-the-room-to-think-together/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/teach-the-room-to-think-together/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/teach-the-room-to-think-together/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/teach-the-room-to-think-together/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/teach-the-room-to-think-together/clips/vocabulary_4.mp3",
+      "vocabulary.5": "audio/read-aloud/teach-the-room-to-think-together/clips/vocabulary_5.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/teach-the-room-to-think-together/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/teach-the-room-to-think-together/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/teach-the-room-to-think-together/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/teach-the-room-to-think-together/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/teach-the-room-to-think-together/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/teach-the-room-to-think-together/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/teach-the-room-to-think-together/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/teach-the-room-to-think-together/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/teach-the-room-to-think-together/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/teach-the-room-to-think-together/clips/sources_0.mp3"
+    }
+  }
+}
