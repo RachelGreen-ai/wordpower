@@ -1,0 +1,232 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "leave-the-learner-one-useful-silence",
+  "title": {
+    "en": "Leave the Learner One Useful Silence",
+    "zh": "给学习者留一段有用的沉默"
+  },
+  "subtitle": {
+    "en": "An original reflection on teaching, restraint, and the quiet moment in which independence begins.",
+    "zh": "一篇关于教学、克制，以及独立如何在安静时刻萌芽的原创美文。"
+  },
+  "tags": [
+    "Learning",
+    "Teaching",
+    "Independence",
+    "Patience",
+    "Communication"
+  ],
+  "sources": [
+    {
+      "title": "The Montessori Method",
+      "author": "Maria Montessori",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/39863",
+      "note": {
+        "en": "Public-domain inspiration for purposeful independence in education; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品中对自主学习的倡导；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with generous restraint. Allow brief pauses to feel like room for thought, not gaps to be repaired.",
+    "zh": "朗读时要有宽厚的克制。让短暂停顿成为思考的空间，而不是需要填补的空白。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Hand That Steps Back",
+      "zh": "退后一步的手"
+    },
+    "intro": {
+      "en": "This original passage considers why a teacher, parent, or mentor sometimes helps most by resisting the urge to complete another person’s thought.",
+      "zh": "这篇原创文章思考：教师、父母或导师为何有时要克制替别人完成思考的冲动，反而才能提供最大的帮助。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Notice the Rescue Arriving",
+          "zh": "1. 察觉“营救”的冲动"
+        },
+        "text": "A learner pauses over a difficult word, and help rises in us almost before the silence begins. We supply the syllable, straighten the pencil, finish the sentence, or turn the stubborn piece until it fits. The gesture is kind, but kindness can arrive too early. Watch the learner’s face for one more breath. Is the pause empty, or is a connection being assembled behind the eyes? Not every struggle is harm. Some struggles are the small, necessary friction by which ability takes hold. Before rescuing, ask whether the person needs an answer, a clue, or simply enough time to continue.",
+        "coaching": {
+          "en": "Begin with alert tenderness. Give the three choices at the end equal space and a gently questioning tone.",
+          "zh": "开头要敏锐而温柔。结尾三个选择要留出同等空间，并带着温和的询问语气。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Make the Help Smaller",
+          "zh": "2. 把帮助变小"
+        },
+        "text": "When support is needed, offer the smallest useful amount. Point to the line where the reasoning changed. Repeat the question without adding a hidden answer. Place the tool within reach, then return your hands to your lap. Small help preserves the learner’s ownership of the next move. It also gives you better information. If the person can continue after one precise cue, the difficulty was local; if confusion remains, you can explore more deeply together. A flood of explanation may display the teacher’s knowledge while washing away the evidence of what the learner actually understands.",
+        "coaching": {
+          "en": "Keep the practical instructions crisp. Slow down on ownership of the next move and let the flood image carry weight.",
+          "zh": "实用指令要读得简洁清楚。在 ownership of the next move 处放慢，让“洪水”的意象有分量。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Protect the Dignity of Effort",
+          "zh": "3. 守护努力的尊严"
+        },
+        "text": "People learn under observation, and observation can easily become pressure. The raised eyebrow, the quick correction, the sigh meant only for ourselves: each may tell a learner that effort is embarrassing when it is visible. Replace judgment with attention. Say, “Show me where the path stopped making sense.” Ask what they have already tried. Name a strategy, not a fixed trait: “You checked the example and changed your approach.” Such language keeps difficulty movable. It honors work without pretending that every attempt succeeds, and it makes revision feel like part of intelligence rather than proof that intelligence was absent.",
+        "coaching": {
+          "en": "Quote the teacher’s lines naturally, as real conversation. End with dignity and steadiness, not sentimentality.",
+          "zh": "引用教师的话时要像真实对话。结尾要庄重稳定，不要煽情。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Let Completion Belong to Them",
+          "zh": "4. 让完成真正属于他们"
+        },
+        "text": "The finest moment may look almost uneventful. A child ties the knot after three failed loops. A colleague finds the missing assumption in her own proposal. A student says the sentence again, this time with the rhythm she intended. Do not rush to place your signature on the success. Receive it with pleasure, then let it belong to the person who persisted. Independence is not isolation; it grows inside relationships where help is available but not intrusive. The teacher’s art is measured partly by what becomes unnecessary: the pointing finger withdrawn, the answer left unsaid, the useful silence in which another voice arrives.",
+        "coaching": {
+          "en": "Give each small success its own warmth. Make the final list quieter and slower, ending on another voice arrives.",
+          "zh": "让每个小小的成功都拥有自己的温度。最后的列举要更轻、更慢，落在 another voice arrives 上。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "restraint",
+      "meaning": {
+        "en": "Calm control that prevents unnecessary action.",
+        "zh": "避免不必要行动的冷静克制。"
+      },
+      "use": {
+        "en": "Good mentoring sometimes requires restraint.",
+        "zh": "好的指导有时需要克制。"
+      }
+    },
+    {
+      "term": "friction",
+      "meaning": {
+        "en": "Difficulty or resistance that slows progress but may create learning.",
+        "zh": "阻碍进展、却可能促成学习的困难或阻力。"
+      },
+      "use": {
+        "en": "A little friction made the skill memorable.",
+        "zh": "一点阻力让这项技能变得难忘。"
+      }
+    },
+    {
+      "term": "cue",
+      "meaning": {
+        "en": "A small signal that guides the next action.",
+        "zh": "引导下一步行动的小提示。"
+      },
+      "use": {
+        "en": "One precise cue helped him continue.",
+        "zh": "一个准确的提示帮助他继续下去。"
+      }
+    },
+    {
+      "term": "intrusive",
+      "meaning": {
+        "en": "Entering a situation in an unwelcome or excessive way.",
+        "zh": "以不受欢迎或过度的方式介入的。"
+      },
+      "use": {
+        "en": "Her support was available but never intrusive.",
+        "zh": "她随时提供支持，却从不过度介入。"
+      }
+    },
+    {
+      "term": "persisted",
+      "meaning": {
+        "en": "Continued despite difficulty or delay.",
+        "zh": "尽管困难或延迟仍坚持下去。"
+      },
+      "use": {
+        "en": "She persisted until the pattern became clear.",
+        "zh": "她坚持下去，直到规律变得清晰。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Link smoothly in enough time to continue and smallest useful amount.",
+      "zh": "流畅连读 enough time to continue 和 smallest useful amount。"
+    },
+    {
+      "en": "Keep the contrast clear between answer, clue, and time.",
+      "zh": "清楚区分 answer、clue 和 time 的重音。"
+    },
+    {
+      "en": "Use a falling tone for the final sequence: the pointing finger withdrawn, the answer left unsaid, the useful silence.",
+      "zh": "最后的并列结构使用逐步下降的语调：the pointing finger withdrawn, the answer left unsaid, the useful silence。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if your calm pace is giving the listener room to discover the meaning.",
+      "zh": "跟读时，想象你平静的节奏正在给听者留出发现意义的空间。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: honor every pause without making it dramatic.",
+        "zh": "第一遍：尊重每个停顿，但不要刻意夸张。"
+      },
+      {
+        "en": "Pass two: make the practical verbs clear and encouraging.",
+        "zh": "第二遍：把实用动词读得清楚而有鼓励感。"
+      },
+      {
+        "en": "Pass three: soften your volume while keeping the ending confident.",
+        "zh": "第三遍：降低音量，同时保持结尾的自信。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "When has someone’s patience helped you solve a problem yourself?",
+      "zh": "什么时候，别人的耐心曾帮助你自己解决问题？"
+    },
+    {
+      "en": "What is one form of help you could make smaller this week?",
+      "zh": "这周，你可以把哪一种帮助变得更小一些？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/leave-the-learner-one-useful-silence/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/leave-the-learner-one-useful-silence/clips/sources_0.mp3"
+    }
+  }
+}

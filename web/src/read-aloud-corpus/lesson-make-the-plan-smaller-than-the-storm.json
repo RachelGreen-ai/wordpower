@@ -1,0 +1,232 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "make-the-plan-smaller-than-the-storm",
+  "title": {
+    "en": "Make the Plan Smaller Than the Storm",
+    "zh": "让计划比风暴更小"
+  },
+  "subtitle": {
+    "en": "An original reflection on leadership, uncertainty, and the practical courage of choosing the next workable move.",
+    "zh": "一篇关于领导力、不确定性，以及选择下一个可行行动所需的务实勇气的原创美文。"
+  },
+  "tags": [
+    "Leadership",
+    "Courage",
+    "Uncertainty",
+    "Teamwork",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "South: The Story of Shackleton’s Last Expedition, 1914-1917",
+      "author": "Ernest Shackleton",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/5199",
+      "note": {
+        "en": "Public-domain inspiration for endurance and practical leadership under uncertainty; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自公开领域作品中在不确定环境下的坚忍与务实领导力；本课完全原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with contained energy. Let the voice stay practical under pressure, giving each next action a firm landing.",
+    "zh": "朗读时保持内敛的力量。让声音在压力下依旧务实，让每个下一步行动都稳稳落地。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Horizon You Can Carry",
+      "zh": "可以随身携带的地平线"
+    },
+    "intro": {
+      "en": "This original passage explores how leaders can face a crisis honestly without asking a frightened team to carry the whole horizon at once.",
+      "zh": "这篇原创文章探讨：领导者如何诚实面对危机，同时不让惊慌的团队一次背负整个地平线。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Name the Weather Without Becoming It",
+          "zh": "1. 说清天气，但不要变成天气"
+        },
+        "text": "When conditions turn, a leader’s first task is neither optimism nor alarm. It is description. The road is closed beyond the bridge. We have fuel for two hours. The client has changed the deadline. These sentences are plain enough to stand on. Panic, by contrast, enlarges every fact until the team is living inside an adjective: impossible, disastrous, hopeless. Name the weather without becoming it. Acknowledge what has been lost, what remains uncertain, and what is still within reach. Honest language lowers the temperature because it gives fear an edge. Once a problem has a boundary, people can place their hands against it and think.",
+        "coaching": {
+          "en": "Deliver the factual sentences cleanly. Tighten the rhythm through impossible, disastrous, hopeless, then settle into grounded calm.",
+          "zh": "事实句要干净利落。读 impossible、disastrous、hopeless 时节奏收紧，随后回到踏实的平静。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Shorten the Horizon",
+          "zh": "2. 缩短地平线"
+        },
+        "text": "In ordinary times, a five-year vision may organize effort. In a storm, it can become another burden. Shorten the horizon until the next decision is visible. Reach the shelter before dark. Confirm the numbers before noon. Speak to the three people most affected before the rumor travels farther. A smaller plan is not a smaller ambition. It is ambition translated into a distance the body and mind can cross. Each completed action restores a little agency, and agency is one of fear’s natural limits. The horizon can widen again later; for now, carry only the piece of it required for the next honest move.",
+        "coaching": {
+          "en": "Give the three short plans decisive downward tones. Make smaller plan and smaller ambition distinct, then broaden gently at the end.",
+          "zh": "三个短计划要用果断的降调。清楚区分 smaller plan 与 smaller ambition，结尾再轻轻展开。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep Work and Worth Separate",
+          "zh": "3. 把工作表现与人的价值分开"
+        },
+        "text": "Pressure tempts us to turn mistakes into identities. A calculation fails, and someone becomes careless. A warning is missed, and someone becomes unreliable. This may feel efficient, but blame consumes the attention needed for repair. Separate the work from the worth of the person doing it. Ask which assumption broke, which signal arrived late, and which safeguard was absent. Accountability should become more specific under stress, not more cruel. People think more clearly when they know errors will be examined without being used as weapons. A team can face severe facts while preserving the dignity that allows every member to speak.",
+        "coaching": {
+          "en": "Keep the contrast between identities and repair sharp. Read the three diagnostic questions with investigative curiosity.",
+          "zh": "清楚对比“给人贴标签”与“修复问题”。三个诊断问题要带着调查式的好奇。"
+        }
+      },
+      {
+        "title": {
+          "en": "4. Lend the Team Your Rhythm",
+          "zh": "4. 把你的节奏借给团队"
+        },
+        "text": "Leadership is heard before it is agreed with. People notice whether your sentences race, whether instructions collide, whether your promises grow larger as the evidence grows worse. Offer a steadier rhythm. Pause before assigning the next task. Repeat the priority in the same words. Say what time you will return with new information, and return then—even if the update is that uncertainty remains. Reliability is courage made audible. You cannot command the wind, the market, or the outcome, but you can keep time honestly. In a changing world, that rhythm becomes a handrail: modest, human, and strong enough for the next step.",
+        "coaching": {
+          "en": "Let the middle instructions feel reliable and measured. Place quiet emphasis on return then and courage made audible.",
+          "zh": "中间的指令要读得可靠、有分寸。轻轻重读 return then 和 courage made audible。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "contained",
+      "meaning": {
+        "en": "Controlled and held steady rather than openly explosive.",
+        "zh": "受到控制、保持稳定而不外泄的。"
+      },
+      "use": {
+        "en": "She spoke with contained energy during the crisis.",
+        "zh": "危机中，她以克制而有力的方式说话。"
+      }
+    },
+    {
+      "term": "agency",
+      "meaning": {
+        "en": "The ability to act and influence what happens.",
+        "zh": "采取行动并影响结果的能力；能动性。"
+      },
+      "use": {
+        "en": "Completing one task restored the team’s sense of agency.",
+        "zh": "完成一项任务让团队重新感到自己能够采取行动。"
+      }
+    },
+    {
+      "term": "safeguard",
+      "meaning": {
+        "en": "A measure designed to prevent harm or error.",
+        "zh": "用于防止伤害或错误的保障措施。"
+      },
+      "use": {
+        "en": "A second review became an important safeguard.",
+        "zh": "第二次复核成为一项重要保障。"
+      }
+    },
+    {
+      "term": "accountability",
+      "meaning": {
+        "en": "Responsibility for actions and their results.",
+        "zh": "对行动及其结果承担责任。"
+      },
+      "use": {
+        "en": "Clear accountability helped the group repair the mistake.",
+        "zh": "清晰的责任划分帮助团队修复错误。"
+      }
+    },
+    {
+      "term": "handrail",
+      "meaning": {
+        "en": "A rail held for support; figuratively, something steady that guides us.",
+        "zh": "供人扶持的栏杆；比喻给予稳定指引的事物。"
+      },
+      "use": {
+        "en": "The daily check-in became a handrail during uncertainty.",
+        "zh": "每日例会成了不确定时期的一道扶手。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Give firm stress to road is closed, fuel for two hours, and changed the deadline.",
+      "zh": "坚定重读 road is closed、fuel for two hours 和 changed the deadline。"
+    },
+    {
+      "en": "Keep the consonant clusters clear in next decision, completed action, and strong enough.",
+      "zh": "读清 next decision、completed action 和 strong enough 中的辅音组合。"
+    },
+    {
+      "en": "Use measured pauses in You cannot command the wind / the market / or the outcome.",
+      "zh": "在 You cannot command the wind / the market / or the outcome 中使用有分寸的停顿。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow as if your voice must help a tense group find the next workable action.",
+      "zh": "跟读时，想象你的声音需要帮助紧张的团队找到下一个可行行动。"
+    },
+    "steps": [
+      {
+        "en": "Pass one: make every fact concise and free of drama.",
+        "zh": "第一遍：让每个事实都简洁，不带戏剧化色彩。"
+      },
+      {
+        "en": "Pass two: land firmly on each practical instruction.",
+        "zh": "第二遍：每个实用指令都要坚定落下。"
+      },
+      {
+        "en": "Pass three: keep warmth underneath the authority.",
+        "zh": "第三遍：在权威感之下保持温度。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "When has a shorter horizon helped you act under pressure?",
+      "zh": "什么时候，缩短视野曾帮助你在压力下行动？"
+    },
+    {
+      "en": "What rhythm in your speech helps other people feel steady?",
+      "zh": "你说话时的哪种节奏能让别人感到安定？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/make-the-plan-smaller-than-the-storm/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_2_coaching.mp3",
+      "passage.sections.3": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_3.mp3",
+      "passage.sections.3.coaching": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/passage_sections_3_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/make-the-plan-smaller-than-the-storm/clips/sources_0.mp3"
+    }
+  }
+}
