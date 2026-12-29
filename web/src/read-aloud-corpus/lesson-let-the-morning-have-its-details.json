@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "let-the-morning-have-its-details",
+  "title": {
+    "en": "Let the Morning Have Its Details",
+    "zh": "让清晨保有它的细节"
+  },
+  "subtitle": {
+    "en": "An original reflection on attention, ordinary weather, and the patient education of the senses.",
+    "zh": "一篇关于专注、日常天气与感官耐心学习的原创美文。"
+  },
+  "tags": [
+    "Attention",
+    "Nature",
+    "Observation",
+    "Calm",
+    "Voice"
+  ],
+  "sources": [
+    {
+      "title": "Walden; or, Life in the Woods",
+      "author": "Henry David Thoreau",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "note": {
+        "en": "Public-domain inspiration for deliberate observation and a life measured by attention; this lesson is entirely original and reproduces no source wording.",
+        "zh": "灵感来自作品中关于有意识观察与以专注衡量生活的思想；本课全文原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read as if you have time to notice what the day is doing before you ask what it will produce.",
+    "zh": "仿佛有时间先观察这一天正在发生什么，再去追问它将带来什么。"
+  },
+  "passage": {
+    "title": {
+      "en": "The Weather Is Not Background",
+      "zh": "天气不是背景"
+    },
+    "intro": {
+      "en": "This original passage practices a more exact kind of attention: close enough to receive the day, spacious enough not to possess it.",
+      "zh": "本文练习一种更准确的专注：足够靠近以接住一天，又足够宽松而不试图占有它。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Begin Before the Day Becomes a Task",
+          "zh": "1. 在一天变成任务之前开始"
+        },
+        "text": "There is a moment in the morning when the world has not yet been reduced to a list. The window is pale. A pipe clicks somewhere in the wall. The tree across the street is holding a few last drops of rain, each one bright enough to seem deliberate. Then the mind arrives with its appointments, its unfinished messages, its small court of anxieties. We are taught to call the earlier moment empty because it has not produced anything. Yet attention is already doing its quiet work. It is teaching us that a day is not only a container for errands. It has texture before it has a schedule. If we look long enough to notice the damp pavement changing color, we may enter the morning less like a manager inspecting a machine and more like a person joining a living place.",
+        "coaching": {
+          "en": "Let the opening move slowly, with small pauses around the window and the drops of rain.",
+          "zh": "开头要慢一些，在 window 和 drops of rain 附近留出细小停顿。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Exactness Is a Form of Gratitude",
+          "zh": "2. 准确是一种感恩"
+        },
+        "text": "To pay attention is not to decorate an ordinary scene with grand language. It is to let the scene remain itself. The bird on the railing may not be a symbol of freedom; it may simply be cold and deciding whether to fly. The wind may not be carrying a message; it may be moving through the narrow space between two buildings. Such distinctions do not make the world poorer. They make our relationship with it more honest. Exact words are a form of gratitude because they refuse to replace a thing with our preferred version of it. Notice the silver edge on a cloud, the smell of wet stone, the way a stranger steps aside on the sidewalk. The mind becomes less hungry to turn every detail into an argument. It can receive an afternoon without forcing it to explain itself.",
+        "coaching": {
+          "en": "Keep the contrast gentle: the lesson is precision, not correction or skepticism.",
+          "zh": "对比要温和：这里强调的是准确，而不是纠正或怀疑。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Carry One Detail Forward",
+          "zh": "3. 带着一个细节继续前行"
+        },
+        "text": "The value of a noticed morning is not that it makes the rest of the day beautiful. Some days will remain crowded, unfair, or dull. Attention is not a bargain with life. It is a way of staying in contact with life when the bargain fails. Carry one detail forward: the warm square of light on the floor, the patient work of a spider between the railing and the wall, the neighbor who held the door without making a performance of kindness. Let that detail become a small measure for your own conduct. Can you make room? Can you move without trampling what you did not create? Can you speak to the next person as if their invisible weather matters too? The morning does not need to rescue us. It only needs to remind us that the world is more particular than our hurry.",
+        "coaching": {
+          "en": "Finish with grounded warmth. Give particular, invisible weather, and hurry clear but unforced emphasis.",
+          "zh": "结尾要踏实而温暖，清楚但不刻意地强调 particular、invisible weather 和 hurry。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "texture",
+      "meaning": {
+        "en": "The distinct quality or feel of something.",
+        "zh": "质地；独特的感觉。"
+      },
+      "use": {
+        "en": "The afternoon had a different texture.",
+        "zh": "午后的氛围有不同的质感。"
+      }
+    },
+    {
+      "term": "deliberate",
+      "meaning": {
+        "en": "Done carefully and intentionally.",
+        "zh": "经过审慎考虑的；有意的。"
+      },
+      "use": {
+        "en": "Her pause was deliberate.",
+        "zh": "她的停顿是有意的。"
+      }
+    },
+    {
+      "term": "distinction",
+      "meaning": {
+        "en": "A meaningful difference between two things.",
+        "zh": "有意义的区别。"
+      },
+      "use": {
+        "en": "That distinction keeps the idea honest.",
+        "zh": "这个区别让想法保持诚实。"
+      }
+    },
+    {
+      "term": "particular",
+      "meaning": {
+        "en": "Specific rather than general.",
+        "zh": "具体的；特定的。"
+      },
+      "use": {
+        "en": "She remembered one particular detail.",
+        "zh": "她记住了一个具体的细节。"
+      }
+    },
+    {
+      "term": "trample",
+      "meaning": {
+        "en": "To crush or damage by stepping heavily on something.",
+        "zh": "踩坏；践踏。"
+      },
+      "use": {
+        "en": "Move carefully so you do not trample another person’s work.",
+        "zh": "小心行动，不要践踏别人的努力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Use a light contrast between texture and schedule.",
+      "zh": "轻轻对比 texture 与 schedule 的重音。"
+    },
+    {
+      "en": "Link smoothly through the world is more particular than our hurry.",
+      "zh": "流畅连读这句话。"
+    },
+    {
+      "en": "Let exact words sound calm, not precious.",
+      "zh": "让 exact words 听起来沉静，而不是矫饰。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow the passage with patient attention and an unhurried, observant voice.",
+      "zh": "以耐心的专注和从容、善于观察的声音跟读。"
+    },
+    "steps": [
+      {
+        "en": "Pause after each image long enough to see it.",
+        "zh": "每个画面之后停顿片刻，仿佛真的看见它。"
+      },
+      {
+        "en": "Keep exactness warm rather than academic.",
+        "zh": "让准确带着温度，而不是学究气。"
+      },
+      {
+        "en": "End with a quiet sense of shared weather.",
+        "zh": "结尾呈现一种安静的共同天气感。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What detail did your hurry make invisible today?",
+      "zh": "今天你的匆忙让哪个细节隐形了？"
+    },
+    {
+      "en": "How might exact observation change the way you treat the next person?",
+      "zh": "准确的观察可能如何改变你对待下一个人的方式？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/let-the-morning-have-its-details/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/let-the-morning-have-its-details/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/let-the-morning-have-its-details/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/let-the-morning-have-its-details/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/let-the-morning-have-its-details/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/let-the-morning-have-its-details/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/let-the-morning-have-its-details/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/let-the-morning-have-its-details/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/let-the-morning-have-its-details/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/let-the-morning-have-its-details/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/let-the-morning-have-its-details/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/let-the-morning-have-its-details/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/let-the-morning-have-its-details/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/let-the-morning-have-its-details/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/let-the-morning-have-its-details/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/let-the-morning-have-its-details/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/let-the-morning-have-its-details/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/let-the-morning-have-its-details/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/let-the-morning-have-its-details/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/let-the-morning-have-its-details/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/let-the-morning-have-its-details/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/let-the-morning-have-its-details/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/let-the-morning-have-its-details/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/let-the-morning-have-its-details/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/let-the-morning-have-its-details/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/let-the-morning-have-its-details/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/let-the-morning-have-its-details/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/let-the-morning-have-its-details/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/let-the-morning-have-its-details/clips/sources_0.mp3"
+    }
+  }
+}

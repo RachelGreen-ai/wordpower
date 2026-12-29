@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "give-the-work-a-second-draft",
+  "title": {
+    "en": "Give the Work a Second Draft",
+    "zh": "给工作一个第二稿"
+  },
+  "subtitle": {
+    "en": "An original reflection on patient learning, useful failure, and the craft of becoming more capable.",
+    "zh": "一篇关于耐心学习、有效失败与逐渐变得更有能力的原创美文。"
+  },
+  "tags": [
+    "Learning",
+    "Career",
+    "Practice",
+    "Revision",
+    "Confidence"
+  ],
+  "sources": [
+    {
+      "title": "The Autobiography of Benjamin Franklin",
+      "author": "Benjamin Franklin",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/20203",
+      "note": {
+        "en": "Public-domain inspiration for deliberate self-education, experiment, and improvement; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自作品中关于自我教育、实验与改进的思想；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with practical confidence. Let the voice sound willing to revise, not eager to appear finished.",
+    "zh": "以务实的自信朗读，让声音显得愿意修改，而不是急于显得完美。"
+  },
+  "passage": {
+    "title": {
+      "en": "Capability Is Built in the Reworking",
+      "zh": "能力在反复修改中建成"
+    },
+    "intro": {
+      "en": "This original passage considers why a rough first attempt is not a verdict, but an invitation to see more clearly.",
+      "zh": "本文思考：为什么粗糙的第一次尝试不是判决，而是一次看得更清楚的邀请。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. The First Version Has a Job",
+          "zh": "1. 初稿有它的任务"
+        },
+        "text": "A first attempt is often judged for failing to be the final one. We look at the awkward paragraph, the clumsy presentation, or the half-working prototype and feel a private disappointment. Yet the first version has a different job. It must bring the invisible into view. Before an idea has shape, we can protect it with beautiful intentions; once it is on the page or in the room, its weak joints become visible. That is not humiliation. It is information. The rough draft shows where the argument wanders, where the explanation assumes too much, where the design asks a real person to do an unreasonable amount of work. A beginner who can stay with this evidence has already learned something important: making is not a performance of certainty. It is a method for discovering what needs to be understood.",
+        "coaching": {
+          "en": "Sound reassuring but unsentimental. Give information and evidence firm, useful stress.",
+          "zh": "语气要安慰人但不煽情，稳稳强调 information 和 evidence 的实用价值。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Revise the Question, Not Only the Answer",
+          "zh": "2. 修改问题，而不只是答案"
+        },
+        "text": "Revision is more than repair. Sometimes the second draft succeeds because it asks a smaller, sharper question. Instead of trying to become excellent at everything, we decide what this particular piece of work must do. Instead of saying, ‘How can I prove I am ready?’ we ask, ‘What would make this useful to someone standing here?’ The change may feel modest, but it alters the whole posture of learning. We stop treating feedback as a verdict delivered by a judge and begin treating it as a second pair of eyes. A colleague’s confusion, a customer’s hesitation, or our own repeated mistake can point toward a better question. The work grows not because we defend the first version more eloquently, but because we let reality participate in the rewrite.",
+        "coaching": {
+          "en": "Make the two questions distinct. The turn toward reality should sound like relief, not defeat.",
+          "zh": "清楚读出两个问题的区别；转向现实要像松了一口气，而不是认输。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Keep a Record of What Changed",
+          "zh": "3. 记录发生了什么变化"
+        },
+        "text": "When people improve, they often remember only the distance still ahead. Keep a record of the changes. Write down the sentence that became clearer, the task that took twenty minutes instead of an hour, the conversation in which you asked one more question before offering a solution. These are not trophies for a private museum. They are evidence against the belief that ability arrives all at once. A record also makes courage more practical. On a difficult morning, you do not need to feel like a gifted person. You need to find the next revision that the work is asking for. One adjustment may be small enough to make. Then another. Over time, the work acquires a steadier hand, and the learner acquires a voice that can say, without drama, ‘This is not finished yet, but I know how to continue.’",
+        "coaching": {
+          "en": "Let the final sentence land with earned confidence. Do not turn it into a slogan.",
+          "zh": "最后一句要落在经过努力而来的自信上，不要读成口号。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "prototype",
+      "meaning": {
+        "en": "An early model used for testing an idea.",
+        "zh": "原型；用于测试想法的早期模型。"
+      },
+      "use": {
+        "en": "The prototype revealed a weak joint.",
+        "zh": "这个原型暴露了一个薄弱环节。"
+      }
+    },
+    {
+      "term": "awkward",
+      "meaning": {
+        "en": "Not smooth, natural, or comfortable yet.",
+        "zh": "不顺畅的；尚不自然的。"
+      },
+      "use": {
+        "en": "The first explanation was awkward but useful.",
+        "zh": "第一次解释不够自然，但很有用。"
+      }
+    },
+    {
+      "term": "eloquently",
+      "meaning": {
+        "en": "In a clear and persuasive way.",
+        "zh": "清晰而有说服力地。"
+      },
+      "use": {
+        "en": "You cannot defend a weak plan eloquently enough.",
+        "zh": "再有说服力也无法掩盖薄弱的计划。"
+      }
+    },
+    {
+      "term": "participate",
+      "meaning": {
+        "en": "To take part in something.",
+        "zh": "参与。"
+      },
+      "use": {
+        "en": "Let reality participate in the rewrite.",
+        "zh": "让现实参与重写。"
+      }
+    },
+    {
+      "term": "acquire",
+      "meaning": {
+        "en": "To gain or develop through experience.",
+        "zh": "获得；逐渐养成。"
+      },
+      "use": {
+        "en": "The learner acquired a steadier voice.",
+        "zh": "学习者逐渐养成了更稳定的表达声音。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Stress first attempt and final one as a meaningful contrast.",
+      "zh": "突出 first attempt 与 final one 的对比重音。"
+    },
+    {
+      "en": "Keep the phrase a second pair of eyes connected and fluid.",
+      "zh": "让 a second pair of eyes 连读自然流畅。"
+    },
+    {
+      "en": "Give not finished yet a calm downward cadence.",
+      "zh": "让 not finished yet 以平静的下降语调收尾。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with the voice of a capable learner who welcomes evidence and keeps moving.",
+      "zh": "以一个欢迎证据、持续前行的有能力学习者的声音跟读。"
+    },
+    "steps": [
+      {
+        "en": "Treat the rough draft as information, not humiliation.",
+        "zh": "把粗稿当作信息，而不是羞辱。"
+      },
+      {
+        "en": "Sharpen the question before polishing the answer.",
+        "zh": "先打磨问题，再润色答案。"
+      },
+      {
+        "en": "End with confidence that knows how to continue.",
+        "zh": "以知道如何继续的自信收尾。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "What is your current work trying to teach you through its rough edges?",
+      "zh": "你现在的工作正通过哪些粗糙之处教你什么？"
+    },
+    {
+      "en": "What small change would make the next version more useful?",
+      "zh": "哪一个小变化会让下一稿更有用？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/give-the-work-a-second-draft/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/give-the-work-a-second-draft/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/give-the-work-a-second-draft/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/give-the-work-a-second-draft/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/give-the-work-a-second-draft/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/give-the-work-a-second-draft/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/give-the-work-a-second-draft/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/give-the-work-a-second-draft/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/give-the-work-a-second-draft/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/give-the-work-a-second-draft/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/give-the-work-a-second-draft/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/give-the-work-a-second-draft/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/give-the-work-a-second-draft/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/give-the-work-a-second-draft/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/give-the-work-a-second-draft/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/give-the-work-a-second-draft/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/give-the-work-a-second-draft/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/give-the-work-a-second-draft/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/give-the-work-a-second-draft/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/give-the-work-a-second-draft/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/give-the-work-a-second-draft/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/give-the-work-a-second-draft/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/give-the-work-a-second-draft/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/give-the-work-a-second-draft/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/give-the-work-a-second-draft/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/give-the-work-a-second-draft/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/give-the-work-a-second-draft/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/give-the-work-a-second-draft/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/give-the-work-a-second-draft/clips/sources_0.mp3"
+    }
+  }
+}

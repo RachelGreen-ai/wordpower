@@ -59,6 +59,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 ## Beautiful English Read-Aloud Lessons
 
 - [Answer After the Room Gets Quiet](https://wordpower-seven.vercel.app/read-aloud/answer-after-the-room-gets-quiet): An original reflection on composure, difficult conversations, and choosing a voice that can carry the truth.
+- [Answer the Heat Without Borrowing It](https://wordpower-seven.vercel.app/read-aloud/answer-the-heat-without-borrowing-it): An original reflection on calm communication, boundaries, and the strength of an answer that leaves room for thought.
 - [Answer with Room](https://wordpower-seven.vercel.app/read-aloud/answer-with-room): An original reflection on keeping dignity and clarity inside a difficult conversation.
 - [Ask the Apprenticeship Question](https://wordpower-seven.vercel.app/read-aloud/ask-the-apprenticeship-question): An original reflection on career learning, useful work, and the courage to begin below mastery.
 - [Ask the Candle Better Questions](https://wordpower-seven.vercel.app/read-aloud/ask-the-candle-better-questions): An original reflection on scientific attention, patient observation, and the courage to revise an explanation.
@@ -138,6 +139,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Give the Room a Center](https://wordpower-seven.vercel.app/read-aloud/give-the-room-a-center): An original reflection on leadership, steady speech, and restoring purpose when a group loses its way.
 - [Give the Stranger an Inner Life](https://wordpower-seven.vercel.app/read-aloud/give-the-stranger-an-inner-life): An original reflection on moral imagination, incomplete stories, and humane attention.
 - [Give the Work a Clean Edge](https://wordpower-seven.vercel.app/read-aloud/give-the-work-a-clean-edge): An original reflection on craftsmanship, useful limits, and the dignity of finishing ordinary work well.
+- [Give the Work a Second Draft](https://wordpower-seven.vercel.app/read-aloud/give-the-work-a-second-draft): An original reflection on patient learning, useful failure, and the craft of becoming more capable.
 - [Give the Work Its Season](https://wordpower-seven.vercel.app/read-aloud/give-the-work-its-season): An original reflection on humane ambition, patient craft, and building a life at a sustainable pace.
 - [Give the Young Hands Real Work](https://wordpower-seven.vercel.app/read-aloud/give-the-young-hands-real-work): An original reflection on teaching responsibility through useful work, patient guidance, and earned belonging.
 - [Give Them Something Real to Carry](https://wordpower-seven.vercel.app/read-aloud/give-them-something-real-to-carry): An original reflection on parenting, practical responsibility, and the dignity of being genuinely useful.
@@ -245,6 +247,7 @@ Word Power, Reread teaches advanced English vocabulary in compact lessons. Each 
 - [Let the First Attempt Be Honest](https://wordpower-seven.vercel.app/read-aloud/let-the-first-attempt-be-honest): An original reflection on beginning before confidence arrives and letting useful mistakes speak.
 - [Let the Hand Teach the Eye](https://wordpower-seven.vercel.app/read-aloud/let-the-hand-teach-the-eye): An original reflection on drawing, patient attention, and learning to see beyond the name of a thing.
 - [Let the Material Answer Back](https://wordpower-seven.vercel.app/read-aloud/let-the-material-answer-back): An original reflection on art, craft, creativity, learning.
+- [Let the Morning Have Its Details](https://wordpower-seven.vercel.app/read-aloud/let-the-morning-have-its-details): An original reflection on attention, ordinary weather, and the patient education of the senses.
 - [Let the Night Resize the Day](https://wordpower-seven.vercel.app/read-aloud/let-the-night-resize-the-day): An original reflection on starlight, proportion, and returning to ordinary problems with a wider mind.
 - [Let the Orchard Keep Its Time](https://wordpower-seven.vercel.app/read-aloud/let-the-orchard-keep-its-time): An original reflection on patient growth, seasonal attention, and work that cannot be hurried without being harmed.
 - [Let the Path Appear Slowly](https://wordpower-seven.vercel.app/read-aloud/let-the-path-appear-slowly): An original reflection on attention, uncertainty, and learning to read a living landscape.

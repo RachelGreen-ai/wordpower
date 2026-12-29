@@ -1,0 +1,219 @@
+{
+  "series": {
+    "en": "Beautiful English Read-Aloud",
+    "zh": "美文跟读"
+  },
+  "level": "Upper intermediate",
+  "duration": "3-5 min",
+  "lessonId": "answer-the-heat-without-borrowing-it",
+  "title": {
+    "en": "Answer the Heat Without Borrowing It",
+    "zh": "回应热度，而不借走它"
+  },
+  "subtitle": {
+    "en": "An original reflection on calm communication, boundaries, and the strength of an answer that leaves room for thought.",
+    "zh": "一篇关于平静沟通、边界与为思考留下空间的回答之力的原创美文。"
+  },
+  "tags": [
+    "Communication",
+    "Calm",
+    "Boundaries",
+    "Listening",
+    "Courage"
+  ],
+  "sources": [
+    {
+      "title": "Meditations",
+      "author": "Marcus Aurelius",
+      "organization": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/2680",
+      "note": {
+        "en": "Public-domain inspiration for self-command, perspective, and meeting difficulty without adding unnecessary force; this lesson is wholly original and reproduces no source wording.",
+        "zh": "灵感来自作品中关于自我节制、视角与不增添无谓力量地面对困难的思想；本课为全新原创，不复述原文。"
+      }
+    }
+  ],
+  "warmup": {
+    "en": "Read with a steady temperature. The goal is not to sound soft; it is to keep your judgment available.",
+    "zh": "以稳定的温度朗读。目标不是听起来软弱，而是让判断力保持可用。"
+  },
+  "passage": {
+    "title": {
+      "en": "A Calm Answer Is Not an Empty One",
+      "zh": "平静的回答并不空洞"
+    },
+    "intro": {
+      "en": "This original passage explores how to remain clear when another person’s urgency tries to become your own.",
+      "zh": "本文探讨：当另一个人的急迫试图变成你的急迫时，如何继续保持清晰。"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Heat Arrives Before Meaning",
+          "zh": "1. 热度先于意义抵达"
+        },
+        "text": "In a difficult conversation, heat often arrives before meaning. A message appears in capital letters. A colleague speaks faster than the facts require. Someone we love asks for an answer while we are still trying to understand the question. The body reads this intensity as an instruction: move now, defend yourself now, make the feeling stop. But urgency is not always evidence. It may be fear looking for a faster room, or disappointment repeating itself because it has not yet found a precise sentence. We can acknowledge the heat without borrowing it. ‘I can hear that this matters,’ is not the same as agreement. ‘I need a little time to answer carefully,’ is not evasion. These sentences give the conversation a surface strong enough for meaning to arrive.",
+        "coaching": {
+          "en": "Do not flatten the urgency. Acknowledge its force, then make the answer spacious.",
+          "zh": "不要抹平急迫感；先承认它的力量，再让回答变得有空间。"
+        }
+      },
+      {
+        "title": {
+          "en": "2. Boundaries Can Be Warm",
+          "zh": "2. 边界也可以有温度"
+        },
+        "text": "A boundary is often imagined as a wall, but a good boundary is more like a door with a handle. It tells the other person where contact is possible and where it is not. ‘I am willing to discuss the decision, but I will not continue while we are insulting each other.’ ‘I can help with the first part today; I cannot promise to carry the whole project.’ The language is firm because it is specific. It does not build a dramatic case for the speaker’s virtue. It simply describes the conditions under which honest contact can continue. Warmth does not require endless availability. In fact, a clear limit can protect warmth from turning into resentment. When people know what we can genuinely offer, they do not have to negotiate with a vague promise or a sudden disappearance.",
+        "coaching": {
+          "en": "Give each boundary a clean edge and a humane center. Avoid sounding punitive.",
+          "zh": "让每条边界清晰而有人情味，避免读出惩罚感。"
+        }
+      },
+      {
+        "title": {
+          "en": "3. Leave a Door for the Next Sentence",
+          "zh": "3. 为下一句话留一扇门"
+        },
+        "text": "The strongest answer is not always the one that wins the moment. Sometimes it is the one that makes a better next sentence possible. Ask one honest question before you close the case. Name the part you know and the part you are still considering. If you were wrong, say so without turning the admission into a performance. If you disagree, describe the disagreement without making the person identical to it. A calm voice cannot guarantee a calm result; other people remain free to be angry, confused, or unfair. What it can do is keep your own attention from being recruited by the loudest emotion in the room. You leave the door open—not to surrender your judgment, but to let dignity, evidence, and time have a place in the conversation.",
+        "coaching": {
+          "en": "Build toward dignity, evidence, and time as three equal supports. Let the last line breathe.",
+          "zh": "把 dignity、evidence 和 time 读成三个同等重要的支点，最后一句留出呼吸。"
+        }
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "urgency",
+      "meaning": {
+        "en": "The need for immediate action or attention.",
+        "zh": "紧迫性。"
+      },
+      "use": {
+        "en": "Urgency is not always evidence.",
+        "zh": "紧迫感不总是证据。"
+      }
+    },
+    {
+      "term": "evasion",
+      "meaning": {
+        "en": "Avoiding a direct answer or responsibility.",
+        "zh": "回避；逃避直接回答或责任。"
+      },
+      "use": {
+        "en": "A careful pause is not evasion.",
+        "zh": "谨慎的停顿不是回避。"
+      }
+    },
+    {
+      "term": "boundary",
+      "meaning": {
+        "en": "A clear limit that protects a relationship or activity.",
+        "zh": "边界；保护关系或行动的清晰界限。"
+      },
+      "use": {
+        "en": "The boundary made honest contact possible.",
+        "zh": "这条边界让坦诚接触成为可能。"
+      }
+    },
+    {
+      "term": "resentment",
+      "meaning": {
+        "en": "Lingering anger caused by feeling wronged or used.",
+        "zh": "怨恨；因感到受委屈或被利用而持续的愤怒。"
+      },
+      "use": {
+        "en": "A clear limit can prevent resentment.",
+        "zh": "清晰的界限可以防止怨恨积累。"
+      }
+    },
+    {
+      "term": "recruit",
+      "meaning": {
+        "en": "To persuade someone to join or be used for a purpose.",
+        "zh": "吸收；使加入并为某种目的所用。"
+      },
+      "use": {
+        "en": "Do not let fear recruit your attention.",
+        "zh": "不要让恐惧征用你的注意力。"
+      }
+    }
+  ],
+  "pronunciationFocus": [
+    {
+      "en": "Keep I can hear that this matters warm and grounded.",
+      "zh": "让 I can hear that this matters 温暖而踏实。"
+    },
+    {
+      "en": "Use firm stress on willing, cannot, and specific.",
+      "zh": "突出 willing、cannot 和 specific 的坚定重音。"
+    },
+    {
+      "en": "Let dignity, evidence, and time form a balanced three-part list.",
+      "zh": "让 dignity、evidence、time 形成平衡的三项列举。"
+    }
+  ],
+  "shadowingDrill": {
+    "prompt": {
+      "en": "Shadow with calm authority: receptive to meaning, unavailable for needless escalation.",
+      "zh": "以平静的权威感跟读：接得住意义，但不参与无谓升级。"
+    },
+    "steps": [
+      {
+        "en": "Acknowledge heat without turning it into agreement.",
+        "zh": "承认热度，但不要把它变成同意。"
+      },
+      {
+        "en": "State the limit with a specific, humane sentence.",
+        "zh": "用具体而有人情味的句子说清界限。"
+      },
+      {
+        "en": "Leave room for dignity, evidence, and time.",
+        "zh": "为尊严、证据与时间留出空间。"
+      }
+    ]
+  },
+  "reflection": [
+    {
+      "en": "Whose urgency are you tempted to borrow in a difficult conversation?",
+      "zh": "在困难的对话中，你容易借走谁的急迫感？"
+    },
+    {
+      "en": "What boundary would make your next honest conversation more possible?",
+      "zh": "哪一条边界会让你下一次坦诚对话更有可能发生？"
+    }
+  ],
+  "audio": {
+    "narration": "audio/read-aloud/answer-the-heat-without-borrowing-it/narration.mp3",
+    "clips": {
+      "tag.0": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/tag_0.mp3",
+      "tag.1": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/tag_1.mp3",
+      "tag.2": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/tag_2.mp3",
+      "tag.3": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/tag_3.mp3",
+      "tag.4": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/tag_4.mp3",
+      "warmup": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/warmup.mp3",
+      "passage.intro": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/passage_intro.mp3",
+      "passage.sections.0": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/passage_sections_0.mp3",
+      "passage.sections.0.coaching": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/passage_sections_0_coaching.mp3",
+      "passage.sections.1": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/passage_sections_1.mp3",
+      "passage.sections.1.coaching": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/passage_sections_1_coaching.mp3",
+      "passage.sections.2": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/passage_sections_2.mp3",
+      "passage.sections.2.coaching": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/passage_sections_2_coaching.mp3",
+      "vocabulary.0": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/vocabulary_0.mp3",
+      "vocabulary.1": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/vocabulary_1.mp3",
+      "vocabulary.2": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/vocabulary_2.mp3",
+      "vocabulary.3": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/vocabulary_3.mp3",
+      "vocabulary.4": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/vocabulary_4.mp3",
+      "pronunciationFocus.0": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/pronunciationFocus_0.mp3",
+      "pronunciationFocus.1": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/pronunciationFocus_1.mp3",
+      "pronunciationFocus.2": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/pronunciationFocus_2.mp3",
+      "shadowingDrill.prompt": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/shadowingDrill_prompt.mp3",
+      "shadowingDrill.steps.0": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/shadowingDrill_steps_0.mp3",
+      "shadowingDrill.steps.1": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/shadowingDrill_steps_1.mp3",
+      "shadowingDrill.steps.2": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/shadowingDrill_steps_2.mp3",
+      "reflection.0": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/reflection_0.mp3",
+      "reflection.1": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/reflection_1.mp3",
+      "sources.0": "audio/read-aloud/answer-the-heat-without-borrowing-it/clips/sources_0.mp3"
+    }
+  }
+}
